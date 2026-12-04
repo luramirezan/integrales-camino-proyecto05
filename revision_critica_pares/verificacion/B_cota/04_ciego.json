@@ -1,0 +1,670 @@
+{
+ "Deltas": [
+  0.01,
+  0.003,
+  0.001,
+  0.0003,
+  0.0001,
+  3e-05
+ ],
+ "conjuntos": {
+  "radial 25/50/100": {
+   "dhat": 1.1905677114819457,
+   "barra": 0.00038276570424779606,
+   "sesgo": -4.470957865532199e-05,
+   "matriz": {
+    "lig": {
+     "LIGADO": 3,
+     "NO LIGADO": 0,
+     "INDECISO": 3
+    },
+    "nolig": {
+     "LIGADO": 0,
+     "NO LIGADO": 3,
+     "INDECISO": 3
+    }
+   },
+   "signo_ligados_detectados": 0,
+   "detalle": [
+    [
+     -0.01,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.003,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.001,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.0003,
+     "INDECISO",
+     "INDECISO"
+    ],
+    [
+     -0.0001,
+     "INDECISO",
+     "INDECISO"
+    ],
+    [
+     -3e-05,
+     "INDECISO",
+     "INDECISO"
+    ],
+    [
+     0.01,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.003,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.001,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.0003,
+     "INDECISO",
+     "INDECISO"
+    ],
+    [
+     0.0001,
+     "INDECISO",
+     "INDECISO"
+    ],
+    [
+     3e-05,
+     "INDECISO",
+     "INDECISO"
+    ]
+   ]
+  },
+  "radial 50/100/200": {
+   "dhat": 1.1906069711528233,
+   "barra": 9.008365165087538e-05,
+   "sesgo": -5.449907777732577e-06,
+   "matriz": {
+    "lig": {
+     "LIGADO": 5,
+     "NO LIGADO": 0,
+     "INDECISO": 1
+    },
+    "nolig": {
+     "LIGADO": 0,
+     "NO LIGADO": 5,
+     "INDECISO": 1
+    }
+   },
+   "signo_ligados_detectados": 1,
+   "detalle": [
+    [
+     -0.01,
+     "LIGADO",
+     "LIGADO"
+    ],
+    [
+     -0.003,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.001,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.0003,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.0001,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -3e-05,
+     "INDECISO",
+     "INDECISO"
+    ],
+    [
+     0.01,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.003,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.001,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.0003,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.0001,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     3e-05,
+     "INDECISO",
+     "INDECISO"
+    ]
+   ]
+  },
+  "radial 100/200/400": {
+   "dhat": 1.1906117501551052,
+   "barra": 2.1838948301028387e-05,
+   "sesgo": -6.709054958253802e-07,
+   "matriz": {
+    "lig": {
+     "LIGADO": 6,
+     "NO LIGADO": 0,
+     "INDECISO": 0
+    },
+    "nolig": {
+     "LIGADO": 0,
+     "NO LIGADO": 6,
+     "INDECISO": 0
+    }
+   },
+   "signo_ligados_detectados": 1,
+   "detalle": [
+    [
+     -0.01,
+     "LIGADO",
+     "LIGADO"
+    ],
+    [
+     -0.003,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.001,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.0003,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.0001,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -3e-05,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.01,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.003,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.001,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.0003,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.0001,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     3e-05,
+     "NO LIGADO",
+     "INDECISO"
+    ]
+   ]
+  },
+  "radial+pared c_w, barra A (2.3e-4) 50/100/200": {
+   "dhat": 1.1906083487091872,
+   "barra": 0.00023,
+   "sesgo": -4.072351413864084e-06,
+   "matriz": {
+    "lig": {
+     "LIGADO": 4,
+     "NO LIGADO": 0,
+     "INDECISO": 2
+    },
+    "nolig": {
+     "LIGADO": 0,
+     "NO LIGADO": 4,
+     "INDECISO": 2
+    }
+   },
+   "signo_ligados_detectados": 1,
+   "detalle": [
+    [
+     -0.01,
+     "LIGADO",
+     "LIGADO"
+    ],
+    [
+     -0.003,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.001,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.0003,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.0001,
+     "INDECISO",
+     "INDECISO"
+    ],
+    [
+     -3e-05,
+     "INDECISO",
+     "INDECISO"
+    ],
+    [
+     0.01,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.003,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.001,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.0003,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.0001,
+     "INDECISO",
+     "INDECISO"
+    ],
+    [
+     3e-05,
+     "INDECISO",
+     "INDECISO"
+    ]
+   ]
+  },
+  "radial+pared c_w, barra B (7.4e-5) 50/100/200": {
+   "dhat": 1.1906083487091872,
+   "barra": 7.4e-05,
+   "sesgo": -4.072351413864084e-06,
+   "matriz": {
+    "lig": {
+     "LIGADO": 5,
+     "NO LIGADO": 0,
+     "INDECISO": 1
+    },
+    "nolig": {
+     "LIGADO": 0,
+     "NO LIGADO": 5,
+     "INDECISO": 1
+    }
+   },
+   "signo_ligados_detectados": 1,
+   "detalle": [
+    [
+     -0.01,
+     "LIGADO",
+     "LIGADO"
+    ],
+    [
+     -0.003,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.001,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.0003,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.0001,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -3e-05,
+     "INDECISO",
+     "INDECISO"
+    ],
+    [
+     0.01,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.003,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.001,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.0003,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.0001,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     3e-05,
+     "INDECISO",
+     "INDECISO"
+    ]
+   ]
+  },
+  "camino publicado A 50/100/200": {
+   "dhat": 1.1906081333333332,
+   "barra": 0.00022866666666666665,
+   "sesgo": -4.287727267904273e-06,
+   "matriz": {
+    "lig": {
+     "LIGADO": 4,
+     "NO LIGADO": 0,
+     "INDECISO": 2
+    },
+    "nolig": {
+     "LIGADO": 0,
+     "NO LIGADO": 4,
+     "INDECISO": 2
+    }
+   },
+   "signo_ligados_detectados": 1,
+   "detalle": [
+    [
+     -0.01,
+     "LIGADO",
+     "LIGADO"
+    ],
+    [
+     -0.003,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.001,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.0003,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.0001,
+     "INDECISO",
+     "INDECISO"
+    ],
+    [
+     -3e-05,
+     "INDECISO",
+     "INDECISO"
+    ],
+    [
+     0.01,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.003,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.001,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.0003,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.0001,
+     "INDECISO",
+     "INDECISO"
+    ],
+    [
+     3e-05,
+     "INDECISO",
+     "INDECISO"
+    ]
+   ]
+  },
+  "camino publicado B 50/100/200": {
+   "dhat": 1.1906085,
+   "barra": 7.466666666666666e-05,
+   "sesgo": -3.921060601097537e-06,
+   "matriz": {
+    "lig": {
+     "LIGADO": 5,
+     "NO LIGADO": 0,
+     "INDECISO": 1
+    },
+    "nolig": {
+     "LIGADO": 0,
+     "NO LIGADO": 5,
+     "INDECISO": 1
+    }
+   },
+   "signo_ligados_detectados": 1,
+   "detalle": [
+    [
+     -0.01,
+     "LIGADO",
+     "LIGADO"
+    ],
+    [
+     -0.003,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.001,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.0003,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -0.0001,
+     "LIGADO",
+     "INDECISO"
+    ],
+    [
+     -3e-05,
+     "INDECISO",
+     "INDECISO"
+    ],
+    [
+     0.01,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.003,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.001,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.0003,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     0.0001,
+     "NO LIGADO",
+     "INDECISO"
+    ],
+    [
+     3e-05,
+     "INDECISO",
+     "INDECISO"
+    ]
+   ]
+  }
+ },
+ "gauss_A": {
+  "sigma": 0.0001617254188775256,
+  "barra": 0.00022866666666666665,
+  "cobertura": 0.8423914227674352,
+  "filas": [
+   [
+    0.01,
+    1.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.003,
+    1.0,
+    1.0933522577985574e-88,
+    1.0,
+    0.0
+   ],
+   [
+    0.001,
+    0.9999989134885965,
+    1.947284231439744e-14,
+    0.9999992152324236,
+    1.176836406102666e-14
+   ],
+   [
+    0.0003,
+    0.6584751976414673,
+    0.0006057822518463033,
+    0.6821959964359969,
+    0.000480526735475717
+   ],
+   [
+    0.0001,
+    0.20373367862811476,
+    0.02277824654059138,
+    0.22278669874962598,
+    0.01946042464009523
+   ],
+   [
+    3e-05,
+    0.10361999360005147,
+    0.058598595130660604,
+    0.11591698422524083,
+    0.05131969740892439
+   ]
+  ]
+ },
+ "gauss_B": {
+  "sigma": 5.2931821976744555e-05,
+  "barra": 7.466666666666666e-05,
+  "cobertura": 0.8395587959435158,
+  "filas": [
+   [
+    0.01,
+    1.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.003,
+    1.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.001,
+    1.0,
+    4.6327354917137493e-91,
+    1.0,
+    0.0
+   ],
+   [
+    0.0003,
+    0.9999838716345111,
+    1.495366065292803e-12,
+    0.9999934124730872,
+    3.526068326209497e-13
+   ],
+   [
+    0.0001,
+    0.6474608524123346,
+    0.0006878212334071022,
+    0.7186149524175448,
+    0.00033696483955458767
+   ],
+   [
+    3e-05,
+    0.17258952228710045,
+    0.030241396169231608,
+    0.22852173169969092,
+    0.01887701521565255
+   ]
+  ]
+ }
+}

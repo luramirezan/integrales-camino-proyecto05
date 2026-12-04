@@ -1,0 +1,28 @@
+K1 2p eps=0.2: orden en h = 0.966, 0.984; dR_ef/dh = -0.4830 (esperado -0.5); corrimiento(h->0)/sqrt(eps) = 0.6103 (BETA = 0.5826)
+K1 2p eps=0.1: orden en h = 0.951, 0.976; dR_ef/dh = -0.4842 (esperado -0.5); corrimiento(h->0)/sqrt(eps) = 0.5899 (BETA = 0.5826)
+K1 2p eps=0.05: orden en h = 0.928, 0.966; dR_ef/dh = -0.4830 (esperado -0.5); corrimiento(h->0)/sqrt(eps) = 0.5832 (BETA = 0.5826)
+K2 2s eps=0.2: orden en h = 1.209, 1.016; dR_ef/dh = -0.4872 (esperado -0.5); corrimiento(h->0)/sqrt(eps) = 0.5820 (BETA = 0.5826)
+K2 2s eps=0.1: orden en h = 1.400, 1.041; dR_ef/dh = -0.4890 (esperado -0.5); corrimiento(h->0)/sqrt(eps) = 0.5805 (BETA = 0.5826)
+K2 2s eps=0.05: orden en h = 1.708, 1.094; dR_ef/dh = -0.4906 (esperado -0.5); corrimiento(h->0)/sqrt(eps) = 0.5805 (BETA = 0.5826)
+K3 h=0.04: N=1249, E = [-0.25115019635941827, 0.0006420270195434827, 0.005683677686674816, 0.015459632453464768], usado = 6.4202701955e-04 (indice 1, dif +2.2e-15); min T = 0.0e+00, negativos = 0, autovalor minimo = -1.47e-12, Perron v0 = 6.2e-16, nodos v1 = 1, v2 = 2
+K3 h=0.02: N=2499, E = [-0.2511516169899422, 0.0006417296406025783, 0.0056812121751519135, 0.01545309046276653], usado = 6.4172964060e-04 (indice 1, dif -1.1e-15); min T = 0.0e+00, negativos = 0, autovalor minimo = -1.84e-12, Perron v0 = 6.0e-16, nodos v1 = 1, v2 = 2
+K4 tau=     10 (M=100): E1 = +9.1316112857e-04, dif con la diagonalizacion = +2.71e-04
+K4 tau=     30 (M=300): E1 = +7.8620409974e-04, dif con la diagonalizacion = +1.44e-04
+K4 tau=    100 (M=1000): E1 = +6.5973321133e-04, dif con la diagonalizacion = +1.77e-05
+K4 tau=    300 (M=3000): E1 = +6.4207448691e-04, dif con la diagonalizacion = +4.75e-08
+K4 tau=   1000 (M=10000): E1 = +6.4202701953e-04, dif con la diagonalizacion = -1.55e-14
+K4 tau=   3000 (M=30000): E1 = +6.4202701953e-04, dif con la diagonalizacion = -2.00e-14
+K4 tau=   6000 (M=60000): E1 = +6.4202701954e-04, dif con la diagonalizacion = -8.88e-15
+K4 tau=  10000 (M=100000): E1 = +6.4202701955e-04, dif con la diagonalizacion = +7.77e-15
+K5 2p: E(tabla) = +1.007492625010e-04, E(tabla fina) = +1.007492512643e-04, dif = -1.12e-11; dE/ddelta = 1.6137e-01 -> |d delta| = 7.0e-11  (22 s)
+K5 2s: E(tabla) = +6.417296406015e-04, E(tabla fina) = +6.417296203974e-04, dif = -2.02e-11; dE/ddelta = 3.0100e-02 -> |d delta| = 6.7e-10  (19 s)
+K6 energia eps=0.2: E - E_disparo(R) = -1.752e-06; E - E_disparo(R_ef) = -1.023e-07
+K6 energia eps=0.1: E - E_disparo(R) = -1.178e-06; E - E_disparo(R_ef) = -2.603e-08
+K6 energia eps=0.05: E - E_disparo(R) = -8.056e-07; E - E_disparo(R_ef) = -7.144e-09
+K6 energia eps=0.025: E - E_disparo(R) = -5.501e-07; E - E_disparo(R_ef) = -2.667e-09
+   orden en eps del resto: [1.974, 1.865, 1.421]
+K6 cruce Y (25,50) eps=0.2: crudo - disparo = -1.926e-05; con pared corrida = +6.258e-07
+K6 cruce Y (25,50) eps=0.1: crudo - disparo = -1.382e-05; con pared corrida = +1.506e-07
+K6 cruce Y (25,50) eps=0.05: crudo - disparo = -9.688e-06; con pared corrida = +2.930e-08
+K6 cruce Y (25,50) eps=0.025: crudo - disparo = -6.686e-06; con pared corrida = -4.730e-09
+   orden en eps del resto del cruce: [2.055, 2.362, 2.631]

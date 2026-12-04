@@ -1,0 +1,161 @@
+{
+ "3d": [
+  {
+   "R": 25.0,
+   "desv_mio": NaN,
+   "desv_mp": -1.2583219831589658,
+   "gammaY_local": 786.4512394743537,
+   "potencia": NaN
+  },
+  {
+   "R": 50.0,
+   "desv_mio": -1.2354753563279437,
+   "desv_mp": -1.2354753563183303,
+   "gammaY_local": 3088.688390795826,
+   "potencia": 0.026434896620884316
+  },
+  {
+   "R": 100.0,
+   "desv_mio": -0.4954738582156297,
+   "desv_mp": -0.4954738566669027,
+   "gammaY_local": 4954.738566669027,
+   "potencia": 1.3181853921857005
+  },
+  {
+   "R": 200.0,
+   "desv_mio": -0.12818490649636338,
+   "desv_mp": -0.12818455520999283,
+   "gammaY_local": 5127.382208399713,
+   "potencia": 1.9505864926379128
+  },
+  {
+   "R": 400.0,
+   "desv_mio": -0.03254259668775039,
+   "desv_mp": -0.03251767683450735,
+   "gammaY_local": 5202.8282935211755,
+   "potencia": 1.9789263484637534
+  },
+  {
+   "R": 800.0,
+   "desv_mio": -0.020786539076686372,
+   "desv_mp": -0.008206032119050466,
+   "gammaY_local": 5251.860556192298,
+   "potencia": 1.9864674842310697
+  },
+  {
+   "R": 1600.0,
+   "desv_mio": -0.7058409410063755,
+   "desv_mp": -0.0020616997537433734,
+   "gammaY_local": 5277.951369583036,
+   "potencia": 1.9928505533831267
+  },
+  {
+   "R": 3200.0,
+   "desv_mio": NaN,
+   "desv_mp": -0.0005167301214243913,
+   "gammaY_local": 5291.316443385767,
+   "potencia": 1.9963513582369572
+  }
+ ],
+ "3d_gamma_extrap": 5304.681517188499,
+ "artefacto": {
+  "25": {
+   "cruce": 0.00019385615000208634,
+   "err": 1.2781844274713702e-05,
+   "lider": 0.00017118880769225503,
+   "exacto": 0.00020216866478747463,
+   "resto_real": 3.09798570952196e-05,
+   "est_codigo": 8.147425262927262e-05,
+   "est_9970": 6.401548420871418e-05,
+   "resto_tras_1R": -3.303562711349457e-05,
+   "variantes": {
+    "A_codigo: corrige lider, barra+lider*9A2/(5R)": {
+     "corregido": 2.266734230983131e-05,
+     "barra": 9.425609690398631e-05,
+     "aciertos": 1,
+     "erroneos": 0,
+     "indecisos": 7,
+     "dc_dentro": true
+    },
+    "B: corrige lider, barra+lider*99A2/(70R)": {
+     "corregido": 2.266734230983131e-05,
+     "barra": 7.679732848342788e-05,
+     "aciertos": 2,
+     "erroneos": 0,
+     "indecisos": 6,
+     "dc_dentro": true
+    },
+    "C: corrige lider*(1+99A2/70R), barra+lider*(99A2/70R)^2": {
+     "corregido": -4.134814189888286e-05,
+     "barra": 3.67202212849856e-05,
+     "aciertos": 5,
+     "erroneos": 0,
+     "indecisos": 3,
+     "dc_dentro": false
+    },
+    "D: sin resto en la barra (solo receta)": {
+     "corregido": 2.266734230983131e-05,
+     "barra": 1.2781844274713702e-05,
+     "aciertos": 6,
+     "erroneos": 0,
+     "indecisos": 2,
+     "dc_dentro": false
+    }
+   }
+  },
+  "50": {
+   "cruce": 1.2122072153841756e-05,
+   "err": 6.196979774886202e-07,
+   "lider": 1.0699300480765939e-05,
+   "exacto": 1.2524431343635381e-05,
+   "resto_real": 1.825130862869442e-06,
+   "est_codigo": 2.5460703946647693e-06,
+   "est_9970": 2.0004838815223182e-06,
+   "resto_tras_1R": -1.7535301865287657e-07,
+   "variantes": {
+    "A_codigo: corrige lider, barra+lider*9A2/(5R)": {
+     "corregido": 1.4227716730758173e-06,
+     "barra": 3.1657683721533895e-06,
+     "aciertos": 8,
+     "erroneos": 0,
+     "indecisos": 0,
+     "dc_dentro": true
+    },
+    "B: corrige lider, barra+lider*99A2/(70R)": {
+     "corregido": 1.4227716730758173e-06,
+     "barra": 2.6201818590109384e-06,
+     "aciertos": 8,
+     "erroneos": 0,
+     "indecisos": 0,
+     "dc_dentro": true
+    },
+    "C: corrige lider*(1+99A2/70R), barra+lider*(99A2/70R)^2": {
+     "corregido": -5.777122084465014e-07,
+     "barra": 9.937351182741187e-07,
+     "aciertos": 8,
+     "erroneos": 0,
+     "indecisos": 0,
+     "dc_dentro": true
+    },
+    "D: sin resto en la barra (solo receta)": {
+     "corregido": 1.4227716730758173e-06,
+     "barra": 6.196979774886202e-07,
+     "aciertos": 8,
+     "erroneos": 0,
+     "indecisos": 0,
+     "dc_dentro": false
+    }
+   }
+  }
+ },
+ "desplazamientos": [
+  -5e-05,
+  -2e-05,
+  -1e-05,
+  1e-05,
+  2e-05,
+  5e-05,
+  0.0001,
+  0.0002
+ ]
+}

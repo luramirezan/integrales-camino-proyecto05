@@ -1,0 +1,200 @@
+
+================ 1s  (l=0, nivel 1),  delta_c (energia cero) = 1.1906124210606
+--- cruce de y: exponente teorico 2 (cociente 4)
+  R=25    d*=+2.634643e-03 barra=7.1e-15 dom=2.371064e-03 med/dom=1.11116 med/nlo=1.00391 modelo=2.634569e-03 coc=4.215 Rich=-4.47e-05 valor=1.37624
+  R=50    d*=+6.251287e-04 barra=6.9e-15 dom=5.927660e-04 med/dom=1.05460 med/nlo=1.00112 modelo=6.251277e-04 coc=4.107 Rich=-5.45e-06 valor=1.30227
+  R=100   d*=+1.521947e-04 barra=3.1e-15 dom=1.481915e-04 med/dom=1.02701 med/nlo=1.00030 modelo=1.521947e-04 coc=4.054 Rich=-6.71e-07 valor=1.26732
+  R=200   d*=+3.754550e-05 barra=2.2e-15 dom=3.704788e-05 med/dom=1.01343 med/nlo=1.00008 modelo=3.754550e-05 coc=4.027 Rich=-8.32e-08 valor=1.25034
+  R=400   d*=+9.323995e-06 barra=1.8e-15 dom=9.261969e-06 med/dom=1.00670 med/nlo=1.00002 modelo=9.323995e-06 coc=4.013 Rich=-1.04e-08 valor=1.24198
+  R=800   d*=+2.323234e-06 barra=1.1e-15 dom=2.315492e-06 med/dom=1.00334 med/nlo=1.00000 modelo=2.323234e-06 coc=4.007 Rich=-1.29e-09 valor=1.23783
+  R=1600  d*=+5.798401e-07 barra=6.7e-16 dom=5.788731e-07 med/dom=1.00167 med/nlo=1.00000 modelo=5.798401e-07 coc=nan Rich=+nan valor=1.23576
+  => delta_c = 1.1906124197693 +- 9.1e-09  (dif con E4 -1.3e-09, dentro: True)
+  => (2 pasos, p2=3) delta_c = 1.1906124210638 +- 4.7e-11  (dif con E4 +3.2e-12, dentro: True)
+--- cruce de rho: exponente teorico 2 (cociente 4)
+  R=25    d*=+1.593748e-02 barra=1.3e-15 dom=1.543644e-02 med/dom=1.03246 med/nlo=nan modelo=nan coc=4.058 Rich=-7.66e-05 valor=0.333016
+  R=50    d*=+3.926951e-03 barra=1.3e-15 dom=3.859110e-03 med/dom=1.01758 med/nlo=nan modelo=nan coc=4.034 Rich=-1.10e-05 valor=0.315692
+  R=100   d*=+9.734564e-04 barra=4.9e-15 dom=9.647774e-04 med/dom=1.00900 med/nlo=nan modelo=nan coc=4.018 Rich=-1.44e-06 valor=0.306637
+  R=200   d*=+2.422876e-04 barra=8.9e-16 dom=2.411944e-04 med/dom=1.00453 med/nlo=nan modelo=nan coc=4.009 Rich=-1.82e-07 valor=0.302024
+  R=400   d*=+6.043564e-05 barra=1.8e-15 dom=6.029859e-05 med/dom=1.00227 med/nlo=nan modelo=nan coc=4.005 Rich=-2.28e-08 valor=0.299697
+  R=800   d*=+1.509180e-05 barra=1.3e-15 dom=1.507465e-05 med/dom=1.00114 med/nlo=nan modelo=nan coc=4.002 Rich=-2.86e-09 valor=0.298529
+  R=1600  d*=+3.770807e-06 barra=1.3e-15 dom=3.768662e-06 med/dom=1.00057 med/nlo=nan modelo=nan coc=nan Rich=+nan valor=0.297944
+  => delta_c = 1.1906124182034 +- 2.0e-08  (dif con E4 -2.9e-09, dentro: True)
+  => (2 pasos, p2=3) delta_c = 1.1906124210544 +- 1.1e-10  (dif con E4 -6.2e-12, dentro: True)
+--- cruce de Pext: exponente teorico 2 (cociente 4)
+  R=25    d*=+9.749415e-03 barra=3.1e-14 dom=nan med/dom=nan med/nlo=nan modelo=nan coc=4.235 Rich=-1.80e-04 valor=0.210782
+  R=50    d*=+2.302049e-03 barra=3.1e-15 dom=nan med/dom=nan med/nlo=nan modelo=nan coc=4.120 Rich=-2.23e-05 valor=0.195656
+  R=100   d*=+5.587875e-04 barra=2.9e-15 dom=nan med/dom=nan med/nlo=nan modelo=nan coc=4.060 Rich=-2.75e-06 valor=0.188521
+  R=200   d*=+1.376317e-04 barra=2.7e-15 dom=nan med/dom=nan med/nlo=nan modelo=nan coc=4.030 Rich=-3.42e-07 valor=0.185067
+  R=400   d*=+3.415169e-05 barra=1.1e-15 dom=nan med/dom=nan med/nlo=nan modelo=nan coc=4.015 Rich=-4.25e-08 valor=0.183369
+  R=800   d*=+8.506027e-06 barra=6.7e-16 dom=nan med/dom=nan med/nlo=nan modelo=nan coc=4.007 Rich=-5.30e-09 valor=0.182527
+  R=1600  d*=+2.122528e-06 barra=2.9e-15 dom=nan med/dom=nan med/nlo=nan modelo=nan coc=nan Rich=+nan valor=0.182108
+  => delta_c = 1.1906124157558 +- 3.7e-08  (dif con E4 -5.3e-09, dentro: True)
+  => (2 pasos, p2=3) delta_c = 1.1906124210735 +- 1.9e-10  (dif con E4 +1.3e-11, dentro: True)
+--- criterio de signo: d_0(R) = delta_0(R) - delta_c (E = 0 en la caja R)
+  R=25    d_0=-5.575901e-02 pred=-5.396714e-02 coc=1.03320
+  R=50    d_0=-2.741979e-02 pred=-2.698357e-02 coc=1.01617
+  R=100   d_0=-1.359942e-02 pred=-1.349179e-02 coc=1.00798
+  R=200   d_0=-6.772626e-03 pred=-6.745893e-03 coc=1.00396
+  R=400   d_0=-3.379608e-03 pred=-3.372946e-03 coc=1.00198
+  R=800   d_0=-1.688136e-03 pred=-1.686473e-03 coc=1.00099
+  R=1600  d_0=-8.436519e-04 pred=-8.432366e-04 coc=1.00049
+  R=3200  d_0=-4.217221e-04 pred=-4.216183e-04 coc=1.00025
+--- intervalo sin extrapolar: {'variable': 'y', 'R_par': '1600/3200', 'R_signo': 3200, 'inferior': 1.1901906989825375, 'superior': 1.190613000900743, 'ancho': 0.0004223019182053654, 'contiene_E4': True}
+--- en delta_c:
+   {'R': 25, 'E': '0.00212195', 'y': '0.268748', 'rho': '0.321422', 'P_ext': '0.200589', 'y_pred': '0.267806'}
+   {'R': 50, 'E': '0.000511522', 'y': '0.25914', 'rho': '0.309647', 'P_ext': '0.190872', 'y_pred': '0.258903'}
+   {'R': 100, 'E': '0.000125596', 'y': '0.254511', 'rho': '0.30356', 'P_ext': '0.186212', 'y_pred': '0.254452'}
+   {'R': 200, 'E': '3.11189e-05', 'y': '0.252241', 'rho': '0.300473', 'P_ext': '0.183934', 'y_pred': '0.252226'}
+   {'R': 400, 'E': '7.74507e-06', 'y': '0.251117', 'rho': '0.298918', 'P_ext': '0.182807', 'y_pred': '0.251113'}
+   {'R': 800, 'E': '1.93195e-06', 'y': '0.250557', 'rho': '0.298139', 'P_ext': '0.182248', 'y_pred': '0.250556'}
+   {'R': 1600, 'E': '4.82451e-07', 'y': '0.250278', 'rho': '0.297748', 'P_ext': '0.181969', 'y_pred': '0.250278'}
+
+================ 2s  (l=0, nivel 2),  delta_c (energia cero) = 0.3102092827139
+--- cruce de y: exponente teorico 2 (cociente 4)
+  R=25    d*=+3.287126e-02 barra=4.3e-14 dom=9.571225e-03 med/dom=3.43438 med/nlo=1.94441 modelo=-1.285771e-01 coc=8.801 Rich=-5.98e-03 valor=3.33052
+  R=50    d*=+3.734994e-03 barra=6.9e-15 dom=2.392806e-03 med/dom=1.56093 med/nlo=1.12854 modelo=3.723816e-03 coc=5.085 Rich=-2.66e-04 valor=1.88565
+  R=100   d*=+7.344958e-04 barra=8.7e-15 dom=5.982016e-04 med/dom=1.22784 med/nlo=1.03044 modelo=7.344249e-04 coc=4.448 Rich=-2.47e-05 valor=1.50874
+  R=200   d*=+1.651193e-04 barra=7.9e-15 dom=1.495504e-04 med/dom=1.10410 med/nlo=1.00759 modelo=1.651186e-04 coc=4.207 Rich=-2.70e-06 valor=1.36092
+  R=400   d*=+3.925289e-05 barra=7.5e-15 dom=3.738760e-05 med/dom=1.04989 med/nlo=1.00191 modelo=3.925288e-05 coc=4.099 Rich=-3.17e-07 valor=1.29498
+  R=800   d*=+9.575302e-06 barra=7.4e-15 dom=9.346900e-06 med/dom=1.02444 med/nlo=1.00048 modelo=9.575302e-06 coc=4.049 Rich=-3.85e-08 valor=1.26378
+  R=1600  d*=+2.364986e-06 barra=7.2e-15 dom=2.336725e-06 med/dom=1.01209 med/nlo=1.00012 modelo=2.364986e-06 coc=nan Rich=+nan valor=1.24861
+  => delta_c = 0.3102092442617 +- 2.8e-07  (dif con E4 -3.8e-08, dentro: True)
+  => (2 pasos, p2=3) delta_c = 0.3102092840865 +- 2.2e-08  (dif con E4 +1.4e-09, dentro: True)
+--- cruce de rho: exponente teorico 2 (cociente 4)
+  R=25    sin cruce
+  R=50    d*=+2.544295e-02 barra=5.2e-15 dom=1.557799e-02 med/dom=1.63326 med/nlo=nan modelo=nan coc=5.547 Rich=-2.36e-03 valor=0.428823
+  R=100   d*=+4.587033e-03 barra=5.4e-15 dom=3.894497e-03 med/dom=1.17782 med/nlo=nan modelo=nan coc=4.394 Rich=-1.37e-04 valor=0.362893
+  R=200   d*=+1.043967e-03 barra=6.8e-15 dom=9.736242e-04 med/dom=1.07225 med/nlo=nan modelo=nan coc=4.153 Rich=-1.28e-05 valor=0.330493
+  R=400   d*=+2.513661e-04 barra=7.8e-15 dom=2.434061e-04 med/dom=1.03270 med/nlo=nan modelo=nan coc=4.068 Rich=-1.39e-06 valor=0.314045
+  R=800   d*=+6.179822e-05 barra=7.3e-15 dom=6.085152e-05 med/dom=1.01556 med/nlo=nan modelo=nan coc=4.032 Rich=-1.62e-07 valor=0.305735
+  R=1600  d*=+1.532829e-05 barra=7.5e-15 dom=1.521288e-05 med/dom=1.00759 med/nlo=nan modelo=nan coc=nan Rich=+nan valor=0.301555
+  => delta_c = 0.3102091210327 +- 1.2e-06  (dif con E4 -1.6e-07, dentro: True)
+  => (2 pasos, p2=3) delta_c = 0.3102092966599 +- 2.3e-07  (dif con E4 +1.4e-08, dentro: True)
+--- cruce de Pext: exponente teorico 2 (cociente 4)
+  R=25    sin cruce
+  R=50    d*=+1.593809e-02 barra=4.1e-15 dom=nan med/dom=nan med/nlo=nan modelo=nan coc=5.695 Rich=-1.58e-03 valor=0.321135
+  R=100   d*=+2.798769e-03 barra=7.2e-15 dom=nan med/dom=nan med/nlo=nan modelo=nan coc=4.561 Rich=-1.15e-04 valor=0.23874
+  R=200   d*=+6.136495e-04 barra=7.8e-15 dom=nan med/dom=nan med/nlo=nan modelo=nan coc=4.243 Rich=-1.17e-05 valor=0.207765
+  R=400   d*=+1.446250e-04 barra=7.6e-15 dom=nan med/dom=nan med/nlo=nan modelo=nan coc=4.114 Rich=-1.34e-06 valor=0.194177
+  R=800   d*=+3.515379e-05 barra=7.4e-15 dom=nan med/dom=nan med/nlo=nan modelo=nan coc=4.055 Rich=-1.60e-07 valor=0.187803
+  R=1600  d*=+8.668504e-06 barra=7.0e-15 dom=nan med/dom=nan med/nlo=nan modelo=nan coc=nan Rich=+nan valor=0.184715
+  => delta_c = 0.3102091227902 +- 1.2e-06  (dif con E4 -1.6e-07, dentro: True)
+  => (2 pasos, p2=3) delta_c = 0.3102092908894 +- 1.4e-07  (dif con E4 +8.2e-09, dentro: True)
+--- criterio de signo: d_0(R) = delta_0(R) - delta_c (E = 0 en la caja R)
+  R=25    d_0=-3.947000e-02 pred=-3.037308e-02 coc=1.29951
+  R=50    d_0=-1.720539e-02 pred=-1.518654e-02 coc=1.13294
+  R=100   d_0=-8.067852e-03 pred=-7.593270e-03 coc=1.06250
+  R=200   d_0=-3.911744e-03 pred=-3.796635e-03 coc=1.03032
+  R=400   d_0=-1.926668e-03 pred=-1.898318e-03 coc=1.01493
+  R=800   d_0=-9.561940e-04 pred=-9.491588e-04 coc=1.00741
+  R=1600  d_0=-4.763317e-04 pred=-4.745794e-04 coc=1.00369
+  R=3200  d_0=-2.377270e-04 pred=-2.372897e-04 coc=1.00184
+--- intervalo sin extrapolar: {'variable': 'y', 'R_par': '1600/3200', 'R_signo': 3200, 'inferior': 0.3099715557488188, 'superior': 0.3102116477003097, 'ancho': 0.0002400919514909091, 'contiene_E4': True}
+--- en delta_c:
+   {'R': 25, 'E': '0.00345813', 'y': '0.437978', 'rho': '0.44838', 'P_ext': '0.37048', 'y_pred': '0.377714'}
+   {'R': 50, 'E': '0.000646865', 'y': '0.327706', 'rho': '0.381287', 'P_ext': '0.261659', 'y_pred': '0.313857'}
+   {'R': 100, 'E': '0.000140737', 'y': '0.285192', 'rho': '0.340985', 'P_ext': '0.217483', 'y_pred': '0.281929'}
+   {'R': 200, 'E': '3.29095e-05', 'y': '0.266755', 'rho': '0.319509', 'P_ext': '0.198593', 'y_pred': '0.265964'}
+   {'R': 400, 'E': '7.96281e-06', 'y': '0.258176', 'rho': '0.308507', 'P_ext': '0.189903', 'y_pred': '0.257982'}
+   {'R': 800, 'E': '1.9588e-06', 'y': '0.254039', 'rho': '0.30295', 'P_ext': '0.185739', 'y_pred': '0.253991'}
+   {'R': 1600, 'E': '4.85784e-07', 'y': '0.252008', 'rho': '0.300158', 'P_ext': '0.1837', 'y_pred': '0.251996'}
+
+================ 2p  (l=1, nivel 1),  delta_c (energia cero) = 0.2202168066066
+--- cruce de y: exponente teorico 3 (cociente 8)
+  R=25    d*=+1.476051e-03 barra=5.3e-16 dom=8.392805e-04 med/dom=1.75871 med/nlo=1.13082 modelo=1.453343e-03 coc=10.481 Rich=-4.99e-05 valor=0.836737
+  R=50    d*=+1.408247e-04 barra=8.9e-16 dom=1.049101e-04 med/dom=1.34234 med/nlo=1.05065 modelo=1.408147e-04 coc=9.297 Rich=-2.81e-06 valor=0.311498
+  R=100   d*=+1.514696e-05 barra=7.7e-16 dom=1.311376e-05 med/dom=1.15504 med/nlo=1.01425 modelo=1.514695e-05 coc=8.608 Rich=-1.53e-07 valor=0.133657
+  R=200   d*=+1.759537e-06 barra=7.5e-16 dom=1.639220e-06 med/dom=1.07340 med/nlo=1.00373 modelo=1.759537e-06 coc=8.291 Rich=-8.83e-09 valor=0.0620866
+  R=400   d*=+2.122155e-07 barra=8.3e-16 dom=2.049025e-07 med/dom=1.03569 med/nlo=1.00095 modelo=2.122155e-07 coc=8.142 Rich=-5.30e-10 valor=0.0299518
+  R=800   d*=+2.606352e-08 barra=7.3e-16 dom=2.561281e-08 med/dom=1.01760 med/nlo=1.00024 modelo=2.606352e-08 coc=8.070 Rich=-3.24e-11 valor=0.0147142
+  R=1600  d*=+3.229573e-09 barra=7.5e-16 dom=3.201601e-09 med/dom=1.00874 med/nlo=1.00006 modelo=3.229573e-09 coc=nan Rich=+nan valor=0.00729304
+  => delta_c = 0.2202168065742 +- 5.0e-10  (dif con E4 -3.2e-11, dentro: True)
+  => (2 pasos, p2=4) delta_c = 0.2202168066073 +- 2.3e-11  (dif con E4 +7.0e-13, dentro: True)
+--- cruce de Y: exponente teorico 4 (cociente 16)
+  R=25    d*=+2.021687e-04 barra=5.3e-16 dom=1.711888e-04 med/dom=1.18097 med/nlo=nan modelo=1.951651e-04 coc=16.142 Rich=-1.19e-07 valor=16.8058
+  R=50    d*=+1.252443e-05 barra=7.9e-16 dom=1.069930e-05 med/dom=1.17058 med/nlo=nan modelo=1.252204e-05 coc=17.141 Rich=-5.56e-08 valor=12.993
+  R=100   d*=+7.306528e-07 barra=7.5e-16 dom=6.687063e-07 med/dom=1.09264 med/nlo=nan modelo=7.306507e-07 coc=16.700 Rich=-2.04e-09 valor=11.3162
+  R=200   d*=+4.375121e-08 barra=7.8e-16 dom=4.179414e-08 med/dom=1.04683 med/nlo=nan modelo=4.375121e-08 coc=16.366 Rich=-6.52e-11 valor=10.5809
+  R=400   d*=+2.673319e-09 barra=7.5e-16 dom=2.612134e-09 med/dom=1.02342 med/nlo=nan modelo=2.673319e-09 coc=16.185 Rich=-2.04e-12 valor=10.2396
+  R=800   d*=+1.651689e-10 barra=7.7e-16 dom=1.632584e-10 med/dom=1.01170 med/nlo=nan modelo=1.651689e-10 coc=16.093 Rich=-6.36e-14 valor=10.0753
+  R=1600  d*=+1.026339e-11 barra=7.8e-16 dom=1.020365e-11 med/dom=1.00585 med/nlo=nan modelo=1.026331e-11 coc=nan Rich=+nan valor=9.99477
+  => delta_c = 0.2202168066065 +- 2.0e-12  (dif con E4 -9.1e-14, dentro: True)
+  => (2 pasos, p2=5) delta_c = 0.2202168066066 +- 3.6e-15  (dif con E4 -2.7e-14, dentro: False)
+--- cruce de Pi: exponente teorico 3 (cociente 8)
+  R=25    d*=+2.983709e-03 barra=1.1e-14 dom=4.191905e-03 med/dom=0.71178 med/nlo=nan modelo=nan coc=5.436 Rich=+2.01e-04 valor=5.09811
+  R=50    d*=+5.488327e-04 barra=1.0e-15 dom=5.239882e-04 med/dom=1.04741 med/nlo=nan modelo=nan coc=7.987 Rich=+1.23e-07 valor=4.16757
+  R=100   d*=+6.871170e-05 barra=5.9e-16 dom=6.549852e-05 med/dom=1.04906 med/nlo=nan modelo=nan coc=8.172 Rich=-2.07e-07 valor=3.50377
+  R=200   d*=+8.407962e-06 barra=5.8e-16 dom=8.187315e-06 med/dom=1.02695 med/nlo=nan modelo=nan coc=8.103 Rich=-1.53e-08 valor=3.20313
+  R=400   d*=+1.037625e-06 barra=2.1e-15 dom=1.023414e-06 med/dom=1.01389 med/nlo=nan modelo=nan coc=8.054 Rich=-1.00e-09 valor=3.06434
+  R=800   d*=+1.288256e-07 barra=5.8e-15 dom=1.279268e-07 med/dom=1.00703 med/nlo=nan modelo=nan coc=8.028 Rich=-6.39e-11 valor=2.99785
+  R=1600  d*=+1.604733e-08 barra=1.2e-15 dom=1.599085e-08 med/dom=1.00353 med/nlo=nan modelo=nan coc=nan Rich=+nan valor=2.96532
+  => delta_c = 0.2202168065427 +- 9.4e-10  (dif con E4 -6.4e-11, dentro: True)
+  => (2 pasos, p2=4) delta_c = 0.2202168066053 +- 5.0e-11  (dif con E4 -1.3e-12, dentro: True)
+--- criterio de signo: d_0(R) = delta_0(R) - delta_c (E = 0 en la caja R)
+  R=25    d_0=-4.793244e-03 pred=-5.035683e-03 coc=0.95186
+  R=50    d_0=-6.256056e-04 pred=-6.294604e-04 coc=0.99388
+  R=100   d_0=-7.862311e-05 pred=-7.868255e-05 coc=0.99924
+  R=200   d_0=-9.834391e-06 pred=-9.835318e-06 coc=0.99991
+  R=400   d_0=-1.229400e-06 pred=-1.229415e-06 coc=0.99999
+  R=800   d_0=-1.536766e-07 pred=-1.536768e-07 coc=1.00000
+  R=1600  d_0=-1.920960e-08 pred=-1.920961e-08 coc=1.00000
+  R=3200  d_0=-2.401201e-09 pred=-2.401201e-09 coc=1.00000
+--- intervalo sin extrapolar: {'variable': 'Y', 'R_par': '1600/3200', 'R_signo': 3200, 'inferior': 0.2202168042053723, 'superior': 0.2202168066168363, 'ancho': 2.4114639891681033e-09, 'contiene_E4': True}
+--- en delta_c:
+   {'R': 25, 'E': '0.00103339', 'y': '0.13088', 'rho': '0.349599', 'P_ext': '0.193532', 'Y': '1.62847', 'Y_pred': '1.47593', 'Pi': '4.8383', 'Pi_sobre_fijo': '1.64946', 'Pi_pred_rel': '1.59507', 'y_meseta': '0.593729'}
+   {'R': 50, 'E': '0.000101923', 'y': '0.0516348', 'rho': '0.241554', 'P_ext': '0.0795707', 'Y': '1.28493', 'Y_pred': '1.23797', 'Pi': '3.97854', 'Pi_sobre_fijo': '1.35635', 'Pi_pred_rel': '1.29754', 'y_meseta': '1.19027'}
+   {'R': 100, 'E': '1.12122e-05', 'y': '0.0227207', 'rho': '0.15647', 'P_ext': '0.0341818', 'Y': '1.13081', 'Y_pred': '1.11898', 'Pi': '3.41818', 'Pi_sobre_fijo': '1.16532', 'Pi_pred_rel': '1.14877', 'y_meseta': '1.89711'}
+   {'R': 200, 'E': '1.31676e-06', 'y': '0.0106733', 'rho': '0.0975132', 'P_ext': '0.0158181', 'Y': '1.06241', 'Y_pred': '1.05949', 'Pi': '3.16361', 'Pi_sobre_fijo': '1.07853', 'Pi_pred_rel': '1.07438', 'y_meseta': '2.02932'}
+   {'R': 400, 'E': '1.59646e-07', 'y': '0.00517618', 'rho': '0.0590116', 'P_ext': '0.00761346', 'Y': '1.03047', 'Y_pred': '1.02975', 'Pi': '3.04538', 'Pi_sobre_fijo': '1.03822', 'Pi_pred_rel': '1.03719', 'y_meseta': '2.04379'}
+   {'R': 800, 'E': '1.96572e-08', 'y': '0.00254937', 'rho': '0.0348564', 'P_ext': '0.00373571', 'Y': '1.01505', 'Y_pred': '1.01487', 'Pi': '2.98856', 'Pi_sobre_fijo': '1.01885', 'Pi_pred_rel': '1.0186', 'y_meseta': '2.04551'}
+   {'R': 1600, 'E': '2.43883e-09', 'y': '0.00126518', 'rho': '0.0201777', 'P_ext': '0.00185045', 'Y': '1.00748', 'Y_pred': '1.00744', 'Pi': '2.96072', 'Pi_sobre_fijo': '1.00936', 'Pi_pred_rel': '1.0093', 'y_meseta': '2.04572'}
+
+================ 3d  (l=2, nivel 1),  delta_c (energia cero) = 0.0913451207717
+--- cruce de y: exponente teorico 5 (cociente 32)
+  R=25    d*=+3.779150e-03 barra=2.9e-16 dom=5.583193e-03 med/dom=0.67688 med/nlo=0.25707 modelo=1.554291e-03 coc=21.723 Rich=+5.77e-05 valor=2.54898
+  R=50    d*=+1.739706e-04 barra=3.8e-16 dom=1.744748e-04 med/dom=0.99711 med/nlo=0.82808 modelo=1.594681e-04 coc=31.421 Rich=+1.03e-07 valor=0.433228
+  R=100   d*=+5.536729e-06 barra=3.6e-16 dom=5.452337e-06 med/dom=1.01548 med/nlo=0.99021 modelo=5.535231e-06 coc=32.403 Rich=-2.22e-09 valor=0.0544534
+  R=200   d*=+1.708732e-07 barra=3.4e-16 dom=1.703855e-07 med/dom=1.00286 med/nlo=0.99967 modelo=1.708732e-07 coc=32.079 Rich=-1.36e-11 valor=0.00671735
+  R=400   d*=+5.326615e-09 barra=3.9e-16 dom=5.324548e-09 med/dom=1.00039 med/nlo=0.99999 modelo=5.326615e-09 coc=32.011 Rich=-5.82e-14 valor=0.000837578
+  R=800   d*=+1.664004e-10 barra=3.8e-16 dom=1.663921e-10 med/dom=1.00005 med/nlo=1.00000 modelo=1.664004e-10 coc=32.001 Rich=-2.26e-16 valor=0.000104662
+  R=1600  d*=+5.199793e-12 barra=3.7e-16 dom=5.199754e-12 med/dom=1.00001 med/nlo=1.00000 modelo=5.199786e-12 coc=nan Rich=+nan valor=1.30822e-05
+  => delta_c = 0.0913451207717 +- 5.8e-14  (dif con E4 +3.2e-14, dentro: True)
+  => (2 pasos, p2=8) delta_c = 0.0913451207717 +- 5.1e-15  (dif con E4 +3.2e-14, dentro: False)
+--- cruce de Y: exponente teorico 8 (cociente 256)
+  R=25    d*=-1.764617e-04 barra=3.5e-16 dom=6.831074e-04 med/dom=-0.25832 med/nlo=0.03450 modelo=-3.051765e-04 coc=280.838 Rich=+6.12e-08 valor=26706.3
+  R=50    d*=-6.283397e-07 barra=3.8e-16 dom=2.668388e-06 med/dom=-0.23548 med/nlo=0.20991 modelo=-1.871266e-06 coc=nan Rich=+nan valor=40517
+  R=100   d*=+5.258874e-09 barra=3.7e-16 dom=1.042339e-08 med/dom=0.50453 med/nlo=1.07447 modelo=5.122349e-09 coc=148.149 Rich=+1.50e-11 valor=41949.5
+  R=200   d*=+3.549719e-11 barra=3.7e-16 dom=4.071638e-11 med/dom=0.87182 med/nlo=1.00510 modelo=3.549764e-11 coc=230.655 Rich=+1.53e-14 valor=41577.6
+  R=400   d*=+1.538970e-13 barra=3.5e-16 dom=1.590483e-13 med/dom=0.96761 med/nlo=1.00079 modelo=1.538765e-13 coc=242.053 Rich=+3.48e-17 valor=41497.3
+  R=800   d*=+6.357976e-16 barra=3.7e-16 dom=6.212826e-16 med/dom=1.02336 med/nlo=1.03192 modelo=6.161844e-16 coc=87.327 Rich=+4.82e-18 valor=41486.2
+  R=1600  d*=+7.280655e-18 barra=3.7e-16 dom=2.426885e-18 med/dom=3.00000 med/nlo=3.00623 modelo=2.421882e-18 coc=nan Rich=+nan valor=41484.7
+  => delta_c = 0.0913451207717 +- 1.5e-11  (dif con E4 +4.8e-14, dentro: True)
+--- cruce de Pi: exponente teorico 5 (cociente 32)
+  R=25    sin cruce
+  R=50    d*=-1.031715e-03 barra=7.1e-17 dom=6.174564e-04 med/dom=-1.67091 med/nlo=nan modelo=nan coc=130.142 Rich=+2.51e-05 valor=19799.6
+  R=100   d*=-7.927632e-06 barra=3.8e-16 dom=1.929551e-05 med/dom=-0.41085 med/nlo=nan modelo=nan coc=nan Rich=+nan valor=28345.5
+  R=200   d*=+4.733615e-07 barra=3.7e-14 dom=6.029848e-07 med/dom=0.78503 med/nlo=nan modelo=nan coc=26.351 Rich=+3.27e-09 valor=28726.7
+  R=400   d*=+1.796396e-08 barra=1.0e-14 dom=1.884328e-08 med/dom=0.95334 med/nlo=nan modelo=nan coc=30.871 Rich=+2.12e-11 valor=28640.7
+  R=800   d*=+5.819093e-10 barra=1.2e-13 dom=5.888524e-10 med/dom=0.98821 med/nlo=nan modelo=nan coc=31.717 Rich=+1.67e-13 valor=28627.5
+  R=1600  d*=+1.834675e-11 barra=4.0e-12 dom=1.840164e-11 med/dom=0.99702 med/nlo=nan modelo=nan coc=nan Rich=+nan valor=28625.8
+  => delta_c = 0.0913451207929 +- 3.3e-09  (dif con E4 +2.1e-11, dentro: True)
+--- criterio de signo: d_0(R) = delta_0(R) - delta_c (E = 0 en la caja R)
+  R=25    d_0=-7.616086e-03 pred=-1.914238e-02 coc=0.39787
+  R=50    d_0=-5.136977e-04 pred=-5.981992e-04 coc=0.85874
+  R=100   d_0=-1.853905e-05 pred=-1.869373e-05 coc=0.99173
+  R=200   d_0=-5.840222e-07 pred=-5.841790e-07 coc=0.99973
+  R=400   d_0=-1.825544e-08 pred=-1.825559e-08 coc=0.99999
+  R=800   d_0=-5.704871e-10 pred=-5.704873e-10 coc=1.00000
+  R=1600  d_0=-1.782770e-11 pred=-1.782773e-11 coc=1.00000
+  R=3200  d_0=-5.570822e-13 pred=-5.571165e-13 coc=0.99994
+--- intervalo sin extrapolar: {'variable': 'Y', 'R_par': '400/800', 'R_signo': 3200, 'inferior': 0.09134512077117515, 'superior': 0.09134512077188613, 'ancho': 7.109791881064898e-13, 'contiene_E4': True}
+--- en delta_c:
+   {'R': 25, 'E': '0.00279626', 'y': '0.35415', 'rho': '0.491681', 'P_ext': '0.462204', 'Y': '0.65825', 'Y_pred': '2.26429', 'Pi': '7221.93', 'Pi_sobre_fijo': '0.25229', 'Pi_pred_rel': '2.76225', 'y_meseta': '1.12217'}
+   {'R': 50, 'E': '0.000129812', 'y': '0.0657634', 'rho': '0.349612', 'P_ext': '0.169201', 'Y': '0.977863', 'Y_pred': '1.15804', 'Pi': '21150.1', 'Pi_sobre_fijo': '0.738853', 'Pi_pred_rel': '1.22028', 'y_meseta': '1.84815'}
+   {'R': 100, 'E': '4.19376e-06', 'y': '0.00849833', 'rho': '0.202798', 'P_ext': '0.0284259', 'Y': '1.01092', 'Y_pred': '1.01975', 'Pi': '28425.9', 'Pi_sobre_fijo': '0.993026', 'Pi_pred_rel': '1.02754', 'y_meseta': '3.10765'}
+   {'R': 200, 'E': '1.29922e-07', 'y': '0.00105311', 'rho': '0.106182', 'P_ext': '0.00358813', 'Y': '1.00218', 'Y_pred': '1.00247', 'Pi': '28705', 'Pi_sobre_fijo': '1.00278', 'Pi_pred_rel': '1.00344', 'y_meseta': '3.35188'}
+   {'R': 400, 'E': '4.05244e-09', 'y': '0.000131391', 'rho': '0.0537868', 'P_ext': '0.000447459', 'Y': '1.0003', 'Y_pred': '1.00031', 'Pi': '28637.4', 'Pi_sobre_fijo': '1.00041', 'Pi_pred_rel': '1.00043', 'y_meseta': '3.36512'}
+   {'R': 800, 'E': '1.26606e-10', 'y': '1.64196e-05', 'rho': '0.0269874', 'P_ext': '5.59123e-05', 'Y': '1.00004', 'Y_pred': '1.00004', 'Pi': '28627.1', 'Pi_sobre_fijo': '1.00005', 'Pi_pred_rel': '1.00005', 'y_meseta': '3.36562'}
+   {'R': 1600, 'E': '3.95629e-12', 'y': '2.05238e-06', 'rho': '0.0135059', 'P_ext': '6.98871e-06', 'Y': '1', 'Y_pred': '1', 'Pi': '28625.7', 'Pi_sobre_fijo': '1.00001', 'Pi_pred_rel': '1.00001', 'y_meseta': '3.36563'}
+modo libre: {'0': {'rho': 0.5, 'P_ext': 0.5000000000000001, 'y': 1.0, 'tau_escalon': 4.934802200544679}, '1': {'rho': 0.5916671992456877, 'P_ext': 0.7157777610989051, 'y': 2.0457485159382958, 'tau_escalon': 10.095364278213316}, '2': {'rho': 0.647533526892082, 'P_ext': 0.8456109846183697, 'y': 3.365632558747946, 'tau_escalon': 16.608730957134185}}
+tiempo 2.4682178497314453

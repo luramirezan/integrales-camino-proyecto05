@@ -1,0 +1,6 @@
+{
+ "script": "r05_verifica_nodos.py",
+ "casos": [],
+ "total": 156,
+ "correctos": 156
+}

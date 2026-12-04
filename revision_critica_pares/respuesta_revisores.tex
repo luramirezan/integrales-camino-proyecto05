@@ -1,0 +1,141 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}
+\usepackage[scaled=0.92]{helvet}
+\usepackage{microtype,amsmath,amssymb,booktabs,array,enumitem}
+\usepackage[left=2cm,right=2cm,top=2cm,bottom=2cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\sffamily\bfseries\large}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalfont\sffamily\bfseries}{}{0em}{}
+\setlist{itemsep=1pt,topsep=2pt}
+\newcommand{\ee}[2]{#1\times10^{#2}}
+\newcommand{\dc}{\delta_c}
+\newcommand{\mr}{\langle r\rangle}
+\newcommand{\veredicto}[1]{\noindent\textsf{\textbf{Veredicto:}} #1\par\smallskip}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+
+\begin{document}
+{\sffamily\bfseries\Large Respuesta a la revisión crítica del Proyecto 05\par}
+\vspace{2pt}
+{\sffamily Umbral de ligadura en un potencial tipo Yukawa: cruce de cajas y momento angular\par}
+{\sffamily\small J. S. Calixto Pernett y L. F. Ramírez Andrade · 9 de diciembre de 2026\par}
+\vspace{6pt}
+
+Agradecemos al grupo revisor un informe extenso, con verificación numérica propia y propuestas concretas. Lo tomamos como lo que es: una revisión que mejora el artículo. Para responder no nos quedamos en el texto: \textbf{recalculamos cada punto con código independiente} (disparo propio en doble precisión y con \texttt{mpmath}, solucionador radial propio, derivación simbólica con \texttt{sympy}), y cada cifra de esta respuesta sale de un script. Donde tienen razón lo decimos y lo corregimos; donde no, damos el cálculo.
+
+\textbf{Resumen.} De los 18 puntos (M1--M8, C1--C10), en 12 tienen razón, en 6 tienen razón parcial y en ninguno la crítica carece de fundamento. Lo que cambia de fondo: (i)~añadimos las curvas $E_0(\delta)$ y $\mr(\delta)$; (ii)~el «intervalo» pasa a ser una estimación con cifras acordes, separada de la ventana rigurosa $1.1906107<\dc<1.24305$; (iii)~la prueba de artefacto se rehízo como protocolo ciego a ambos lados de $\dc$; (iv)~corregimos la ec.~(7) para $\ell=1$ con el coeficiente exacto que derivamos. Lo que no cambia: el núcleo numérico, que ustedes reprodujeron y nosotros también. La versión revisada sigue en 6 páginas, más el anexo de IA.
+
+\section{Críticas mayores}
+
+\subsection{M1. Falta el entregable central (curvas de $E_0$ y $\mr$)}
+\veredicto{Tienen razón.}
+Las cuatro figuras entregadas no mostraban $E_0(\delta)$ ni $\mr(\delta)$ de $\delta=0$ a $\dc$. Las curvas existían en la fase~3 (con los dos métodos), pero se perdieron al recortar el artículo a 6 páginas. Añadimos una figura nueva (Fig.~2) con dos paneles. (a)~$E_0(\delta)$: disparo sin malla en volumen infinito, los nueve puntos de la integral de camino y el límite de Coulomb $-1/2$. Lleva un recuadro con $\sqrt{-2E_0}/\Delta\to c$. (b)~$\mr$ frente a $\Delta$ en log--log, con la recta $1/(2c\Delta)$ y las cajas $R=100$, 400 y 1600 despegándose y saturando en $0.297R$. Un ajuste $\kappa=c\Delta+b\Delta^2$ con $\Delta<10^{-3}$ da $c=0.741192$, y en $\Delta=10^{-8}$ resulta $\mr\kappa=0.500000$.
+
+\subsection{M2. El «intervalo» no es una cota; la comparación 3×/55× es engañosa}
+\veredicto{Tienen razón en (a), (b) y (c); razón parcial en (d) y (e).}
+\begin{itemize}[leftmargin=*]
+\item \textbf{(a) Estimación, no cota.} Es cierto: la ec.~(8) es centro $\pm$ una barra que suma linealmente sistemáticos, sin cobertura definida, y nueve cifras sobraban. Ahora escribimos $\dc=1.19061(7)$ (variante P, antes A) y $1.190612(4)$ (variante D, antes B), y decimos explícitamente que son estimaciones.
+\item \textbf{(b) Extremo inferior excluido.} También es cierto, y lo comprobamos con cuidado. En el resumen de Gomes et al.\ (PRA 50, 228) aparecen dos números. El $1.19061227\pm\ee{4}{-8}$ sale de exponentes críticos y \emph{no} es una cota. El $1.19061074$ es la transición ligado/no ligado de su función de prueba y \emph{sí} es una cota inferior variacional. Lo reprodujimos: con su función de prueba el funcional cambia de signo en $\delta=1.190610738$. Nuestro Ritz con 24 exponenciales da 1.1906105. La ventana rigurosa es $1.1906107<\dc<1.24305$ y aparece así en el texto.
+\item \textbf{(c) 3×/55×.} La aritmética era correcta, pero comparaba una cota unilateral rigurosa con el ancho de una estimación. Retiramos la comparación como medida de ventaja y la dejamos solo como escala, con esa salvedad. La comparación homogénea es la de M3: misma regla, mismas cajas.
+\item \textbf{(d) Sesgo de B.} El sesgo existe y no estaba corregido. Pero es $\propto1/R^2$, como el término dominante, y la extrapolación de Richardson con exponente~2 lo absorbe: el error de $\hat\delta$ es $-\ee{5.5}{-6}$ sin pared y $-\ee{4.1}{-6}$ con ella. Solo contaminaba el «cruce corregido con constantes», que retiramos (ver M3).
+\item \textbf{(e) «Cada cruce crudo es una cota superior».} Es asintótico, no un teorema, y lo matizamos. Con el disparo exacto la desigualdad se cumple en los 11 pares de $R=5$ a 3200. El $1.1906083$ del método A está a 0.03 barras de $\dc$: es ruido de la barra, no un contraejemplo.
+\end{itemize}
+
+\subsection{M3. Circularidad y prueba no ciega}
+\veredicto{Razón parcial. La circularidad de la variante con constantes y el punto único son ciertos; la variante sin constantes supera el protocolo ciego que proponen.}
+Hicimos exactamente el experimento que sugieren, con el solucionador radial (la integral de camino es demasiado cara para un barrido). La regla quedó escrita en la cabecera del script antes de calcular y no usa constantes del umbral. Los cruces se buscan en un corchete ciego $[1.0,1.4]$.
+\begin{itemize}[leftmargin=*]
+\item Estimador: $\hat\delta=\delta_2^*-(\delta_1^*-\delta_2^*)/3$.
+\item Barra: $b=(\delta_1^*-\delta_2^*)(1/3-1/7)$, la sensibilidad a una unidad en el exponente.
+\item Veredicto: ligado si $\delta<\hat\delta-b$, no ligado si $\delta>\hat\delta+b$, indeciso si no.
+\end{itemize}
+Probamos 12 valores, $\dc\pm\{10^{-2},\ee{3}{-3},10^{-3},\ee{3}{-4},10^{-4},\ee{3}{-5}\}$:
+
+\begin{center}\small
+\begin{tabular}{lccccc}
+\toprule
+Conjunto de cajas & $\hat\delta-\dc$ & $b$ & Ligados (L/NL/ind.) & No ligados (L/NL/ind.) & Signo decide\\
+\midrule
+25/50/100 & $-\ee{4.5}{-5}$ & $\ee{3.8}{-4}$ & 3/0/3 & 0/3/3 & 0 de 12\\
+50/100/200 & $-\ee{5.5}{-6}$ & $\ee{9.0}{-5}$ & 5/0/1 & 0/5/1 & 1 de 12\\
+100/200/400 & $-\ee{6.7}{-7}$ & $\ee{2.2}{-5}$ & 6/0/0 & 0/6/0 & 1 de 12\\
+50/100/200 + pared $c_w$, barra P & $-\ee{4.1}{-6}$ & $\ee{2.3}{-4}$ & 4/0/2 & 0/4/2 & 1 de 12\\
+50/100/200 + pared $c_w$, barra D & $-\ee{4.1}{-6}$ & $\ee{7.4}{-5}$ & 5/0/1 & 0/5/1 & 1 de 12\\
+\bottomrule
+\end{tabular}
+\end{center}
+En 84 decisiones no hay ningún veredicto erróneo. Del lado no ligado el signo no decide nunca. La resolución queda declarada: indeciso por debajo de $|\Delta|\approx\ee{3}{-4}$ (barra P) o $10^{-4}$ (barra D). El sesgo por despreciar $\beta/R^3$ que ustedes estiman ($-4\beta/3R_2^3$) lo confirmamos en $-\ee{5.5}{-6}$, es decir $0.12\,b$. Retiramos del texto el «cruce corregido con constantes» y su margen de 1.5 barras. Lo que queda es la regla sin constantes, con $\delta=1.19$ a 2.7 (P) y 8.3 (D) barras.
+
+En la onda~p (ocho casos) la barra se fijó después de ver los datos y así lo declaramos ahora. El cruce crudo del par 50/100 acierta 7 de 8.
+
+\subsection{M4. El método de referencia no está documentado}
+\veredicto{Razón parcial. La documentación faltaba; numéricamente no hay error, y «solución exterior exacta» es correcto porque el potencial se corta donde $e^{-\delta r}<10^{-18}$.}
+\begin{itemize}[leftmargin=*]
+\item \textbf{Qué hace el código.} Serie de Frobenius hasta $r_0=10^{-3}$; DOP853 con rtol $10^{-13}$, en doble precisión; empalme en $r_m=42/\delta$ (191 en el 2p y 460 en el 3d) con $A\,r^{-\ell}+B\,r^{\ell+1}$; $\dc$ es la raíz de $B(\delta)$. Está ahora en el texto (§2.2).
+\item \textbf{Sensibilidad.} Reproducimos su tabla del 2p ($r_m=20$: $-\ee{2.18}{-4}$; 40: $-\ee{4.23}{-7}$; 60: $-\ee{1.66}{-9}$). Nuestro $r_m=191$ está muy por encima de su $r_m\ge120$. Variar $r_m$, la tolerancia (de $10^{-12}$ a $\ee{3}{-14}$), el integrador o el arranque mueve $\dc$ a lo sumo $\ee{2.5}{-14}$. Con \texttt{mpmath} a 30 cifras obtenemos $1.190612421060617705$. La barra de los 13 dígitos publicados es $\pm\ee{3}{-14}$.
+\item \textbf{Edwards et al.} Seguimos su sugerencia y reprodujimos su procedimiento ($g(r_0)=r_0$, $g'(r_0)=1$, $r_0=10^{-10}$). Con rtol $10^{-13}$ sale $1.190612421061$ para cualquier $r_{\max}\ge25$. Si el signo de $g'$ se mira a un $r_{\max}$ finito, el umbral aparente baja como $\dc-2e^{-\delta r}/(c\delta r)$: con $r_{\max}=11.49$ sale \emph{exactamente} su $1.1906122105$, y su horquilla corresponde a $r_{\max}\in[11.491,11.495]$. Con tolerancias de $\sim10^{-8}$ (LSODA) aparece un sesgo de $-1.7$ a $\ee{-2.9}{-7}$, del mismo signo y orden. Su Sec.~5 no da $r_{\max}$ ni tolerancias, así que no podemos decidir cuál de las dos es la causa, pero la discrepancia ya no está «sin causa»: es numérica y está de su lado.
+\item \textbf{Solucionador radial.} Usa diferencias de tres puntos en $r_j=jh$ con $u(0)=u(R)=0$, sin trato especial del nodo $r=h$ (orden~2 medido en Coulomb), y Richardson con $h=1/80,1/160$ cerca del umbral ($1/40,1/80$ lejos, donde basta). Una precisión: el «orden de malla 4.00» que ustedes atribuyen al radial es el de la cuadratura de Nyström de la integral de camino ($h=0.04$, 0.02). El texto entregado era ambiguo y ahora lo dice.
+\end{itemize}
+
+\subsection{M5. Error de escala en la ec.~(7) para $\ell=1$}
+\veredicto{Razón parcial. Tienen razón en la ec.~(7); no en que la barra de la prueba en onda~p usara un término mal escalado.}
+\begin{itemize}[leftmargin=*]
+\item \textbf{La ley.} Confirmamos sus desviaciones (+18.1\,\%, +17.1\,\%, +9.26\,\%, +4.68\,\%, +2.34\,\%, \dots). La potencia local entre $R=100$ y 1600 es 0.98--1.00, es decir $1/R$. Derivamos el coeficiente exacto con \texttt{sympy}:
+\[\delta^*_Y-\dc=\frac{27A^4}{140S}R^{-4}\Big[1+\frac{99A^2}{70R}+O(R^{-2})\Big],\qquad \frac{99A^2}{70}=9.349.\]
+Su intuición sobre el origen era correcta: es el segundo orden en la norma del estado recortado, más el término $x^4$ de la condición de caja. El término de forma solo entra a orden $R^{-2}$. Su «$\approx9.4$» es este 9.349.
+\item \textbf{Tabla 3.} El $+\ee{2.9}{-3}$ del 2p-$Y$ era exactamente $9.349/3200$, como señalan: esa fila se había comparado solo con el término dominante. Con la corrección $1/R$ el residuo es $+\ee{1.2}{-6}$.
+\item \textbf{$\ell=2$.} La forma $[1-\gamma_Y/R^2]$ es correcta y faltaba el número: $\gamma_Y=\ee{5.30}{3}$, compatible con sus $-49.6\,\%$ y $-12.7\,\%$.
+\item \textbf{La barra de la Fig.~4 (ahora Fig.~5).} El código no usaba $\gamma_Y/R^2$: sumaba el término dominante por $(9A^2/5)/R$, una cota $\propto1/R$ con coeficiente 11.9, mayor que el exacto 9.35, y que cubre el resto real ($\ee{2.55}{-6}$ frente a $\ee{1.83}{-6}$ en el par 50/100). Rehicimos los veredictos. Con esa barra son 8 de 8 (par 50/100) y 1 de 8 (par 25/50); con el coeficiente exacto, 8 y 2; con la corrección $1/R$ aplicada al cruce, 8 y 5. Ninguno es erróneo. Es cierto que esas cajas trabajan con correcciones del 9--17\,\%, y el texto lo refleja.
+\end{itemize}
+
+\subsection{M6. Integral de camino: documentación, pared y error}
+\veredicto{Tienen razón en la documentación y en la pared; razón parcial en la precisión.}
+\begin{itemize}[leftmargin=*]
+\item \textbf{$\rho_\ell$.} Se tabula diagonalizando $H_\ell$ en red dentro de una caja $R_B=14$ ($h_{\rm tab}=0.01$ y 0.005, Richardson en $h_{\rm tab}^2$) para $r,r'\le10$; fuera, con la aproximación de extremos y Wigner--Kirkwood. Las dos redes difieren a lo sumo $10^{-4}$, y sin ese Richardson el test de Coulomb falla por $\ee{3}{-5}$: el test sí ve errores de la tabla. «LU en banda» es una iteración inversa con desplazamiento usando la LU en banda de LAPACK, necesaria para $N=319\,999$ ($R=6400$). Ambas cosas están ahora en el texto y en la leyenda.
+\item \textbf{Métricas.} Todas son energías absolutas. El «$\ee{2.2}{-7}$ de Coulomb» era $h=0.02$ sin extrapolar; con la receta de producción es $\ee{5}{-9}$. Hulthén da $\le\ee{5}{-9}$ en $\delta=0.2$, 1 y 1.5. El «$\ee{1.8}{-8}$» es la diferencia absoluta en la misma caja y su máximo está en $\delta=1.0$ ($\ee{1.7}{-6}$ relativo). En $\delta=1.19$, $R=3200$, la diferencia es $\ee{1.6}{-9}$ (2\,\%), no el 18\,\% que temían.
+\item \textbf{Pared difusa.} Su estimación es correcta: el corrimiento es $-\pi^2c_w/(8cR^2)$ (su 1.67 es $\pi^2/(8c)=1.664$), un 12.6\,\% de $\alpha_y$. Encontramos además el residuo de $-h/2$ bajo Richardson: con $R_{\rm ef}=R+0.103$ la predicción acierta al 1\,\% el sesgo observado de D. Como es $\propto1/R^2$, no sesga la extrapolación (M2d).
+\item \textbf{Precisión.} Las barras de P crecen con $R$ porque la barra de $E_0$ se multiplica por $R^2$ al pasar a $y$; el texto lo explicaba. El 22\,\% de $E_0$ en $R=12800$ es una barra conservadora: frente al disparo exacto ($-\ee{1.03028}{-7}$) el error real es 1.6\,\%.
+\item \textbf{Positividad.} Aceptamos la observación: con evaluación determinista, la positividad no es lo que hace funcionar el método. Lo presentamos como matriz de transferencia con acción de pares.
+\end{itemize}
+
+\subsection{M7. Controles fallidos, auditoría con IA y reproducibilidad}
+\veredicto{Razón parcial: lo que pide el enunciado se hizo, pero el artículo no lo documentaba.}
+\begin{itemize}[leftmargin=*]
+\item \textbf{Controles.} Recontamos las ocho tablas y el total cuadra: $471=395+49+27$. Por bloque (pasan/total): fases 2--3, 28/40; contexto, 9/12; cruce en onda~s, 27/31; perfiles, 29/32; extensión según $\ell$, 105/129; Feynman--Kac, 34/43; cruce generalizado con disparo, 111/113; con integral de camino, 52/71. Los fallos vienen de la pared sin imagen, del corte de banda, de pisos de redondeo y de estimadores mal planteados, y ninguno cambia una conclusión. Al recontar encontramos algo en nuestra contra que no estaba en su informe: en el cruce generalizado, 119 tolerancias se fijaron después de ver los datos. Ahora lo dice el artículo, y el anexo lo matiza.
+\item \textbf{IA.} En la fase~1 se pidió a la IA una lista de 19 límites físicos y se verificó cada uno con un script: 14 confirmados, 3 precisados ($c=0.741$ y no 0.75; $\mr\simeq1/2\kappa$ solo asintótica; el término $a^2$ del suavizado), 1 diferido a la fase~2 y 1 corregido. El corregido: sin la longitud de dispersión, el test $E_0R^2\to\pi^2/2$ declara falsos «no ligados». En la fase~3, Gemini auditó los autovalores cercanos a cero con 7 hallazgos: 6 se refutaron calculando y 1 obligó a calcular en $R=6400$ y 12800. Todo está en las bitácoras y en el repositorio, y ahora se resume en el artículo.
+\item \textbf{Repositorio.} Tienen razón. Etiquetaremos la versión revisada y citaremos el commit; las carpetas de la fase~4 se integrarán a la rama principal.
+\end{itemize}
+
+\subsection{M8. Alcance y novedad}
+\veredicto{Razón parcial.}
+\begin{itemize}[leftmargin=*]
+\item \textbf{Novedad.} Verificamos las referencias. Serra, Neirotti y Kais (1998) y Moy, Carignano y Kais (2008) ya localizan el punto crítico por cruces, con el tamaño de la base como parámetro; Serra y Kais (2000) usa colapso de datos. Acotamos la novedad a la pared dura espacial con coeficientes del rango efectivo y a la variable $Y$ para $\ell\ge1$, y citamos los tres trabajos y la reseña de Kais y Serra (2003). El método de la pared esférica se atribuye ahora también a Carlson, Pandharipande y Wiringa (1984).
+\item \textbf{Umbrales 2s, 2p y 3d.} Coinciden con Díaz, Fernández y Castro (J. Phys. A 24, 2061, 1991) en todas sus cifras (0.310209, 0.220216806, 0.091345120), y así se dice ahora.
+\item \textbf{Cotas «propias».} Justo: la prueba $e^{-r/b}$ es la de Harris (1962), ahora citada, y usamos la de Gomes et al.\ como mejor cota inferior. Nuestro Ritz queda como control.
+\item \textbf{Ref.~[9].} No encontramos que se haya publicado en revista; la marcamos como manuscrito y añadimos la reseña de 2003.
+\item \textbf{Prioridades.} Discrepamos en parte. Las extensiones a $\ell\ge1$ y al 2s fueron una indicación del profesor (centrar el artículo en lo original). Con M1 resuelto y los métodos documentados, el balance mejora sin quitarlas.
+\end{itemize}
+
+\section{Cálculos, consistencia y presentación}
+\begin{description}[leftmargin=1.2em,style=nextline]
+\item[C1. Pendiente 6.597 — Tienen razón.] El $6.597\pm0.001$ es un ajuste en la última década de $\kappa$ ($\kappa<\ee{7.5}{-5}$, 9 puntos), y el $\pm$ es el error estándar del ajuste. En el barrido completo la pendiente local sube de 3.6 a 6.605 y la media entre extremos es 5.91, como ustedes calculan. Lo precisamos. El resumen decía «amplitud» y debía decir su cuadrado; el resumen nuevo ya no da la cifra.
+\item[C2. Notación — Tienen razón.] Cambiamos la unidad de longitud a $a_0$ y la longitud de dispersión a $a_s$ en todo el texto; $u=r\psi$; los métodos pasan de A/B a P/D; Euler pasa a $\gamma_E$; eliminamos $s$. Mantenemos $y$ e $Y$ porque se definen juntas en la Tabla~3.
+\item[C3. «Espacio libre» — Tienen razón.] En §2.3 y §3.1 dice ahora «volumen infinito»; en §2.2 (núcleo $K_\ell$) se mantiene.
+\item[C4. Texto oculto — Tienen razón.] La Fig.~1 se incluía recortando una página de una versión anterior y arrastraba 546 palabras de su capa de texto. La regeneramos como imagen independiente.
+\item[C5. Figuras — Tienen razón.] Medidas al tamaño impreso, las fuentes eran de 3.9--5\,pt. Rehicimos las Figs.~1--5 a tamaño final, quitamos símbolos superpuestos, rotulamos 0.2974, 1/2 y el criterio 0.95, cortamos la convergencia en $10^{-16}$ y el pie da las cuatro pendientes.
+\item[C6. Tabla 3 — Tienen razón.] Definimos el exponente local, $\log_2(d_{1600}/d_{3200})$, y la última columna. Los 84 cruces son 4 estados × 7 pares × 3 observables.
+\item[C7. Cifras — Razón parcial.] Las cifras de más se corrigen (M2). La columna «Teoría» usa $a_s(\delta)$ y $r_e(\delta)$ evaluados en cada $\delta$, no $r_e$ fijo. Con esa prescripción se reproduce a $10^{-10}$, y sus dos valores salen exactamente de las variantes con $r_e$ fijo. El pie de la tabla lo dice ahora.
+\item[C8. Resumen — Tienen razón.] Lo reescribimos: unas 190 palabras, sin listas de cifras y sin prometer nada que el cuerpo no tenga.
+\item[C9. Conclusiones — Tienen razón.] Añadimos un punto de limitaciones: la estimación no es una cota, las constantes se calculan en $\dc$, la integral de camino cubre solo $\ell\le1$ y la barra en onda~p fue posterior a los datos.
+\item[C10. Detalles físicos — Tienen razón.] Declaramos que $m$ es la masa reducida y damos la métrica de los casos exactos (M6).
+\end{description}
+
+\section{Tabla de cumplimiento del enunciado}
+Aceptamos los «Parcial» y «No cumple» referidos al \emph{texto} del artículo, y los corregimos arriba. Dos matices sobre el \emph{proyecto}. La lista de límites físicos pedida a la IA (F1) y la auditoría adversarial (F3) sí se hicieron y están en las bitácoras: ahora se resumen. La comparación de ambos métodos en un punto fuertemente ligado (F2) se presentó en la exposición de la fase~2 ($\delta=0.2$), y la ampliación con otros perfiles (Hulthén, ECSC, H estático) está en el repositorio, aunque no quepa en 6 páginas.
+
+\section{Lo que agradecemos especialmente}
+Tres observaciones nos llevaron a resultados que no teníamos: la potencia $1/R$ en $\ell=1$, que ahora tiene coeficiente exacto; la sugerencia de reproducir a Edwards et al., que localizó el origen de la discrepancia; y el protocolo ciego, que convirtió una afirmación en un solo punto en una prueba con matriz de confusión.
+
+\end{document}

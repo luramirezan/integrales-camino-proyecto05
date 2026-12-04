@@ -1,0 +1,8 @@
+R=25 listo, t=2s
+R=50 listo, t=5s
+R=100 listo, t=9s
+R=200 listo, t=13s
+R=400 listo, t=17s
+R=800 listo, t=21s
+R=1600 listo, t=26s
+fin 26.01152515411377

@@ -1,0 +1,135 @@
+
+radial 25/50/100: dhat=1.19056771  b=3.83e-04   (dhat-dc=-4.47e-05, |sesgo|/b=0.12, dc dentro de la barra: True)
+   delta-dc=-1e-02  cruce: LIGADO     signo(R=100): INDECISO
+   delta-dc=-3e-03  cruce: LIGADO     signo(R=100): INDECISO
+   delta-dc=-1e-03  cruce: LIGADO     signo(R=100): INDECISO
+   delta-dc=-3e-04  cruce: INDECISO   signo(R=100): INDECISO
+   delta-dc=-1e-04  cruce: INDECISO   signo(R=100): INDECISO
+   delta-dc=-3e-05  cruce: INDECISO   signo(R=100): INDECISO
+   delta-dc=+1e-02  cruce: NO LIGADO  signo(R=100): INDECISO
+   delta-dc=+3e-03  cruce: NO LIGADO  signo(R=100): INDECISO
+   delta-dc=+1e-03  cruce: NO LIGADO  signo(R=100): INDECISO
+   delta-dc=+3e-04  cruce: INDECISO   signo(R=100): INDECISO
+   delta-dc=+1e-04  cruce: INDECISO   signo(R=100): INDECISO
+   delta-dc=+3e-05  cruce: INDECISO   signo(R=100): INDECISO
+   MATRIZ cruce  verdad ligado  -> {'LIGADO': 3, 'NO LIGADO': 0, 'INDECISO': 3} 
+                 verdad no lig. -> {'LIGADO': 0, 'NO LIGADO': 3, 'INDECISO': 3}
+   signo (R=100): ligados detectados 0 de 6; del lado no ligado nunca decide
+
+radial 50/100/200: dhat=1.19060697  b=9.01e-05   (dhat-dc=-5.45e-06, |sesgo|/b=0.06, dc dentro de la barra: True)
+   delta-dc=-1e-02  cruce: LIGADO     signo(R=200): LIGADO
+   delta-dc=-3e-03  cruce: LIGADO     signo(R=200): INDECISO
+   delta-dc=-1e-03  cruce: LIGADO     signo(R=200): INDECISO
+   delta-dc=-3e-04  cruce: LIGADO     signo(R=200): INDECISO
+   delta-dc=-1e-04  cruce: LIGADO     signo(R=200): INDECISO
+   delta-dc=-3e-05  cruce: INDECISO   signo(R=200): INDECISO
+   delta-dc=+1e-02  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+3e-03  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+1e-03  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+3e-04  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+1e-04  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+3e-05  cruce: INDECISO   signo(R=200): INDECISO
+   MATRIZ cruce  verdad ligado  -> {'LIGADO': 5, 'NO LIGADO': 0, 'INDECISO': 1} 
+                 verdad no lig. -> {'LIGADO': 0, 'NO LIGADO': 5, 'INDECISO': 1}
+   signo (R=200): ligados detectados 1 de 6; del lado no ligado nunca decide
+
+radial 100/200/400: dhat=1.19061175  b=2.18e-05   (dhat-dc=-6.71e-07, |sesgo|/b=0.03, dc dentro de la barra: True)
+   delta-dc=-1e-02  cruce: LIGADO     signo(R=400): LIGADO
+   delta-dc=-3e-03  cruce: LIGADO     signo(R=400): INDECISO
+   delta-dc=-1e-03  cruce: LIGADO     signo(R=400): INDECISO
+   delta-dc=-3e-04  cruce: LIGADO     signo(R=400): INDECISO
+   delta-dc=-1e-04  cruce: LIGADO     signo(R=400): INDECISO
+   delta-dc=-3e-05  cruce: LIGADO     signo(R=400): INDECISO
+   delta-dc=+1e-02  cruce: NO LIGADO  signo(R=400): INDECISO
+   delta-dc=+3e-03  cruce: NO LIGADO  signo(R=400): INDECISO
+   delta-dc=+1e-03  cruce: NO LIGADO  signo(R=400): INDECISO
+   delta-dc=+3e-04  cruce: NO LIGADO  signo(R=400): INDECISO
+   delta-dc=+1e-04  cruce: NO LIGADO  signo(R=400): INDECISO
+   delta-dc=+3e-05  cruce: NO LIGADO  signo(R=400): INDECISO
+   MATRIZ cruce  verdad ligado  -> {'LIGADO': 6, 'NO LIGADO': 0, 'INDECISO': 0} 
+                 verdad no lig. -> {'LIGADO': 0, 'NO LIGADO': 6, 'INDECISO': 0}
+   signo (R=400): ligados detectados 1 de 6; del lado no ligado nunca decide
+
+radial+pared c_w, barra A (2.3e-4) 50/100/200: dhat=1.19060835  b=2.30e-04   (dhat-dc=-4.07e-06, |sesgo|/b=0.02, dc dentro de la barra: True)
+   delta-dc=-1e-02  cruce: LIGADO     signo(R=200): LIGADO
+   delta-dc=-3e-03  cruce: LIGADO     signo(R=200): INDECISO
+   delta-dc=-1e-03  cruce: LIGADO     signo(R=200): INDECISO
+   delta-dc=-3e-04  cruce: LIGADO     signo(R=200): INDECISO
+   delta-dc=-1e-04  cruce: INDECISO   signo(R=200): INDECISO
+   delta-dc=-3e-05  cruce: INDECISO   signo(R=200): INDECISO
+   delta-dc=+1e-02  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+3e-03  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+1e-03  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+3e-04  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+1e-04  cruce: INDECISO   signo(R=200): INDECISO
+   delta-dc=+3e-05  cruce: INDECISO   signo(R=200): INDECISO
+   MATRIZ cruce  verdad ligado  -> {'LIGADO': 4, 'NO LIGADO': 0, 'INDECISO': 2} 
+                 verdad no lig. -> {'LIGADO': 0, 'NO LIGADO': 4, 'INDECISO': 2}
+   signo (R=200): ligados detectados 1 de 6; del lado no ligado nunca decide
+
+radial+pared c_w, barra B (7.4e-5) 50/100/200: dhat=1.19060835  b=7.40e-05   (dhat-dc=-4.07e-06, |sesgo|/b=0.06, dc dentro de la barra: True)
+   delta-dc=-1e-02  cruce: LIGADO     signo(R=200): LIGADO
+   delta-dc=-3e-03  cruce: LIGADO     signo(R=200): INDECISO
+   delta-dc=-1e-03  cruce: LIGADO     signo(R=200): INDECISO
+   delta-dc=-3e-04  cruce: LIGADO     signo(R=200): INDECISO
+   delta-dc=-1e-04  cruce: LIGADO     signo(R=200): INDECISO
+   delta-dc=-3e-05  cruce: INDECISO   signo(R=200): INDECISO
+   delta-dc=+1e-02  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+3e-03  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+1e-03  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+3e-04  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+1e-04  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+3e-05  cruce: INDECISO   signo(R=200): INDECISO
+   MATRIZ cruce  verdad ligado  -> {'LIGADO': 5, 'NO LIGADO': 0, 'INDECISO': 1} 
+                 verdad no lig. -> {'LIGADO': 0, 'NO LIGADO': 5, 'INDECISO': 1}
+   signo (R=200): ligados detectados 1 de 6; del lado no ligado nunca decide
+
+camino publicado A 50/100/200: dhat=1.19060813  b=2.29e-04   (dhat-dc=-4.29e-06, |sesgo|/b=0.02, dc dentro de la barra: True)
+   delta-dc=-1e-02  cruce: LIGADO     signo(R=200): LIGADO
+   delta-dc=-3e-03  cruce: LIGADO     signo(R=200): INDECISO
+   delta-dc=-1e-03  cruce: LIGADO     signo(R=200): INDECISO
+   delta-dc=-3e-04  cruce: LIGADO     signo(R=200): INDECISO
+   delta-dc=-1e-04  cruce: INDECISO   signo(R=200): INDECISO
+   delta-dc=-3e-05  cruce: INDECISO   signo(R=200): INDECISO
+   delta-dc=+1e-02  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+3e-03  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+1e-03  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+3e-04  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+1e-04  cruce: INDECISO   signo(R=200): INDECISO
+   delta-dc=+3e-05  cruce: INDECISO   signo(R=200): INDECISO
+   MATRIZ cruce  verdad ligado  -> {'LIGADO': 4, 'NO LIGADO': 0, 'INDECISO': 2} 
+                 verdad no lig. -> {'LIGADO': 0, 'NO LIGADO': 4, 'INDECISO': 2}
+   signo (R=200): ligados detectados 1 de 6; del lado no ligado nunca decide
+
+camino publicado B 50/100/200: dhat=1.19060850  b=7.47e-05   (dhat-dc=-3.92e-06, |sesgo|/b=0.05, dc dentro de la barra: True)
+   delta-dc=-1e-02  cruce: LIGADO     signo(R=200): LIGADO
+   delta-dc=-3e-03  cruce: LIGADO     signo(R=200): INDECISO
+   delta-dc=-1e-03  cruce: LIGADO     signo(R=200): INDECISO
+   delta-dc=-3e-04  cruce: LIGADO     signo(R=200): INDECISO
+   delta-dc=-1e-04  cruce: LIGADO     signo(R=200): INDECISO
+   delta-dc=-3e-05  cruce: INDECISO   signo(R=200): INDECISO
+   delta-dc=+1e-02  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+3e-03  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+1e-03  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+3e-04  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+1e-04  cruce: NO LIGADO  signo(R=200): INDECISO
+   delta-dc=+3e-05  cruce: INDECISO   signo(R=200): INDECISO
+   MATRIZ cruce  verdad ligado  -> {'LIGADO': 5, 'NO LIGADO': 0, 'INDECISO': 1} 
+                 verdad no lig. -> {'LIGADO': 0, 'NO LIGADO': 5, 'INDECISO': 1}
+   signo (R=200): ligados detectados 1 de 6; del lado no ligado nunca decide
+
+Si las barras por par se leen como 1 sigma gaussiana independiente (el articulo no declara cobertura):
+  A: sigma(dhat)=1.62e-04, barra lineal=2.29e-04=1.41 sigma, cobertura de dc=0.842
+    D=1e-02  ligado: acierta 1.000 yerra 0.0000 | no ligado: acierta 1.000 yerra 0.0000
+    D=3e-03  ligado: acierta 1.000 yerra 0.0000 | no ligado: acierta 1.000 yerra 0.0000
+    D=1e-03  ligado: acierta 1.000 yerra 0.0000 | no ligado: acierta 1.000 yerra 0.0000
+    D=3e-04  ligado: acierta 0.658 yerra 0.0006 | no ligado: acierta 0.682 yerra 0.0005
+    D=1e-04  ligado: acierta 0.204 yerra 0.0228 | no ligado: acierta 0.223 yerra 0.0195
+    D=3e-05  ligado: acierta 0.104 yerra 0.0586 | no ligado: acierta 0.116 yerra 0.0513
+  B: sigma(dhat)=5.29e-05, barra lineal=7.47e-05=1.41 sigma, cobertura de dc=0.840
+    D=1e-02  ligado: acierta 1.000 yerra 0.0000 | no ligado: acierta 1.000 yerra 0.0000
+    D=3e-03  ligado: acierta 1.000 yerra 0.0000 | no ligado: acierta 1.000 yerra 0.0000
+    D=1e-03  ligado: acierta 1.000 yerra 0.0000 | no ligado: acierta 1.000 yerra 0.0000
+    D=3e-04  ligado: acierta 1.000 yerra 0.0000 | no ligado: acierta 1.000 yerra 0.0000
+    D=1e-04  ligado: acierta 0.647 yerra 0.0007 | no ligado: acierta 0.719 yerra 0.0003
+    D=3e-05  ligado: acierta 0.173 yerra 0.0302 | no ligado: acierta 0.229 yerra 0.0189

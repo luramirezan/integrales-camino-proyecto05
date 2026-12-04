@@ -1,0 +1,487 @@
+{
+ "controles": [
+  {
+   "n": 1,
+   "control": "Peso positivo en las tablas U₁",
+   "criterio": "0 elementos ρ₁ ≤ 0",
+   "valor": "0",
+   "resultado": "pasa",
+   "json": "01_tablas"
+  },
+  {
+   "n": 2,
+   "control": "Tablas U₁ iguales a las de E4",
+   "criterio": "diferencia < 1e-12",
+   "valor": "0e+00",
+   "resultado": "pasa",
+   "json": "01_tablas"
+  },
+  {
+   "n": 3,
+   "control": "T ≥ 0 elemento a elemento (todas las celdas)",
+   "criterio": "mínimo ≥ 0",
+   "valor": "2.9e-14",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 4,
+   "control": "2p: autovector sin nodos (Perron) en todas las celdas",
+   "criterio": "0 nodos; mínimo/máximo ≥ −1e-12",
+   "valor": "2.1e-08",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 5,
+   "control": "2s: autovector con exactamente 1 nodo en todas las celdas",
+   "criterio": "1 nodo",
+   "valor": "sí",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 6,
+   "control": "Residuo del autovector",
+   "criterio": "< 1e-10",
+   "valor": "8.5e-16",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 7,
+   "control": "2p: E(camino, receta F3) compatible con el disparo (2 barras)",
+   "criterio": "todas las celdas",
+   "valor": "92 de 95",
+   "resultado": "NO pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 8,
+   "control": "2s: E₁(camino, receta F3) compatible con el disparo (2 barras)",
+   "criterio": "todas las celdas",
+   "valor": "72 de 72",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 9,
+   "control": "E con pared corrida dentro de 2 barras (malla + Trotter) del disparo",
+   "criterio": "todas las celdas",
+   "valor": "134 de 167",
+   "resultado": "NO pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 10,
+   "control": "Desfase constante de E con pared corrida (2p, R ≥ 200, ligado)",
+   "criterio": "sin criterio previo",
+   "valor": "+4.93e-11",
+   "resultado": "medido",
+   "json": "06_analisis"
+  },
+  {
+   "n": 11,
+   "control": "Desfase constante de E con pared corrida (2s)",
+   "criterio": "sin criterio previo",
+   "valor": "+3.94e-11",
+   "resultado": "medido",
+   "json": "06_analisis"
+  },
+  {
+   "n": 12,
+   "control": "K1: orden en h en el umbral 2p (R = 50, ε = 0.1)",
+   "criterio": "se esperaba 4 (receta F3)",
+   "valor": "0.98",
+   "resultado": "NO pasa",
+   "json": "05_controles"
+  },
+  {
+   "n": 13,
+   "control": "K1: dR_ef/dh (2p)",
+   "criterio": "−0.5 ± 0.05",
+   "valor": "-0.484",
+   "resultado": "pasa",
+   "json": "05_controles"
+  },
+  {
+   "n": 14,
+   "control": "K1: corrimiento/√ε con h → 0 (2p, ε = 0.05)",
+   "criterio": "β = 0.5826 ± 0.01",
+   "valor": "0.5832",
+   "resultado": "pasa",
+   "json": "05_controles"
+  },
+  {
+   "n": 15,
+   "control": "K1: corrimiento/√ε con h → 0 (2p, ε = 0.2)",
+   "criterio": "β = 0.5826 ± 0.01",
+   "valor": "0.6103",
+   "resultado": "NO pasa",
+   "json": "05_controles"
+  },
+  {
+   "n": 16,
+   "control": "K2: dR_ef/dh (2s)",
+   "criterio": "−0.5 ± 0.05",
+   "valor": "-0.489",
+   "resultado": "pasa",
+   "json": "05_controles"
+  },
+  {
+   "n": 17,
+   "control": "K2: corrimiento/√ε con h → 0 (2s, ε = 0.05)",
+   "criterio": "β ± 0.01",
+   "valor": "0.5805",
+   "resultado": "pasa",
+   "json": "05_controles"
+  },
+  {
+   "n": 18,
+   "control": "K3 (h = 0.04): el autovalor usado para 2s es el segundo del espectro denso",
+   "criterio": "índice 1, |dif| < 1e-12",
+   "valor": "índice 1, dif +2e-15",
+   "resultado": "pasa",
+   "json": "05_controles"
+  },
+  {
+   "n": 19,
+   "control": "K3 (h = 0.04): T simétrica y sin elementos negativos",
+   "criterio": "asimetría < 1e-15; 0 negativos",
+   "valor": "0e+00; 0",
+   "resultado": "pasa",
+   "json": "05_controles"
+  },
+  {
+   "n": 20,
+   "control": "K3 (h = 0.04): nodos de los autovectores 2.º y 3.º",
+   "criterio": "1 y 2",
+   "valor": "1 y 2",
+   "resultado": "pasa",
+   "json": "05_controles"
+  },
+  {
+   "n": 21,
+   "control": "K3 (h = 0.04): T definida positiva",
+   "criterio": "ningún autovalor ≤ 0",
+   "valor": "431 no positivos; mínimo -1.5e-12",
+   "resultado": "NO pasa",
+   "json": "05_controles"
+  },
+  {
+   "n": 22,
+   "control": "K3 (h = 0.02): el autovalor usado para 2s es el segundo del espectro denso",
+   "criterio": "índice 1, |dif| < 1e-12",
+   "valor": "índice 1, dif -1e-15",
+   "resultado": "pasa",
+   "json": "05_controles"
+  },
+  {
+   "n": 23,
+   "control": "K3 (h = 0.02): T simétrica y sin elementos negativos",
+   "criterio": "asimetría < 1e-15; 0 negativos",
+   "valor": "0e+00; 0",
+   "resultado": "pasa",
+   "json": "05_controles"
+  },
+  {
+   "n": 24,
+   "control": "K3 (h = 0.02): nodos de los autovectores 2.º y 3.º",
+   "criterio": "1 y 2",
+   "valor": "1 y 2",
+   "resultado": "pasa",
+   "json": "05_controles"
+  },
+  {
+   "n": 25,
+   "control": "K3 (h = 0.02): T definida positiva",
+   "criterio": "ningún autovalor ≤ 0",
+   "valor": "1055 no positivos; mínimo -1.8e-12",
+   "resultado": "NO pasa",
+   "json": "05_controles"
+  },
+  {
+   "n": 26,
+   "control": "K4: E₁ por proyección de subespacio converge a la diagonalización",
+   "criterio": "|dif| < 1e-12 en τ ≥ 1000",
+   "valor": "2.0e-14",
+   "resultado": "pasa",
+   "json": "05_controles"
+  },
+  {
+   "n": 27,
+   "control": "K5: cambio de E al afinar la tabla U₁ (2p)",
+   "criterio": "sin criterio previo",
+   "valor": "-1.12e-11",
+   "resultado": "medido",
+   "json": "05_controles"
+  },
+  {
+   "n": 28,
+   "control": "K5: cambio de E₁ al afinar la tabla U₀ (2s)",
+   "criterio": "sin criterio previo",
+   "valor": "-2.02e-11",
+   "resultado": "medido",
+   "json": "05_controles"
+  },
+  {
+   "n": 29,
+   "control": "K5: el afinado de la tabla explica el desfase de 2p",
+   "criterio": "|dE| ≥ mitad del desfase",
+   "valor": "1.1e-11 frente a 4.9e-11",
+   "resultado": "NO pasa",
+   "json": "05_controles, 06_analisis"
+  },
+  {
+   "n": 30,
+   "control": "K6: orden en ε de la energía con pared corrida (ε = 0.2 → 0.025)",
+   "criterio": "entre 1.8 y 2.2 en los tres pasos",
+   "valor": "1.97, 1.87, 1.42",
+   "resultado": "NO pasa",
+   "json": "05_controles"
+  },
+  {
+   "n": 31,
+   "control": "K6: orden en ε del cruce de Y (25, 50) con pared corrida",
+   "criterio": "entre 1.8 y 2.2 en los tres pasos",
+   "valor": "2.05, 2.36, 2.63",
+   "resultado": "NO pasa",
+   "json": "05_controles"
+  },
+  {
+   "n": 32,
+   "control": "Cruces 2p, Y: receta F3 compatible con el disparo (2 barras)",
+   "criterio": "todos los pares",
+   "valor": "4 de 4",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 33,
+   "control": "Cruces 2p, Y: pared corrida dentro de 2 barras (malla + Trotter)",
+   "criterio": "todos los pares",
+   "valor": "1 de 4",
+   "resultado": "NO pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 34,
+   "control": "Cruces 2p, Y: exponente local del último par (camino, receta F3)",
+   "criterio": "4 ± 0.15",
+   "valor": "4.072",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 35,
+   "control": "δ_c (2p, Y) por cruce con la integral de camino: el intervalo contiene la referencia",
+   "criterio": "|dif| ≤ barra",
+   "valor": "dif -7.1e-10, barra 8.5e-09",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 36,
+   "control": "δ_c (2p, Y), pared corrida: el intervalo contiene la referencia",
+   "criterio": "|dif| ≤ barra",
+   "valor": "dif -7.0e-10, barra 2.3e-09",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 37,
+   "control": "δ_c (2p, Y), misma extrapolación con el disparo",
+   "criterio": "|dif| ≤ barra",
+   "valor": "dif -3.1e-10, barra 1.7e-09",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 38,
+   "control": "Cruces 2p, y: receta F3 compatible con el disparo (2 barras)",
+   "criterio": "todos los pares",
+   "valor": "4 de 5",
+   "resultado": "NO pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 39,
+   "control": "Cruces 2p, y: pared corrida dentro de 2 barras (malla + Trotter)",
+   "criterio": "todos los pares",
+   "valor": "2 de 5",
+   "resultado": "NO pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 40,
+   "control": "Cruces 2p, y: exponente local del último par (camino, receta F3)",
+   "criterio": "3 ± 0.15",
+   "valor": "3.052",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 41,
+   "control": "δ_c (2p, y) por cruce con la integral de camino: el intervalo contiene la referencia",
+   "criterio": "|dif| ≤ barra",
+   "valor": "dif +3.5e-10, barra 1.3e-08",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 42,
+   "control": "δ_c (2p, y), pared corrida: el intervalo contiene la referencia",
+   "criterio": "|dif| ≤ barra",
+   "valor": "dif +3.9e-10, barra 1.0e-08",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 43,
+   "control": "δ_c (2p, y), misma extrapolación con el disparo",
+   "criterio": "|dif| ≤ barra",
+   "valor": "dif +7.8e-10, barra 9.6e-09",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 44,
+   "control": "Cruces 2s, y: receta F3 compatible con el disparo (2 barras)",
+   "criterio": "todos los pares",
+   "valor": "4 de 4",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 45,
+   "control": "Cruces 2s, y: pared corrida dentro de 2 barras (malla + Trotter)",
+   "criterio": "todos los pares",
+   "valor": "4 de 4",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 46,
+   "control": "Cruces 2s, y: exponente local del último par (camino, receta F3)",
+   "criterio": "2 ± 0.15",
+   "valor": "2.073",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 47,
+   "control": "δ_c (2s, y) por cruce con la integral de camino: el intervalo contiene la referencia",
+   "criterio": "|dif| ≤ barra",
+   "valor": "dif +3.5e-07, barra 8.3e-06",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 48,
+   "control": "δ_c (2s, y), pared corrida: el intervalo contiene la referencia",
+   "criterio": "|dif| ≤ barra",
+   "valor": "dif +3.8e-07, barra 3.3e-06",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 49,
+   "control": "δ_c (2s, y), misma extrapolación con el disparo",
+   "criterio": "|dif| ≤ barra",
+   "valor": "dif +4.4e-07, barra 3.1e-06",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 50,
+   "control": "Disparo: (Y−1)R → 9A²/5 en el umbral 2p",
+   "criterio": "diferencia relativa < 0.5 % en R = 6400",
+   "valor": "+1.51e-03",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 51,
+   "control": "Disparo: coeficiente del cruce de Y frente a 27A⁴/(140S)",
+   "criterio": "< 1 % en el par (1600, 3200)",
+   "valor": "+5.85e-03",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 52,
+   "control": "Disparo: coeficiente del cruce de y frente a A²/(4S)",
+   "criterio": "< 1 % en el par (1600, 3200)",
+   "valor": "+8.74e-03",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 53,
+   "control": "Disparo: cruce 2s frente a α/R² + β/R³ (r_e del 2s)",
+   "criterio": "< 1 % desde el par (200, 400)",
+   "valor": "+7.6e-03",
+   "resultado": "pasa",
+   "json": "02_disparo_cruces"
+  },
+  {
+   "n": 54,
+   "control": "Disparo: y(δ_c(2s), R) → 1/4",
+   "criterio": "|y − 1/4| < 1e-3 en R = 6400",
+   "valor": "+5.0e-04",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 55,
+   "control": "Artefacto 2p: E > 0 en R = 25, 50, 100 en los 8 desplazamientos (el signo no distingue)",
+   "criterio": "todos +",
+   "valor": "sí",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 56,
+   "control": "Artefacto 2p: el signo de D clasifica como ligados los 3 casos ligados (ambos pares)",
+   "criterio": "6 de 6",
+   "valor": "6 de 6",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 57,
+   "control": "Artefacto 2p: cruce crudo, par (25, 50), acierta los 8 casos",
+   "criterio": "8 de 8",
+   "valor": "4 de 8",
+   "resultado": "NO pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 58,
+   "control": "Artefacto 2p: cruce corregido, par (25, 50), acierta los 8 casos",
+   "criterio": "8 de 8",
+   "valor": "6 de 8 (2 indecisos, 0 errores)",
+   "resultado": "NO pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 59,
+   "control": "Artefacto 2p: cruce crudo, par (50, 100), acierta los 8 casos",
+   "criterio": "8 de 8",
+   "valor": "7 de 8",
+   "resultado": "NO pasa",
+   "json": "06_analisis"
+  },
+  {
+   "n": 60,
+   "control": "Artefacto 2p: cruce corregido, par (50, 100), acierta los 8 casos",
+   "criterio": "8 de 8",
+   "valor": "8 de 8 (0 indecisos, 0 errores)",
+   "resultado": "pasa",
+   "json": "06_analisis"
+  }
+ ],
+ "pasan": 41,
+ "no_pasan": 15,
+ "medidos": 4
+}
