@@ -1,0 +1,260 @@
+% articulo_6p.tex -- versión de 6 páginas con las correcciones de claridad y de citas
+% (informe: ../informe_referencias_claridad.md). Compilar: pdflatex articulo_6p (x2).
+% La figura 1 se toma de la página 3 del PDF de 6 páginas original (fig1_pagina.pdf).
+\documentclass[10pt,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}
+\usepackage[scaled=0.92]{helvet}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array}
+\usepackage[left=1.7cm,right=1.5cm,top=1.6cm,bottom=1.9cm]{geometry}
+\usepackage[super,sort&compress]{natbib}
+\usepackage[font=small,labelfont={bf,sf},labelsep=period]{caption}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec,enumitem,multicol}
+\titleformat{\section}{\normalfont\sffamily\bfseries\MakeUppercase}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalfont\sffamily\bfseries}{\thesubsection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{9pt plus 2pt}{4pt}
+\titlespacing*{\subsection}{0pt}{6pt plus 2pt}{3pt}
+\renewcommand{\thesubsection}{\arabic{section}.\arabic{subsection}}
+\setlength{\parskip}{0pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
+\setlength{\abovedisplayskip}{5pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{5pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{0.9}\renewcommand{\textfraction}{0.08}
+\newcommand{\dc}{\delta_c}
+\newcommand{\mr}{\langle r\rangle}
+\newcommand{\ee}[2]{#1\times10^{#2}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\hb}{\hbar}
+\renewcommand{\figurename}{Fig.}\renewcommand{\tablename}{Tabla}
+\renewcommand{\refname}{\normalfont\sffamily\bfseries REFERENCIAS}
+
+\begin{document}
+\begin{flushleft}
+{\sffamily\bfseries\LARGE Umbral de ligadura en un potencial tipo Yukawa: cruce de cajas y momento angular\par}
+\vspace{6pt}
+{\sffamily\bfseries Juan Sebastian Calixto Pernett$^{1}$, Luis Felipe Ramirez Andrade$^{2}$\par}
+\vspace{2pt}
+{\sffamily\footnotesize $^{1,2}$Departamento de Física, Facultad de Ciencias, Universidad Nacional de Colombia, Sede Bogotá\\
+$^{1}$jcalixtop@unal.edu.co, $^{2}$luramirezan@unal.edu.co\par}
+\vspace{4pt}
+{\sffamily\footnotesize Versión revisada tras la crítica de pares, 9 de diciembre de 2026\par}
+\end{flushleft}
+\vspace{-2pt}
+\noindent\textsf{\textbf{Resumen:}} {\small Estudiamos el apantallamiento crítico $\dc$ del potencial de Yukawa, $V=-g\,e^{-\mu r}/r$, en función de $\delta=\mu\hb^2/(mg)$. Su valor para el estado fundamental ya se conoce con muchas cifras~\cite{Rogers1970,Gebremedhin2023}; la pregunta aquí es otra: cómo decidir, con un cálculo en caja finita, si un estado casi sin ligar existe o es un artefacto de la caja. Calculamos la energía $E_0(\delta)$ y el radio medio $\mr(\delta)$ con un solucionador radial y con una integral de camino en tiempo imaginario con acción de pares de Coulomb, evaluada como matriz de transferencia, y validamos ambos con los casos exactos de Coulomb y Hulthén. Para pares de cajas $(R,2R)$, las curvas de $y=2R^2E_0/\pi^2$ frente a $\delta$ se cruzan en un punto que tiende a $\dc$ como $R^{-2}$, con el coeficiente que da el desarrollo de rango efectivo. Con una regla declarada de antemano y sin constantes del umbral, el cruce clasifica $\delta=1.19$ como ligado con cajas en las que la energía todavía es positiva, y en una prueba ciega a ambos lados de $\dc$ no da veredictos erróneos. Extendemos el criterio a momento angular no nulo y al 2s, y señalamos sus limitaciones.\par}
+
+\section{Introducción}
+
+Introducido en 1935 por Hideki Yukawa, el potencial que recibe su nombre, de la forma $V(r)=-g\,e^{-\mu r}/r$, describe una interacción de Coulomb apantallada~\cite{Yukawa1935}. Surgió de la necesidad de explicar las fuerzas entre nucleones: Yukawa combinó la noción de una interacción de corto alcance con el intercambio de partículas, lo cual se refleja en el decaimiento exponencial ($e^{-\mu r}$), con alcance $1/\mu$ fijado por la masa del mesón, y en la dependencia coulombiana ($1/r$). El mismo perfil aparece como apantallamiento de Debye y Hückel en plasmas.
+
+Este potencial tiene un número finito de estados ligados, y cada uno desaparece al alcanzar un apantallamiento crítico. En unidades naturales el comportamiento depende totalmente del parámetro $\delta=\mu\hb^2/(mg)$, el cociente entre el tamaño atómico (radio de Bohr generalizado) y el alcance del potencial. Este artículo estudia el valor $\dc$ para el cual deja de existir el estado fundamental 1s y, sobre todo, cómo distinguir, cerca de ese valor, un estado débilmente ligado de un artefacto de la caja finita en la que se calcula. Finalmente se extiende el análisis al momento angular.
+
+\textit{Lo ya conocido.} El valor de $\dc$ no es un resultado original de este trabajo. Rogers, Graboske y Harwood lo calcularon en 1970~\cite{Rogers1970}; después se refinó con métodos variacionales y numéricos~\cite{Gomes1994,Edwards2017} hasta $\dc=1.1906124207(2)$~\cite{Napsuciale2021PLB} y $1.19061242106\ldots$~\cite{Gebremedhin2023}. Aquí, la solución de energía cero, sin caja ni malla, da $\dc=1.1906124210606$, que coincide con este último en todas las cifras citadas; el valor de Edwards et al.~\cite{Edwards2017} usa la misma condición de energía cero y queda $\ee{2.1}{-7}$ por debajo; reproducimos su valor si la pendiente se evalúa en $r\approx11.5$ ($1.1906122105$) o con tolerancias de $\sim10^{-8}$, y la diferencia desaparece con rtol $10^{-13}$ y $r\ge25$. Los umbrales 2s, 2p y 3d coinciden con Díaz et al.~\cite{Diaz1991} en todas sus cifras. También se conocen los exponentes con que la energía se anula, $(\dc-\delta)^2$ para $\ell=0$ y $(\dc-\delta)$ para $\ell\ge1$~\cite{KlausSimon1980,Serra1998}.
+
+\textit{Contribuciones.} Localizar el umbral por cruces de curvas de escala finita ya existe, con el tamaño de una base como parámetro~\cite{Serra1998,SerraKais2000,Moy2008}, y la condición de caja esférica viene de Carlson et al.~\cite{Carlson1984}. Lo que no encontramos (revisión no exhaustiva) es: (i)~el cruce con el radio de una pared dura como tamaño, con coeficientes predichos por el rango efectivo y usado como prueba de artefacto independiente del signo; (ii)~la variable de caja con punto fijo para $\ell\ge1$ y su ley de convergencia, con un antecedente cercano para $\ell=1$~\cite{SerraSpatial,KaisSerra2003}.
+
+\section{Marco teórico}
+\subsection{Adimensionalización y cotas}
+
+Con $a_0=\hb^2/(mg)$ ($m$: masa reducida) como unidad de longitud y $mg^2/\hb^2$ como unidad de energía, la ecuación radial de la onda parcial $\ell$, con $u(r)=r\psi(r)$, es
+\begin{equation}
+-\tfrac12u''(r)+\Big[-\frac{e^{-\delta r}}{r}+\frac{\ell(\ell+1)}{2r^2}\Big]u(r)=E\,u(r),\qquad u(0)=0,\label{eq:radial}
+\end{equation}
+con $\kappa=\sqrt{-2E}$ y $\Delta=\dc-\delta$. Solo $\delta$ tiene significado físico: a $g$ y $m$ fijos, el umbral en $\mu$ es $\mu_c=\dc\,mg/\hb^2$. Para $\delta\to0$ se recupera el hidrógeno ($E_0=-1/2$, $\mr=3/2$). Cotas rigurosas del umbral del 1s: la prueba estándar $e^{-r/b}$~\cite{Harris1962,Edwards2017} da ligado si $\delta<1$; la función de prueba de Gomes et al.~\cite{Gomes1994}, que reprodujimos, da $\dc>1.1906107$ (nuestro Ritz con 12 exponenciales da 1.19055); el criterio de Bargmann~\cite{Bargmann1952}, $n_0<2/\delta$, excluye el estado si $\delta\ge2$, y el de Schwinger~\cite{Schwinger1961} da $\dc\le2\sqrt{2\ln2-1}\approx1.24305$. Cerca del umbral $\kappa\simeq c\,\Delta$, es decir $E\simeq-(c\Delta)^2/2$ y $\mr\simeq1/(2\kappa)$, con $c=-\dd(1/a_s)/\dd\delta=0.741192$ calculada a energía cero ($a_s$: longitud de dispersión). El criterio de estado ligado que usamos es el de Sturm: hay estado si la solución regular a $E=0$ tiene un nodo, es decir, si $1/a_s<0$.
+
+\subsection{Integral de camino con acción de pares}
+
+En tiempo imaginario $Z(\tau)\sim e^{-E_0\tau}$ y solo sobrevive el estado fundamental~\cite{FeynmanHibbs1965}. Se separa el potencial en la parte de Coulomb y un resto acotado,
+\begin{equation}
+V(r)=-\frac1r+W(r),\qquad W(r)=\frac{1-e^{-\delta r}}{r}\in[0,\delta].\label{eq:W}
+\end{equation}
+La discretización primitiva produce un factor $e^{+\epsilon/r}$ cuya integral sobre cualquier eslabón diverge en $r=0$ para todo $\epsilon>0$ y todo $\delta$: el peso es real y positivo, pero no normalizable, y el apantallamiento solo cambia una constante. Se usa entonces la acción de pares~\cite{PollockCeperley1984,Ceperley1995}, que incorpora el propagador exacto de Coulomb. El eslabón de la onda $\ell$ es
+\begin{equation}
+T_\ell(r,r';\epsilon)=K_\ell\,e^{-U_\ell}\,e^{-\epsilon[W(r)+W(r')]/2},\qquad
+K_\ell=\frac{\sqrt{rr'}}{\epsilon}\,e^{-(r-r')^2/2\epsilon}\,\tilde I_{\ell+1/2}\Big(\frac{rr'}{\epsilon}\Big),\label{eq:T}
+\end{equation}
+con $\tilde I_\nu(z)=I_\nu(z)e^{-z}$, $K_\ell$ el núcleo libre exacto de la onda parcial y $U_\ell=-\ln(\rho_\ell/K_\ell)$, donde $\rho_\ell$ es el propagador exacto de Coulomb, tabulado diagonalizando $H_\ell$ en red ($h_{\rm tab}=0.01$, $0.005$, Richardson) para $r,r'\le10$ y, fuera, con la aproximación de extremos y Wigner--Kirkwood. La singularidad queda absorbida en $\rho_\ell$ y solo el resto $W$ se trata con factorización simétrica, con sesgo $O(\epsilon^2)$. El peso de un camino es real, positivo (ningún elemento de la matriz es negativo) y normalizable; no se suaviza el potencial. Con cuadratura de Nyström ($r_i=ih$) la energía es $E(\epsilon)=-\ln\lambda/\epsilon$, con $\lambda$ el mayor autovalor de la matriz en banda $h\,T_\ell(r_i,r_j)$ (autovector de signo constante, Perron y Frobenius) y el segundo para el 2s. La \emph{receta} de producción es: $h=0.04$ y $0.02$ con Richardson de exponente~4; $\epsilon=0.2$, $0.1$, $0.05$ con ley $\epsilon^2$; y una barra que suma linealmente la diferencia entre extrapolaciones y el sesgo de pared. Para un cruce de cajas hay dos variantes: \emph{P}, aplicar la receta a $E_0$ y propagarla al cruce, y \emph{D}, aplicarla directamente al cruce. $K_\ell$ es el núcleo del espacio libre: no incluye el término imagen que anularía el propagador en $r=R$. Por eso la pared solo actúa en los tiempos discretos y queda efectivamente en $R+\beta_w\sqrt\epsilon$, con $\beta_w=-\zeta(1/2)/\sqrt{2\pi}=0.5826$, valor que comprobamos numéricamente. Con evaluación determinista, la positividad del peso no es lo que hace funcionar el método (importaría en Monte Carlo); es un método de matriz de transferencia con acción de pares. \emph{Referencias.} Umbrales: la solución regular a $E=0$ se integra desde $r_0=10^{-3}$ (serie de Frobenius) con DOP853 (rtol $10^{-13}$) hasta $r_m=42/\delta$, donde $e^{-\delta r_m}<10^{-18}$ y el potencial se desprecia, y se empalma con $A\,r^{-\ell}+B\,r^{\ell+1}$; $\dc$ es la raíz de $B(\delta)$ y no cambia más de $\ee{3}{-14}$ al variar $r_m$, la tolerancia o el arranque (mpmath: $1.19061242106062$). Cajas: el mismo disparo con $u(R)=0$. Radial: diferencias de tres puntos en $r_j=jh$, $u(0)=u(R)=0$ (orden~2 medido en Coulomb), Richardson con $h=1/80,1/160$ ($1/40,1/80$ lejos del umbral). El orden~4 en $h$ es el de la cuadratura de Nyström de la integral de camino.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.93\textwidth]{fig1_cruces.pdf}
+\caption{(a) $y=2R^2E_0/\pi^2$ frente a $\delta$ para cinco cajas (disparo sin malla; $\hb=m=g=1$); la línea vertical es $\dc$. (b) $\delta^*(R,2R)-\dc$ frente a $R$ (símbolos: radial con Richardson, $h=1/160$ y $1/80$), la ecuación~\eqref{eq:ley} sin ajuste (línea continua) y el borde del criterio de signo, $1/(cR)$ (trazos).}\label{fig:cruces}
+\end{figure}
+
+\begin{table}[t]
+\centering\small
+\caption{Cruces $\delta^*(R,2R)$ de $2R^2E_0/\pi^2$ para el 1s. P: receta aplicada a $E_0$ y propagada al cruce; D: receta aplicada al cruce. Teoría: ec.~\eqref{eq:caja} sin desarrollar, con $a_s(\delta)$ y $r_e(\delta)$ calculados a energía cero en cada $\delta$.}\label{tab:cruces}
+\begin{tabular}{lcccc}
+\toprule
+Par & Integral de camino, P & Integral de camino, D & Disparo & Teoría, ec.~\eqref{eq:caja}\\
+\midrule
+50/100    & $1.1911616\pm\ee{3.5}{-4}$ & $1.1911617\pm\ee{1.2}{-4}$ & 1.191237550 & 1.191238046\\
+100/200   & $1.1907465\pm\ee{8.4}{-5}$ & $1.1907468\pm\ee{2.6}{-5}$ & 1.190764616 & 1.190764645\\
+200/400   & $1.1906452\pm\ee{2.4}{-5}$ & $1.1906458\pm\ee{5.5}{-6}$ & 1.190649967 & 1.190649968\\
+400/800   & $1.1906197\pm\ee{2.5}{-5}$ & $1.1906208\pm\ee{3.1}{-6}$ & 1.190621745 & 1.190621745\\
+800/1600  & $1.1906124\pm\ee{5.4}{-5}$ & $1.1906145\pm\ee{2.6}{-6}$ & 1.190614744 & 1.190614744\\
+1600/3200 & $1.1906083\pm\ee{1.3}{-4}$ & $1.1906128\pm\ee{2.5}{-6}$ & 1.190613001 & 1.190613001\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Caja de Dirichlet y cruce de cajas}
+
+En una esfera dura $u(R)=0$, y $\dd E/\dd R=-u'(R)^2/2<0$: la energía de la caja decrece con $R$ y nunca baja de la del espacio libre. Por eso el signo de $E$ solo se equivoca en un sentido (dice «no ligado» cuando sí hay estado) y lo hace hasta que $R$ supera $a_s\propto1/\Delta$. Fuera del alcance del potencial $u=\sin(kr+\eta_0)$; la pared impone $\sin(kR+\eta_0)=0$ y, con $x=kR$ y el desarrollo de rango efectivo $k\cot\eta_0=-1/a_s+r_ek^2/2$~\cite{Bethe1949},
+\begin{equation}
+x\cot x=\frac R{a_s}-\frac{r_e}{2R}\,x^2,\qquad y\equiv\frac{2R^2E_0}{\pi^2}=\frac{x^2}{\pi^2},\label{eq:caja}
+\end{equation}
+que es la condición del método de la pared esférica~\cite{Carlson1984,Borasoy2007}. En el umbral ($1/a_s=0$) $x=\pi/2$, de modo que $y=1/4$ para toda caja y $\mr/R=1/2-2/\pi^2=0.2974$: es un punto fijo, como en la renormalización fenomenológica~\cite{Nightingale1976}. Si $\delta<\dc$, $y$ baja con $R$; si $\delta>\dc$, sube hacia~1; por tanto las curvas de dos cajas se cruzan cerca de $\dc$. Con $1/a_s\simeq c\Delta$ y $r_e=1.78063$, ambos calculados a energía cero, el cruce del par $(R,2R)$ cumple
+\begin{equation}
+\delta^*(R,2R)-\dc=\frac{\pi^2r_e}{16\,c\,R^2}+\frac{3\pi^2r_e^2}{32\,c\,R^3}+O(R^{-4}),\qquad y^*=\tfrac14+\frac{3r_e}{8R}+\dots\label{eq:ley}
+\end{equation}
+Los coeficientes son $\alpha_y=\pi^2r_e/(16c)=1.4819$ y $\beta_y=3\pi^2r_e^2/(32c)=3.958$, sin parámetros ajustables. En el umbral $y=\tfrac14+r_e/(4R)+\dots$, pero esa corrección $1/R$ no cambia la ley $1/R^2$ del cruce: en la diferencia de dos cajas se compensa con un corrimiento de $1/a_s$ de orden $1/R^2$. Como $r_e>0$, el cruce exacto queda por encima de $\dc$ para $R$ grande (con el disparo, en todos los pares de $R=5$ a 3200); es un resultado asintótico, no un teorema.
+
+\subsection{Momento angular}
+
+Para $\ell\ge1$ la barrera centrífuga cambia la cola de la solución de energía cero de una constante a $A\,r^{-\ell}$, de cuadrado integrable: en el umbral queda un estado normalizable. Por Hellmann y Feynman, $\dd E/\dd\delta=\langle e^{-\delta r}\rangle>0$, que tiende a una constante finita $S$, así que $E\simeq-S\Delta$ (lineal). En la caja, a energía cero y $R$ grande, $u\simeq A(r^{-\ell}-r^{\ell+1}/R^{2\ell+1})$, y
+\begin{equation}
+E(R)\simeq\frac{(2\ell+1)A^2}{2R^{2\ell+1}}\quad\Rightarrow\quad Y\equiv\frac{2R^{2\ell+1}E}{(2\ell+1)A^2}\to1\ \text{en}\ \dc,\label{eq:Y}
+\end{equation}
+mientras $y\sim R^{1-2\ell}\to0$: para $\ell\ge1$ el punto fijo es el de $Y$. La condición de caja con el rango efectivo de la onda $\ell$, $k^{2\ell+1}\cot\eta_\ell=-1/a_\ell+r_\ell E+\dots$, y la relación $r_\ell=-2[(2\ell-1)!!]^2/A^2$ (que derivamos y comprobamos numéricamente) dan, con $q=2^{1-2\ell}$,
+\begin{equation}
+\delta^*_y-\dc=\frac{(1-q)(2\ell+1)A^2}{6S}R^{-(2\ell+1)}[1+\dots],\qquad
+\delta^*_Y-\dc=\frac{(1-q)\nu_\ell(2\ell+1)A^4}{2(2^{2\ell+1}-1)S}R^{-4\ell}\big[1+\rho_\ell(R)+\dots\big],\label{eq:cruce_l}
+\end{equation}
+con $\nu_\ell=(2\ell+1)^2/[(2\ell-1)(2\ell+3)]$ $\rho_1=99A^2/(70R)$ (segundo orden en la norma del estado recortado) y $\rho_2=-\gamma_Y/R^2$, $\gamma_Y=\ee{5.30}{3}$ (término de forma del rango efectivo). El borde del criterio de signo es $\delta_0(R)-\dc=-(2\ell+1)A^2/(2SR^{2\ell+1})$; entonces, para $\ell\ge1$, el cruce de $y$ no mejora al signo y el de $Y$ gana $2\ell-1$ potencias de $R$. Para el 2s (segundo nivel de la caja en onda~s) rige la ley~\eqref{eq:ley} con las constantes del canal~s en $\dc(2s)$: $r_e=12.7714$, $c=1.31696$.
+
+\section{Análisis y resultados}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_curvas_1s.pdf}
+\caption{Estado 1s de $\delta=0$ a $\dc$. (a) $E_0(\delta)$: disparo en volumen infinito (línea) e integral de camino (círculos); trazos: Coulomb, $-1/2$. Recuadro: $\sqrt{-2E_0}/\Delta\to c=0.741192$ cuando $\Delta=\dc-\delta\to0$. (b) $\mr$ frente a $\Delta$: volumen infinito, ley $1/(2c\Delta)$ y cajas $R=100$, $400$, $1600$, que se saturan en $\mr\simeq0.297R$ ($1/2-2/\pi^2$).}\label{fig:curvas}
+\end{figure}
+\subsection{Punto de partida: la caja es el sistemático dominante}
+
+La Fig.~\ref{fig:curvas} muestra las curvas pedidas por el enunciado: $E_0(\delta)$ y $\mr$ de $\delta=0$ a $\dc$; un ajuste $\kappa=c\Delta+b\Delta^2$ con $\Delta<10^{-3}$ da $c=0.741192$, y $\mr\kappa=0.500000$ en $\Delta=10^{-8}$. El orden de Trotter medido va de 1.96 a 1.99 y el de Nyström es 4.00; los casos exactos se reproducen (error absoluto de $E_0$ con la receta de producción: Coulomb a $\ee{5}{-9}$, $R=40$; Hulthén~\cite{Varshni1990} a $\le\ee{5}{-9}$ en $\delta=0.2$, 1 y 1.5) y los dos métodos, en la misma caja, difieren a lo sumo $\ee{1.8}{-8}$ (absoluto) en ocho valores de $\delta\in[0.2,1.19]$; en $\delta=1.19$, $R=3200$, la diferencia es $\ee{1.6}{-9}$ (2\,\%). Sin extrapolar en $\epsilon$ el sesgo llega al 20\,\% de $|E_0|$ cerca del umbral, así que solo se usa la energía extrapolada. El caso difícil es $\delta=1.19$ ($a_s=+2204$): $E_0=+\ee{1.5}{-7}$ con $R=1600$ y $-\ee{7.1}{-8}$ con $R=3200$, así que el signo con $R\le1600$ diría «no ligado», y sería un error. Decide la localización: $\mr/R$ baja de $0.23$ ($R=3200$) a $0.043$ ($R=25600$), la fracción de densidad en $r<R/2$ sube de $0.90$ a $0.99999$ y $E_0$ se estabiliza en $-\ee{1.030}{-7}$ (la integral de camino da $-\ee{1.014}{-7}\pm\ee{2.3}{-8}$ en $R=12800$; la barra es conservadora: el error real es 1.6\,\%). La Fig.~\ref{fig:delta119} muestra el problema: mientras la caja es menor que $a_s$, el estado ligado no cabe y la caja lo empuja a energía positiva; solo cuando $R>a_s$ la función de onda se separa de la pared y la energía converge a su valor de volumen infinito. Esperar ese cambio de signo exige cajas mayores que $a_s\propto1/\Delta$; el cruce de cajas lo evita.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.68\textwidth]{fig2_delta119.pdf}
+\caption{Caso $\delta=1.19$ ($\hb=m=g=1$): energía, $\mr/R$ y fracción $F_{1/2}$ de la densidad en $r<R/2$ frente al radio de la caja. Línea: disparo; círculos: integral de camino ($R\ge6400$ por iteración inversa con LU en banda). Vertical: $a_s=2204$; trazos: $\mr/R=1/2-2/\pi^2$ (umbral) y $1/2$ (modo libre); en (c), el criterio $F_{1/2}>0.95$. La energía cambia de signo entre $R=1600$ y $3200$.}\label{fig:delta119}
+\end{figure}
+
+\subsection{Cruce de cajas en onda s}
+
+En lugar del signo de $E$ en una caja se compara $y$ en dos cajas; el corte localiza $\dc$ aunque ninguna energía sea negativa. La Fig.~\ref{fig:cruces}(a) muestra $y(\delta)$ para cinco cajas con el solucionador radial: todas las curvas pasan cerca de $1/4$ en el mismo $\delta$. La Fig.~\ref{fig:cruces}(b) y la Tabla~\ref{tab:cruces} comparan los cruces con la ecuación~\eqref{eq:ley}. La ecuación~\eqref{eq:caja}, resuelta sin desarrollar, coincide con el disparo a $\ee{2}{-9}$ o mejor desde el par 200/400, y los cocientes de diferencias sucesivas del disparo (4.125, 4.062, 4.031, 4.016) confirman la ley $1/R^2$. La integral de camino (método B) queda por debajo del disparo en los pares 50/100 a 400/800 en $-\ee{7.6}{-5}$, $-\ee{1.8}{-5}$, $-\ee{4.2}{-6}$ y $-\ee{9.4}{-7}$, frente a $-\ee{8.3}{-5}$, $-\ee{2.0}{-5}$, $-\ee{4.8}{-6}$ y $-\ee{1.18}{-6}$ que predice una pared efectiva en $R+c_w$, $c_w=0.1123$ (el residuo de extrapolar $\beta_w\sqrt\epsilon$ con la ley $\epsilon^2$), un corrimiento $-\pi^2c_w/(8cR^2)$; con el residuo de $-h/2$ ($R_{\rm ef}=R+0.103$) la predicción acierta al 1\,\%, y como es $\propto1/R^2$ no sesga la extrapolación.
+
+Con 23 valores de $\delta$ en $[1.185,1.196]$ y $R=50,\dots,3200$, el ajuste ponderado $\delta^*=\dc+\alpha/R^2+\beta/R^3$ (pares con $R\ge100$) da, con la integral de camino,
+\begin{equation}
+\dc=1.19061(7)\ \ \text{(P)},\qquad \dc=1.190612(4)\ \ \text{(D)}.\label{eq:intervalo}
+\end{equation}
+Son estimaciones: la barra suma linealmente los sistemáticos de la receta y no es una cota ni un intervalo de confianza. Lo riguroso es más ancho, $1.1906107<\dc<1.24305$ (Gomes et al. y Schwinger), y excluye la mitad inferior de la barra P. Como escala, el signo con $R=3200$ deja sin clasificar $0<\Delta<1/(cR)=\ee{4.2}{-4}$ (cota unilateral rigurosa); no es la misma magnitud que el ancho de una estimación. P es más ancho porque la barra de $E_0$, al pasar a $y$, se multiplica por $R^2$.
+
+\subsection{Prueba de artefacto en \texorpdfstring{$\delta=1.19$}{delta = 1.19}}
+
+Hasta $R=1600$ los tres métodos dan $E_0>0$ (en $R=50$, $+\ee{5.0}{-4}$), que por el signo es «no ligado»; en cambio $y$ baja con $R$ desde el primer par. Esto solo no basta, y usar la ley~\eqref{eq:ley} sería circular: sus constantes se calculan en $\dc$. La regla, fijada antes de calcular y sin constantes del umbral, es $\hat\delta=\delta^*_2-(\delta^*_1-\delta^*_2)/3$ (cruces 50/100 y 100/200, exponente teórico~2), con barra $b=(\delta^*_1-\delta^*_2)(1/3-1/7)$ (sensibilidad a una unidad en el exponente): «ligado» si $\delta<\hat\delta-b$, «no ligado» si $\delta>\hat\delta+b$, «indeciso» si no. La integral de camino da $\hat\delta=1.19061$ con $b=\ee{2.3}{-4}$ (P) y $\ee{7.5}{-5}$ (D): $\delta=1.19$ queda ligado a 2.7 y 8.3 barras con cajas $R\le200$, todas de energía positiva. En una prueba ciega con 12 valores $\dc\pm\{10^{-2},\ee{3}{-3},10^{-3},\ee{3}{-4},10^{-4},\ee{3}{-5}\}$ (solucionador radial con la pared de la integral de camino) la regla decide 8 (barra P) y 10 (barra D) casos y deja el resto indecisos, sin veredictos erróneos; el signo con $R=200$ decide uno. Con cajas 100/200/400 decide los 12.
+
+\subsection{Umbrales y extensión espacial según \texorpdfstring{$\ell$}{l}}
+
+Los umbrales salen de la raíz de $B(\delta)$ en la solución exterior a energía cero, $u=A\,r^{-\ell}+B\,r^{\ell+1}$: $\dc(2s)=0.3102092827139$, $\dc(2p)=0.2202168066066$ y $\dc(3d)=0.0913451207717$. Las leyes de la Tabla~\ref{tab:leyes} ($\gamma_E$: constante de Euler) se calculan sin ajuste. Los exponentes medidos de $|E|$ frente a $\Delta$ son 2.0000003 (1s), 2.0000007 (2s), 1.00009 (2p) y 0.9999999 (3d). En la onda~p la norma es finita, pero la cola $A^2/r^2$ da a $\mr$ una contribución logarítmica: en el barrido, $\mr$ crece de 8.6 a 64.5 mientras $\kappa$ baja de 0.095 a $\ee{7.5}{-6}$, su pendiente local en $\ln(1/\kappa)$ sube de 3.6 a 6.605, y un ajuste en la última década ($\kappa<\ee{7.5}{-5}$) da $6.597\pm0.001$ (error del ajuste) frente a $A^2=6.610$, y $\langle r^2\rangle\kappa\to5A^2/4=8.2627$ (medido 8.2629). En la onda~d, $\mr$ y $\langle r^2\rangle$ quedan finitos. Así, con $R=100$ el signo de $E$ es fiable desde $\Delta/\dc=\ee{1.1}{-2}$ en 1s pero ya desde $\ee{3.6}{-4}$ en 2p: la dificultad de caja es propia de $\ell=0$.
+
+\begin{table}[t]
+\centering\small
+\caption{Leyes cerca del umbral ($\kappa=\sqrt{-2E}$) y constantes de energía cero. 1s: $c=0.741192$; 2p: $A^2=6.6102$, $S=0.126016$, $C_0=-13.428$; 3d: $A^2=16594$, $S=0.221917$, $\mr_0=21.616$.}\label{tab:leyes}
+\begin{tabular}{cccc}
+\toprule
+$\ell$ & $E$ & $\mr$ & $\langle r^2\rangle$\\
+\midrule
+0 & $-(c\Delta)^2/2$ & $1/(2\kappa)$ & $1/(2\kappa^2)$\\
+1 & $-S\Delta-(A^2/2)(2S\Delta)^{3/2}$ & $A^2\ln(1/\kappa)+C_0+A^2(\tfrac54-\gamma_E-\ln2)$ & $5A^2/(4\kappa)$\\
+2 & $-S\Delta$ & $\mr_0-(A^2/3)\kappa^2\ln(1/\kappa)$ & $\langle r^2\rangle_0-\tfrac{35}{36}A^2\kappa$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering\small
+\caption{Leyes del cruce $d_R\equiv\delta^*(R,2R)-\dc=\alpha R^{-p}$, $\alpha$ predicho sin ajuste. Exponente local: $\log_2(d_{1600}/d_{3200})$. Última columna: $d_{3200}$ medido sobre la ley con su primera corrección, menos~1.}\label{tab:leyes_cruce}
+\begin{tabular}{cccccccc}
+\toprule
+Estado & Variable & Punto fijo & $p$ & $\alpha$ predicho & Exponente local & medido/pred.$-1$\\
+\midrule
+1s & $y$ & 1/4 & 2 & 1.48192 & 2.0012 & $+\ee{3}{-7}$\\
+2s & $y$ & 1/4 & 2 & 5.98202 & 2.0087 & $+\ee{3.0}{-5}$\\
+2p & $y$ & 0 & 3 & 13.1138 & 3.0063 & $+\ee{1.5}{-5}$\\
+2p & $Y$ & 1 & 4 & 66.8706 & 4.0042 & $+\ee{1.2}{-6}$\\
+3d & $y$ & 0 & 5 & 54523.4 & 5.0000 & $<10^{-7}$\\
+3d & $Y$ & 1 & 8 & $\ee{1.04234}{8}$ & 7.9978 & $+\ee{1.3}{-6}$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Cruce de cajas generalizado}
+
+Con el disparo sin malla ($R=25$ a 3200, hasta 6400 en precisión arbitraria) se hallaron 84 cruces (4 estados, 7 pares de 25/50 a 1600/3200 y 3 observables; aquí se usan $y$ e $Y$), con el nivel aislado por conteo de nodos. La Tabla~\ref{tab:leyes_cruce} compara con las ecuaciones~\eqref{eq:cruce_l} y~\eqref{eq:ley}: los exponentes locales tienden a 2, 3, 4, 5 y 8, y los coeficientes, sin parámetro libre, aciertan entre $\ee{3}{-3}$ y menos de $10^{-7}$ en el par mayor. La ley $R^{-8}$ del 3d llega al piso numérico ($\approx\ee{4}{-16}$) en doble precisión (exponente local 7.85: ese control no pasa y así se reporta) y solo se confirma en precisión arbitraria (cocientes 249.7, 254.4 y 255.6 frente a 256). La Fig.~\ref{fig:conv_l} resume la ganancia: para $\ell\ge1$ la variable $y$ converge con la misma potencia que el borde del signo, mientras que $Y$, que sí tiene punto fijo, gana $2\ell-1$ potencias de $R$.
+
+\begin{figure}[t]
+\centering
+\begin{minipage}[t]{0.52\textwidth}\centering\includegraphics[width=\linewidth]{fig3_convergencia.pdf}
+\caption{$\delta^*(R,2R)-\dc$ frente a $R$ (disparo; líneas: término dominante predicho sin parámetros libres). (a)~Cruce de $y$ (pendientes $-2$, $-2$, $-3$ y $-5$). (b)~Mejor variable ($y$ en onda~s, pendientes $-2$; $Y$ para el 2p y el 3d, $-4$ y $-8$), en precisión arbitraria, y borde del signo (punteado). Los cruces del 3d con $R\ge1600$ ($<10^{-17}$) quedan fuera de escala; los de $R=25$ y $50$ son negativos.}\label{fig:conv_l}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.455\textwidth}\centering\includegraphics[width=\linewidth]{fig4_artefacto.pdf}
+\caption{Prueba de artefacto en la onda~p con la integral de camino. (a)~$R^3E$ es positiva en $R=25$, $50$ y $100$ a ambos lados del umbral, así que el signo no decide. (b)~Signo de $D=Y(R)-Y(2R)$: el par $25/50$ sigue dando $D>0$ hasta $\dc+10^{-4}$ y por eso no resuelve por debajo de $10^{-4}$; el par $50/100$ sí.}\label{fig:artefacto_p}
+\end{minipage}
+\end{figure}
+
+Solo con cruces, sin usar la condición de energía cero, la integral de camino (receta sin cambios; 2s como segundo autovalor de la misma matriz, con un nodo y el mismo peso positivo) da
+\begin{equation}
+\dc(2p)=0.2202168059\pm\ee{8.6}{-9},\qquad\dc(2s)=0.31020963\pm\ee{8.4}{-6},\label{eq:dc_camino}
+\end{equation}
+frente a 0.22021680660657 y 0.31020928271394; ambas caen dentro de su barra. El 2s es tres órdenes menos preciso porque lo domina la pared. La prueba de artefacto se repite en la onda~p con cajas $R=25$, 50, 100: la energía es positiva en las tres para todo $\delta-\dc\in[-\ee{5}{-5},+\ee{2}{-4}]$, pero el signo de $D=Y(R)-Y(2R)$ distingue los dos lados. Con una barra que suma una cota del término siguiente, $\alpha_YR^{-4}\cdot9A^2/(5R)$, el par 50/100 decide y acierta los 8 casos y el par 25/50 solo 1 (con el coeficiente exacto $99A^2/70$, 8 y 2; ningún veredicto es erróneo; Fig.~\ref{fig:artefacto_p}). Esa barra se fijó después de ver los datos; el cruce crudo del par 50/100 acierta 7 de 8.
+
+Sin las constantes del umbral, tres cajas (25, 50 y 100) y el exponente teórico~4 dan $\delta^*_2-(\delta^*_1-\delta^*_2)/15$ a $+\ee{6}{-9}\pm\ee{1.5}{-6}$ de $\dc(2p)$.
+
+\subsection{Controles y limitaciones}
+
+En total hay 471 controles: 395 pasan, 49 no pasan y 27 se midieron sin criterio previo o no aplican (por bloque: fases 2--3, 28/40; perfiles y contexto, 38/44; cruce en onda~s, 27/31; extensión según $\ell$, 105/129; Feynman--Kac, 34/43; cruce generalizado, 111/113 con disparo y 52/71 con integral de camino). Los fallos vienen de la pared sin imagen, del redondeo y de criterios mal planteados; ninguno cambia una conclusión, salvo el matiz de la onda~p ya señalado. En el cruce generalizado 119 tolerancias se fijaron después de ver los datos. Los principales sesgos de la integral de camino son la pared efectiva, $R_{\mathrm{ef}}=R+\beta_w\sqrt\epsilon-h/2$, y el corte de la banda de $T$ en $|r-r'|\le7\sqrt\epsilon$, que sube la energía en $+\ee{5}{-11}$. Limitaciones: la integral de camino solo cubre $\ell\le1$ y el 2s; las constantes $A^2$, $S$, $r_e$ y $c$ se calculan a energía cero, de modo que solo las variantes sin constantes son pruebas ciegas.
+
+\section{Conclusiones}
+\begin{enumerate}[leftmargin=*,itemsep=1pt,topsep=2pt]
+\item La integral de camino con acción de pares, evaluada como matriz de transferencia, tiene peso real, positivo y normalizable para el Yukawa en $\ell=0$ y $\ell=1$ sin suavizar el potencial, y reproduce al solucionador radial; el sistemático dominante cerca del umbral es la caja.
+\item En onda~s el cruce de dos cajas $(R,2R)$ de $2R^2E/\pi^2$ converge a $\dc$ como $\pi^2r_e/(16cR^2)$, sin parámetros libres. Con la integral de camino estima $\dc=1.19061(7)$ y, con una regla declarada, sin constantes y con tres cajas $R\le200$ de energía positiva, clasifica $\delta=1.19$ como ligado, donde el signo necesitó $R=3200$; en una prueba ciega a ambos lados de $\dc$ no da veredictos erróneos.
+\item El momento angular cambia el problema: para $\ell\ge1$ el estado de umbral es normalizable, $E$ es lineal en $\dc-\delta$, el radio medio de la onda~p crece como $A^2\ln(1/\kappa)$ y el de la onda~d queda finito; la dificultad de caja es propia de $\ell=0$.
+\item El cruce se generaliza: para $\ell\ge1$ la variable con punto fijo es $Y\propto R^{2\ell+1}E$ y su cruce converge como $R^{-4\ell}$, frente a $R^{-(2\ell+1)}$ del signo y de $y$; el 2s sigue la ley del 1s.
+\item Un estado débil se distingue de un artefacto de caja sin esperar al cambio de signo, declarando la resolución (onda~p: $\sim10^{-5}$ en $\delta$ con $R=50$ y 100).
+\item Limitaciones: \eqref{eq:intervalo} es una estimación, no una cota; las constantes del umbral se calculan en $\dc$; la integral de camino cubre solo $\ell\le1$ y el 2s; la barra de la prueba en onda~p se fijó después de ver los datos.
+\end{enumerate}
+
+\noindent\textsf{\textbf{Uso de inteligencia artificial.}} Cálculo y redacción con Claude (Anthropic), bajo la dirección del equipo. En la fase~1 se pidió a la IA una lista de 19 límites físicos y se verificó cada uno con un script (14 confirmados, 3 precisados, 1 diferido a la fase~2 y 1 corregido: sin la longitud de dispersión, el test $E_0R^2\to\pi^2/2$ declara falsos «no ligados»). En la fase~3, Gemini auditó los autovalores cercanos a cero: de 7 hallazgos, 6 se refutaron calculando y 1 obligó a calcular en $R=6400$ y $12800$. Detalles en el anexo. Código y datos: \url{https://github.com/luramirezan/integrales-camino-proyecto05}.
+
+\begingroup\scriptsize\setlength{\itemsep}{0pt}\setlength{\columnsep}{12pt}\begin{multicols}{2}
+\begin{thebibliography}{24}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{Yukawa1935} Yukawa, H. (1935). \textit{Proc. Phys.-Math. Soc. Japan} 17, 48.
+\bibitem{Rogers1970} Rogers, F. J., Graboske, H. C. \& Harwood, D. J. (1970). \textit{Phys. Rev. A} 1, 1577.
+\bibitem{Gomes1994} Gomes, O. A., Chacham, H. \& Mohallem, J. R. (1994). \textit{Phys. Rev. A} 50, 228.
+\bibitem{Edwards2017} Edwards, J. P., Gerber, U., Schubert, C., Trejo, M. A. \& Weber, A. (2017). \textit{Prog. Theor. Exp. Phys.} 2017, 083A01.
+\bibitem{Napsuciale2021PLB} Napsuciale, M. \& Rodríguez, S. (2021). \textit{Phys. Lett. B} 816, 136218.
+\bibitem{Gebremedhin2023} Gebremedhin, D. \& Weatherford, C. (2023). \textit{Phys. Rev. E} 108, 045301.
+\bibitem{KlausSimon1980} Klaus, M. \& Simon, B. (1980). \textit{Ann. Phys.} 130, 251.
+\bibitem{Diaz1991} Díaz, C. G., Fernández, F. M. \& Castro, E. A. (1991). \textit{J. Phys. A} 24, 2061.
+\bibitem{Harris1962} Harris, G. M. (1962). \textit{Phys. Rev.} 125, 1131.
+\bibitem{SerraKais2000} Serra, P. \& Kais, S. (2000). \textit{Chem. Phys. Lett.} 319, 273.
+\bibitem{Moy2008} Moy, W., Carignano, M. A. \& Kais, S. (2008). \textit{J. Phys. Chem. A} 112, 5448.
+\bibitem{KaisSerra2003} Kais, S. \& Serra, P. (2003). \textit{Adv. Chem. Phys.} 125, 1.
+\bibitem{Carlson1984} Carlson, J., Pandharipande, V. R. \& Wiringa, R. B. (1984). \textit{Nucl. Phys. A} 424, 47.
+\bibitem{Serra1998} Serra, P., Neirotti, J. P. \& Kais, S. (1998). \textit{Phys. Rev. A} 57, R1481.
+\bibitem{SerraSpatial} Serra, P. Manuscrito sin publicar en revista, \url{famaf.unc.edu.ar/~serra/serra28.pdf}.
+\bibitem{Bargmann1952} Bargmann, V. (1952). \textit{Proc. Natl. Acad. Sci. USA} 38, 961.
+\bibitem{Schwinger1961} Schwinger, J. (1961). \textit{Proc. Natl. Acad. Sci. USA} 47, 122.
+\bibitem{FeynmanHibbs1965} Feynman, R. P. \& Hibbs, A. R. (1965). \textit{Quantum Mechanics and Path Integrals}. McGraw-Hill, Nueva York.
+\bibitem{PollockCeperley1984} Pollock, E. L. \& Ceperley, D. M. (1984). \textit{Phys. Rev. B} 30, 2555.
+\bibitem{Ceperley1995} Ceperley, D. M. (1995). \textit{Rev. Mod. Phys.} 67, 279.
+\bibitem{Bethe1949} Bethe, H. A. (1949). \textit{Phys. Rev.} 76, 38.
+\bibitem{Borasoy2007} Borasoy, B., Epelbaum, E., Krebs, H., Lee, D. \& Meißner, U.-G. (2007). \textit{Eur. Phys. J. A} 34, 185.
+\bibitem{Nightingale1976} Nightingale, M. P. (1976). \textit{Physica A} 83, 561.
+\bibitem{Varshni1990} Varshni, Y. P. (1990). \textit{Phys. Rev. A} 41, 4682.
+\end{thebibliography}
+\end{multicols}\endgroup
+\end{document}

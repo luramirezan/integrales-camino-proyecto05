@@ -1,0 +1,58 @@
+{
+ "script": "01_tablas.py",
+ "fecha": "2026-11-23 02:24:55",
+ "cache": "/mnt/attach/project-files/articulo_final_v2/calculos/camino_l/resultados/tablas",
+ "eps": {
+  "0.2": {
+   "nt": 1000,
+   "nb": 313,
+   "banda": 3.13,
+   "n_no_positivos": [
+    0,
+    0
+   ],
+   "de_cache": [
+    false,
+    false
+   ],
+   "t": 3.5775561332702637,
+   "dif_max_con_cache_E4": 0.0,
+   "l0_nt": 1000
+  },
+  "0.1": {
+   "nt": 1000,
+   "nb": 221,
+   "banda": 2.21,
+   "n_no_positivos": [
+    0,
+    0
+   ],
+   "de_cache": [
+    false,
+    false
+   ],
+   "t": 3.8760852813720703,
+   "dif_max_con_cache_E4": 0.0,
+   "l0_nt": 1000
+  },
+  "0.05": {
+   "nt": 1000,
+   "nb": 156,
+   "banda": 1.56,
+   "n_no_positivos": [
+    0,
+    0
+   ],
+   "de_cache": [
+    false,
+    false
+   ],
+   "t": 3.981102705001831,
+   "dif_max_con_cache_E4": 0.0,
+   "l0_nt": 1000
+  }
+ },
+ "T5_pasa": true,
+ "TC_pasa": true,
+ "t_total": 18.36421775817871
+}

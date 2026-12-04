@@ -1,0 +1,59 @@
+2p: 9A^2/5 = 11.8983; (Y-1)R del disparo: 11.9701, 11.9342, 11.9163
+    27A^4/(140S) = 66.8706 (disparo, par mayor: 67.2615); A^2/(4S) = 13.1138 (13.2283)
+corte de la banda, 2p: desfase predicho de la energia con la receta = +4.955e-11
+corte de la banda, 2s: desfase predicho de la energia con la receta = +4.955e-11
+celdas 2p R=25: 19 celdas, compatibles (receta F3) 19, max |dif|/err 0.65; pared corrida: max |dif| 2.1e-08 (rel 4.4e-05), dentro de 2 err 19; pTrot 0.49-0.49 / 2.25-2.30
+celdas 2p R=50: 19 celdas, compatibles (receta F3) 19, max |dif|/err 0.65; pared corrida: max |dif| 1.2e-09 (rel 3.9e-05), dentro de 2 err 19; pTrot 0.58-0.68 / 2.01-2.02
+celdas 2p R=100: 19 celdas, compatibles (receta F3) 19, max |dif|/err 0.65; pared corrida: max |dif| 1.6e-10 (rel 1.2e-06), dentro de 2 err 19; pTrot 0.83-1.82 / 2.00-2.00
+celdas 2p R=200: 19 celdas, compatibles (receta F3) 19, max |dif|/err 0.95; pared corrida: max |dif| 1.9e-10 (rel 2.1e-03), dentro de 2 err 3; pTrot 0.55-2.00 / 2.00-2.03
+celdas 2p R=400: 19 celdas, compatibles (receta F3) 16, max |dif|/err 2.48; pared corrida: max |dif| 4.9e-11 (rel 3.1e-04), dentro de 2 err 3; pTrot 0.50-2.00 / 1.81-2.00
+celdas 2s R=50: 18 celdas, compatibles (receta F3) 18, max |dif|/err 0.65; pared corrida: max |dif| 4.5e-09 (rel 6.8e-06), dentro de 2 err 17; pTrot 0.51-0.52 / 2.08-2.13
+celdas 2s R=100: 18 celdas, compatibles (receta F3) 18, max |dif|/err 0.65; pared corrida: max |dif| 4.7e-10 (rel 3.4e-06), dentro de 2 err 18; pTrot 0.55-0.61 / 2.00-2.02
+celdas 2s R=200: 18 celdas, compatibles (receta F3) 18, max |dif|/err 0.64; pared corrida: max |dif| 3.2e-11 (rel 3.5e-05), dentro de 2 err 18; pTrot 0.62-1.04 / 1.99-1.99
+celdas 2s R=400: 18 celdas, compatibles (receta F3) 18, max |dif|/err 0.64; pared corrida: max |dif| 5.5e-11 (rel 1.4e-04), dentro de 2 err 18; pTrot 0.71-1.80 / 1.95-1.98
+desfase E(camino, pared corrida) - E(disparo), 2p, R >= 200, delta < delta_c: mediana +4.93e-11 (de +4.66e-11 a +4.94e-11); Coulomb 2p de E4: +5.20e-11
+desfase E(camino, pared corrida) - E(disparo), 2s, R >= 200, delta < delta_c: mediana +3.94e-11 (de +9.50e-12 a +5.54e-11); Coulomb 2p de E4: +5.20e-11
+
+2p, variable y, ley R^-3:
+  (25,50): disparo +1.476051e-03 | receta F3 +1.447341e-03 +- 4.4e-05 (comp True) | pared corrida +1.476013e-03 +- 2.1e-08 (dif -3.8e-08, comp True)
+  (50,100): disparo +1.408247e-04 | receta F3 +1.394874e-04 +- 2.1e-06 (comp True) | pared corrida +1.408225e-04 +- 1.1e-09 (dif -2.1e-09, comp True)
+  (100,200): disparo +1.514696e-05 | receta F3 +1.507571e-05 +- 1.1e-07 (comp True) | pared corrida +1.514649e-05 +- 1.9e-10 (dif -4.7e-10, comp False)
+  (200,400): disparo +1.759537e-06 | receta F3 +1.755058e-06 +- 6.2e-09 (comp True) | pared corrida +1.759147e-06 +- 1.6e-10 (dif -3.9e-10, comp False)
+  (400,800): disparo +2.122155e-07 | receta F3 +2.115813e-07 +- 3.2e-10 (comp False) | pared corrida +2.118274e-07 +- 1.6e-10 (dif -3.9e-10, comp False)
+  receta  : exponentes locales [3.375, 3.21, 3.103, 3.052]; delta_c = 0.2202168070 +- 1.3e-08 (puntos 2.8e-09, extrap. 9.3e-09, tabla 5.2e-10); dif con la referencia +3.5e-10; la contiene: True
+  corrida : exponentes locales [3.39, 3.217, 3.106, 3.054]; delta_c = 0.2202168070 +- 1.0e-08 (puntos 2.3e-10, extrap. 9.6e-09, tabla 5.2e-10); dif con la referencia +3.9e-10; la contiene: True
+  receta_banda: exponentes locales [3.375, 3.21, 3.102, 3.05]; delta_c = 0.2202168073 +- 1.2e-08 (puntos 2.8e-09, extrap. 9.3e-09, tabla 1.3e-10); dif con la referencia +7.4e-10; la contiene: True
+  corrida_banda: exponentes locales [3.39, 3.217, 3.106, 3.052]; delta_c = 0.2202168074 +- 1.0e-08 (puntos 2.3e-10, extrap. 9.6e-09, tabla 1.3e-10); dif con la referencia +7.8e-10; la contiene: True
+  disparo : exponentes locales [3.39, 3.217, 3.106, 3.052]; delta_c = 0.2202168074 +- 9.6e-09 (puntos 0.0e+00, extrap. 9.6e-09, tabla 0.0e+00); dif con la referencia +7.8e-10; la contiene: True
+
+2p, variable Y, ley R^-4:
+  (25,50): disparo +2.021687e-04 | receta F3 +1.938562e-04 +- 1.3e-05 (comp True) | pared corrida +2.021575e-04 +- 6.1e-09 (dif -1.1e-08, comp True)
+  (50,100): disparo +1.252443e-05 | receta F3 +1.212207e-05 +- 6.2e-07 (comp True) | pared corrida +1.252355e-05 +- 4.2e-10 (dif -8.8e-10, comp False)
+  (100,200): disparo +7.306528e-07 | receta F3 +7.093254e-07 +- 3.2e-08 (comp True) | pared corrida +7.302531e-07 +- 1.5e-10 (dif -4.0e-10, comp False)
+  (200,400): disparo +4.375121e-08 | receta F3 +4.217725e-08 +- 1.7e-09 (comp True) | pared corrida +4.336795e-08 +- 1.5e-10 (dif -3.8e-10, comp False)
+  receta  : exponentes locales [3.999, 4.095, 4.072]; delta_c = 0.2202168059 +- 8.6e-09 (puntos 6.5e-09, extrap. 1.6e-09, tabla 4.9e-10); dif con la referencia -7.1e-10; la contiene: True
+  corrida : exponentes locales [4.013, 4.1, 4.074]; delta_c = 0.2202168059 +- 2.4e-09 (puntos 1.9e-10, extrap. 1.7e-09, tabla 4.9e-10); dif con la referencia -7.0e-10; la contiene: True
+  receta_banda: exponentes locales [3.999, 4.094, 4.06]; delta_c = 0.2202168063 +- 8.2e-09 (puntos 6.5e-09, extrap. 1.6e-09, tabla 1.0e-10); dif con la referencia -3.3e-10; la contiene: True
+  corrida_banda: exponentes locales [4.013, 4.099, 4.062]; delta_c = 0.2202168063 +- 2.0e-09 (puntos 1.9e-10, extrap. 1.7e-09, tabla 1.0e-10); dif con la referencia -3.1e-10; la contiene: True
+  disparo : exponentes locales [4.013, 4.099, 4.062]; delta_c = 0.2202168063 +- 1.7e-09 (puntos 0.0e+00, extrap. 1.7e-09, tabla 0.0e+00); dif con la referencia -3.1e-10; la contiene: True
+
+2s, variable y, ley R^-2:
+  (50,100): disparo +3.734994e-03 | receta F3 +3.639373e-03 +- 1.5e-04 (comp True) | pared corrida +3.734860e-03 +- 1.5e-07 (dif -1.3e-07, comp True)
+  (100,200): disparo +7.344958e-04 | receta F3 +7.199109e-04 +- 2.2e-05 (comp True) | pared corrida +7.344630e-04 +- 9.4e-08 (dif -3.3e-08, comp True)
+  (200,400): disparo +1.651193e-04 | receta F3 +1.621533e-04 +- 4.6e-06 (comp True) | pared corrida +1.650907e-04 +- 8.9e-08 (dif -2.9e-08, comp True)
+  (400,800): disparo +3.925289e-05 | receta F3 +3.854070e-05 +- 1.1e-06 (comp True) | pared corrida +3.920478e-05 +- 9.5e-08 (dif -4.8e-08, comp True)
+  receta  : exponentes locales [2.338, 2.15, 2.073]; delta_c = 0.3102096339 +- 8.4e-06 (puntos 5.3e-06, extrap. 3.0e-06, tabla 9.2e-08); dif con la referencia +3.5e-07; la contiene: True
+  corrida : exponentes locales [2.346, 2.153, 2.074]; delta_c = 0.3102096602 +- 3.4e-06 (puntos 2.0e-07, extrap. 3.1e-06, tabla 9.2e-08); dif con la referencia +3.8e-07; la contiene: True
+  receta_banda: exponentes locales [2.338, 2.15, 2.071]; delta_c = 0.3102096914 +- 8.4e-06 (puntos 5.3e-06, extrap. 3.0e-06, tabla 3.5e-08); dif con la referencia +4.1e-07; la contiene: True
+  corrida_banda: exponentes locales [2.346, 2.153, 2.073]; delta_c = 0.3102097178 +- 3.4e-06 (puntos 2.0e-07, extrap. 3.1e-06, tabla 3.5e-08); dif con la referencia +4.4e-07; la contiene: True
+  disparo : exponentes locales [2.346, 2.153, 2.073]; delta_c = 0.3102097187 +- 3.1e-06 (puntos 0.0e+00, extrap. 3.1e-06, tabla 0.0e+00); dif con la referencia +4.4e-07; la contiene: True
+artefacto off= -5e-05: signo E(25,50,100) = ['+', '+', '+']; D_Y_25 = +0.415+-0.048 (ligado, bien; corregido: ligado); D_Y_50 = +0.766+-0.019 (ligado, bien; corregido: ligado)
+artefacto off= -2e-05: signo E(25,50,100) = ['+', '+', '+']; D_Y_25 = +0.363+-0.048 (ligado, bien; corregido: ligado); D_Y_50 = +0.396+-0.019 (ligado, bien; corregido: ligado)
+artefacto off= -1e-05: signo E(25,50,100) = ['+', '+', '+']; D_Y_25 = +0.346+-0.048 (ligado, bien; corregido: ligado); D_Y_50 = +0.272+-0.019 (ligado, bien; corregido: ligado)
+artefacto off=  1e-05: signo E(25,50,100) = ['+', '+', '+']; D_Y_25 = +0.312+-0.048 (ligado, MAL; corregido: indeciso); D_Y_50 = +0.026+-0.019 (ligado, MAL; corregido: no ligado)
+artefacto off=  2e-05: signo E(25,50,100) = ['+', '+', '+']; D_Y_25 = +0.295+-0.048 (ligado, MAL; corregido: indeciso); D_Y_50 = -0.097+-0.019 (no ligado, bien; corregido: no ligado)
+artefacto off=  5e-05: signo E(25,50,100) = ['+', '+', '+']; D_Y_25 = +0.244+-0.048 (ligado, MAL; corregido: no ligado); D_Y_50 = -0.465+-0.019 (no ligado, bien; corregido: no ligado)
+artefacto off= 0.0001: signo E(25,50,100) = ['+', '+', '+']; D_Y_25 = +0.159+-0.049 (ligado, MAL; corregido: no ligado); D_Y_50 = -1.077+-0.019 (no ligado, bien; corregido: no ligado)
+artefacto off= 0.0002: signo E(25,50,100) = ['+', '+', '+']; D_Y_25 = -0.010+-0.049 (no ligado, bien; corregido: no ligado); D_Y_50 = -2.295+-0.020 (no ligado, bien; corregido: no ligado)
+
+Tiempo 106 s

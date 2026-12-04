@@ -1,0 +1,4 @@
+eps=0.2: nt=1000 nb=313 no positivos=[0, 0] dif con E4=0.0 t=4s
+eps=0.1: nt=1000 nb=221 no positivos=[0, 0] dif con E4=0.0 t=4s
+eps=0.05: nt=1000 nb=156 no positivos=[0, 0] dif con E4=0.0 t=4s
+T5 (peso positivo) pasa: True  TC (igual a E4) pasa: True  t=18s

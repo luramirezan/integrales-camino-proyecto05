@@ -10,3 +10,5 @@ fase2/resultados/12_pigs_series.npz
 *.key
 # Cache de la acción de pares para l = 1 de E4 (se regenera sola con 44_tablas_l1.py, ~55 MB)
 fase4/extensiones/E4_extension_segun_l/resultados/tablas/
+# Tablas de rho_l del cruce generalizado (~60 MB, se regeneran con camino_l/codigo/01_tablas.py)
+calculos_articulo/camino_l/resultados/tablas/

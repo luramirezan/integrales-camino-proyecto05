@@ -1,0 +1,31 @@
+{
+ "r_e_dc": 1.7806316729713436,
+ "c": 0.7411917652994469,
+ "d2_inv_a": -0.8651796754312762,
+ "pares": {
+  "50/100": {
+   "i_a_y_re_en_cada_delta": 1.1912380456189489,
+   "ii_a_exacto_re_fijo": 1.1912379177020858,
+   "iii_1/a_lineal_re_fijo": 1.1912381460861807,
+   "iv_1/a_cuadratico_re_fijo": 1.1912379177389472
+  },
+  "100/200": {
+   "i_a_y_re_en_cada_delta": 1.1907646446327635,
+   "ii_a_exacto_re_fijo": 1.190764637250542,
+   "iii_1/a_lineal_re_fijo": 1.190764650774241,
+   "iv_1/a_cuadratico_re_fijo": 1.1907646372514162
+  },
+  "200/400": {
+   "i_a_y_re_en_cada_delta": 1.1906499683000804,
+   "ii_a_exacto_re_fijo": 1.190649967856775,
+   "iii_1/a_lineal_re_fijo": 1.1906499686796204,
+   "iv_1/a_cuadratico_re_fijo": 1.1906499678568252
+  },
+  "400/800": {
+   "i_a_y_re_en_cada_delta": 1.1906217451613834,
+   "ii_a_exacto_re_fijo": 1.1906217451342336,
+   "iii_1/a_lineal_re_fijo": 1.1906217451849919,
+   "iv_1/a_cuadratico_re_fijo": 1.1906217451342511
+  }
+ }
+}

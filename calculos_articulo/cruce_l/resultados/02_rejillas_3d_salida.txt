@@ -1,0 +1,16 @@
+R=25 listo, t=6s
+R=50 listo, t=13s
+R=100 listo, t=20s
+R=200 listo, t=28s
+AVISO nodos 400 -0.002 1
+R=400 listo, t=36s
+AVISO nodos 800 -0.003 1
+R=800 listo, t=44s
+AVISO nodos 1600 -0.003 1
+R=1600 listo, t=53s
+escala R=50 listo, t=60s
+escala R=100 listo, t=69s
+escala R=200 listo, t=77s
+escala R=400 listo, t=85s
+escala R=800 listo, t=95s
+fin 95.64520621299744

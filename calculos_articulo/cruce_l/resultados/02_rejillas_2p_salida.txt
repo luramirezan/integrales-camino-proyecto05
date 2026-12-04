@@ -1,0 +1,13 @@
+R=25 listo, t=4s
+R=50 listo, t=9s
+R=100 listo, t=15s
+R=200 listo, t=22s
+R=400 listo, t=29s
+R=800 listo, t=34s
+R=1600 listo, t=40s
+escala R=50 listo, t=44s
+escala R=100 listo, t=50s
+escala R=200 listo, t=57s
+escala R=400 listo, t=63s
+escala R=800 listo, t=70s
+fin 69.9711983203888

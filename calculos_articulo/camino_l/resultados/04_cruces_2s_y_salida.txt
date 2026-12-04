@@ -1,0 +1,4 @@
+2s y (50,100): disparo +3.734994e-03 | receta F3 +3.639373e-03 +- 1.5e-04 (dif -9.6e-05, pTrot 0.46) | pared corrida +3.734860e-03 +- 1.5e-07 (dif -1.3e-07, pTrot 1.88)  t=26s
+2s y (100,200): disparo +7.344958e-04 | receta F3 +7.199109e-04 +- 2.2e-05 (dif -1.5e-05, pTrot 0.35) | pared corrida +7.344630e-04 +- 9.4e-08 (dif -3.3e-08, pTrot 1.96)  t=42s
+2s y (200,400): disparo +1.651193e-04 | receta F3 +1.621533e-04 +- 4.6e-06 (dif -3.0e-06, pTrot -0.78) | pared corrida +1.650907e-04 +- 8.9e-08 (dif -2.9e-08, pTrot 1.96)  t=77s
+2s y (400,800): disparo +3.925289e-05 | receta F3 +3.854070e-05 +- 1.1e-06 (dif -7.1e-07, pTrot 4.58) | pared corrida +3.920478e-05 +- 9.5e-08 (dif -4.8e-08, pTrot 1.94)  t=158s

@@ -1,0 +1,752 @@
+{
+ "script": "08_controles.py",
+ "fecha": "2026-11-23 03:12:23",
+ "total": 93,
+ "pasan": 89,
+ "filas": [
+  {
+   "id": "C1-1s",
+   "control": "\u03b4_c(1s) por energ\u00eda cero (c\u00f3digo propio) frente a E4",
+   "criterio": "|dif| \u2264 1e-12",
+   "resultado": "+1.8e-14",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C1-2s",
+   "control": "\u03b4_c(2s) por energ\u00eda cero (c\u00f3digo propio) frente a E4",
+   "criterio": "|dif| \u2264 1e-12",
+   "resultado": "+3.6e-14",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C1-2p",
+   "control": "\u03b4_c(2p) por energ\u00eda cero (c\u00f3digo propio) frente a E4",
+   "criterio": "|dif| \u2264 1e-12",
+   "resultado": "-2.7e-14",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C1-3d",
+   "control": "\u03b4_c(3d) por energ\u00eda cero (c\u00f3digo propio) frente a E4",
+   "criterio": "|dif| \u2264 1e-12",
+   "resultado": "+3.2e-14",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C2-2p",
+   "control": "r_\u2113 medido del corrimiento de fase frente a \u22122[(2\u2113\u22121)!!]\u00b2/A\u00b2 (2p)",
+   "criterio": "|rel| \u2264 1e-8",
+   "resultado": "+1.6e-12",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C2-3d",
+   "control": "r_\u2113 medido del corrimiento de fase frente a \u22122[(2\u2113\u22121)!!]\u00b2/A\u00b2 (3d)",
+   "criterio": "|rel| \u2264 1e-8",
+   "resultado": "-2.8e-11",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C3-1s",
+   "control": "c = dK(0)/d\u03b4 frente a \u2212r_\u2113S (\u2113 \u2265 1) o 2\u03a3 (\u2113 = 0) (1s)",
+   "criterio": "|rel| \u2264 1e-6",
+   "resultado": "-7.3e-12",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C3-2s",
+   "control": "c = dK(0)/d\u03b4 frente a \u2212r_\u2113S (\u2113 \u2265 1) o 2\u03a3 (\u2113 = 0) (2s)",
+   "criterio": "|rel| \u2264 1e-6",
+   "resultado": "+5.9e-13",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C3-2p",
+   "control": "c = dK(0)/d\u03b4 frente a \u2212r_\u2113S (\u2113 \u2265 1) o 2\u03a3 (\u2113 = 0) (2p)",
+   "criterio": "|rel| \u2264 1e-6",
+   "resultado": "-7.0e-12",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C3-3d",
+   "control": "c = dK(0)/d\u03b4 frente a \u2212r_\u2113S (\u2113 \u2265 1) o 2\u03a3 (\u2113 = 0) (3d)",
+   "criterio": "|rel| \u2264 1e-6",
+   "resultado": "-3.0e-08",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C4",
+   "control": "r_e(1s) propio (pendiente de K(E)) frente a E2 (integral de Bethe)",
+   "criterio": "|dif| \u2264 1e-4",
+   "resultado": "1.780632 frente a 1.780632",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C5",
+   "control": "cruces de y del 1s (ra\u00edz directa) frente a los de E2 (interpolados), pares 50/100 a 1600/3200",
+   "criterio": "m\u00e1x |dif| \u2264 1e-9",
+   "resultado": "m\u00e1x 1.1e-11 en 6 pares",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C6-2s-y",
+   "control": "exponente local del cruce de y (2s) entre los pares 800/1600 y 1600/3200",
+   "criterio": "|exp \u2212 2| \u2264 0.1",
+   "resultado": "2.017 (cociente 4.05, te\u00f3rico 4)",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C6-2p-y",
+   "control": "exponente local del cruce de y (2p) entre los pares 800/1600 y 1600/3200",
+   "criterio": "|exp \u2212 3| \u2264 0.1",
+   "resultado": "3.013 (cociente 8.07, te\u00f3rico 8)",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C6-3d-y",
+   "control": "exponente local del cruce de y (3d) entre los pares 400/800 y 800/1600",
+   "criterio": "|exp \u2212 5| \u2264 0.1",
+   "resultado": "5.000 (cociente 32.01, te\u00f3rico 32)",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C6-2p-Y",
+   "control": "exponente local del cruce de Y (2p) entre los pares 400/800 y 800/1600",
+   "criterio": "|exp \u2212 4| \u2264 0.1",
+   "resultado": "4.017 (cociente 16.19, te\u00f3rico 16)",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C6-3d-Y",
+   "control": "exponente local del cruce de Y (3d) entre los pares 200/400 y 400/800",
+   "criterio": "|exp \u2212 8| \u2264 0.1",
+   "resultado": "7.850 (cociente 230.66, te\u00f3rico 256)",
+   "pasa": false,
+   "fijado": "despues"
+  },
+  {
+   "id": "C6-2p-Pi",
+   "control": "exponente local del cruce de Pi (2p) entre los pares 800/1600 y 1600/3200",
+   "criterio": "|exp \u2212 3| \u2264 0.1",
+   "resultado": "3.005 (cociente 8.03, te\u00f3rico 8)",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C6-3d-Pi",
+   "control": "exponente local del cruce de Pi (3d) entre los pares 400/800 y 800/1600",
+   "criterio": "|exp \u2212 5| \u2264 0.1",
+   "resultado": "4.948 (cociente 30.87, te\u00f3rico 32)",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C6-2s-rho",
+   "control": "exponente local del cruce de rho (2s) entre los pares 800/1600 y 1600/3200",
+   "criterio": "|exp \u2212 2| \u2264 0.1",
+   "resultado": "2.011 (cociente 4.03, te\u00f3rico 4)",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C6-1s-y",
+   "control": "exponente local del cruce de y (1s) entre los pares 800/1600 y 1600/3200",
+   "criterio": "|exp \u2212 2| \u2264 0.1",
+   "resultado": "2.002 (cociente 4.01, te\u00f3rico 4)",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C7-2p-y-R200",
+   "control": "cruce de y (2p, par 200/400) frente a \u03b1_y R^-(2\u2113+1)(1 + g_y/R^(2\u2113\u22121)), sin par\u00e1metros libres",
+   "criterio": "|med/pred \u2212 1| \u2264 1 %",
+   "resultado": "+3.73e-03",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C7-2p-y-R1600",
+   "control": "cruce de y (2p, par 1600/3200) frente a \u03b1_y R^-(2\u2113+1)(1 + g_y/R^(2\u2113\u22121)), sin par\u00e1metros libres",
+   "criterio": "|med/pred \u2212 1| \u2264 1 %",
+   "resultado": "+6.06e-05",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C7-3d-y-R200",
+   "control": "cruce de y (3d, par 200/400) frente a \u03b1_y R^-(2\u2113+1)(1 + g_y/R^(2\u2113\u22121)), sin par\u00e1metros libres",
+   "criterio": "|med/pred \u2212 1| \u2264 1 %",
+   "resultado": "-3.26e-04",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C7-3d-y-R800",
+   "control": "cruce de y (3d, par 800/1600) frente a \u03b1_y R^-(2\u2113+1)(1 + g_y/R^(2\u2113\u22121)), sin par\u00e1metros libres",
+   "criterio": "|med/pred \u2212 1| \u2264 1 %",
+   "resultado": "-2.91e-07",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C7-2p-Y-R400",
+   "control": "cruce de Y (2p, par 400/800) frente a \u03b1_Y R^-4\u2113",
+   "criterio": "|med/pred \u2212 1| \u2264 5 % (2p), 15 % (3d)",
+   "resultado": "+2.34e-02",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C7-2p-Y-R1600",
+   "control": "cruce de Y (2p, par 1600/3200) frente a \u03b1_Y R^-4\u2113",
+   "criterio": "|med/pred \u2212 1| \u2264 5 % (2p), 15 % (3d)",
+   "resultado": "+5.85e-03",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C7-3d-Y-R200",
+   "control": "cruce de Y (3d, par 200/400) frente a \u03b1_Y R^-4\u2113",
+   "criterio": "|med/pred \u2212 1| \u2264 5 % (2p), 15 % (3d)",
+   "resultado": "-1.28e-01",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C7-3d-Y-R400",
+   "control": "cruce de Y (3d, par 400/800) frente a \u03b1_Y R^-4\u2113",
+   "criterio": "|med/pred \u2212 1| \u2264 5 % (2p), 15 % (3d)",
+   "resultado": "-3.24e-02",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C7-2p-Pi-R1600",
+   "control": "cruce de \u03a0 (2p, par 1600/3200) frente a \u03b1_\u03a0 R^-(2\u2113+1)",
+   "criterio": "|med/pred \u2212 1| \u2264 5 %",
+   "resultado": "+3.53e-03",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C7-3d-Pi-R800",
+   "control": "cruce de \u03a0 (3d, par 800/1600) frente a \u03b1_\u03a0 R^-(2\u2113+1)",
+   "criterio": "|med/pred \u2212 1| \u2264 5 %",
+   "resultado": "-1.18e-02",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C7-2s-y-R400",
+   "control": "cruce de y (2s, par 400/800) frente a \u03c0\u00b2r_e/(16cR\u00b2) + 3\u03c0\u00b2r_e\u00b2/(32cR\u00b3) con r_e y c de \u03b4_c(2s)",
+   "criterio": "|med/pred \u2212 1| \u2264 1 %",
+   "resultado": "+1.91e-03",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C7-2s-y-R1600",
+   "control": "cruce de y (2s, par 1600/3200) frente a \u03c0\u00b2r_e/(16cR\u00b2) + 3\u03c0\u00b2r_e\u00b2/(32cR\u00b3) con r_e y c de \u03b4_c(2s)",
+   "criterio": "|med/pred \u2212 1| \u2264 1 %",
+   "resultado": "+1.20e-04",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C8-2s-y",
+   "control": "modelo ERE completo (K con c, c\u2082, r, r\u2032, P) frente al cruce medido de y (2s), pares utilizables con R \u2265 200",
+   "criterio": "m\u00e1x |rel| \u2264 1e-3",
+   "resultado": "m\u00e1x 4.4e-06 en 4 pares",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C8-2p-y",
+   "control": "modelo ERE completo (K con c, c\u2082, r, r\u2032, P) frente al cruce medido de y (2p), pares utilizables con R \u2265 200",
+   "criterio": "m\u00e1x |rel| \u2264 1e-3",
+   "resultado": "m\u00e1x 1.5e-08 en 4 pares",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C8-2p-Y",
+   "control": "modelo ERE completo (K con c, c\u2082, r, r\u2032, P) frente al cruce medido de Y (2p), pares utilizables con R \u2265 200",
+   "criterio": "m\u00e1x |rel| \u2264 1e-3",
+   "resultado": "m\u00e1x 7.4e-06 en 4 pares",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C8-3d-y",
+   "control": "modelo ERE completo (K con c, c\u2082, r, r\u2032, P) frente al cruce medido de y (3d), pares utilizables con R \u2265 200",
+   "criterio": "m\u00e1x |rel| \u2264 1e-3",
+   "resultado": "m\u00e1x 1.2e-06 en 4 pares",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C8-3d-Y",
+   "control": "modelo ERE completo (K con c, c\u2082, r, r\u2032, P) frente al cruce medido de Y (3d), pares utilizables con R \u2265 200",
+   "criterio": "m\u00e1x |rel| \u2264 1e-3",
+   "resultado": "m\u00e1x 1.3e-04 en 2 pares",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C9-2s-y",
+   "control": "valor de y en el cruce 1600/3200 del 2s frente a 1/4 + 3r_e/(8R)",
+   "criterio": "|dif| \u2264 2e-4",
+   "resultado": "0.253020 frente a 0.252993",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C9-2s-rho",
+   "control": "\u27e8r\u27e9/R en su cruce 1600/3200 (2s) frente a 1/2 \u2212 2/\u03c0\u00b2",
+   "criterio": "|dif| \u2264 0.01",
+   "resultado": "0.30155 frente a 0.29736",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C9-2s-Pext",
+   "control": "P_ext en su cruce 1600/3200 (2s) frente a 1/2 \u2212 1/\u03c0",
+   "criterio": "|dif| \u2264 0.01",
+   "resultado": "0.18471 frente a 0.18169",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C10-2p-Y",
+   "control": "Y(\u03b4_c, R = 800) frente a 1 + \u03bd_\u2113A\u00b2/R^(2\u2113\u22121) (2p)",
+   "criterio": "|dif| \u2264 1e-3",
+   "resultado": "1.015053 frente a 1.014873",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C10-2p-Pi",
+   "control": "\u03a0(\u03b4_c, R = 800)/(\u03ba_\u2113A\u00b2) frente a 1 + g_\u03a0/R^(2\u2113\u22121) (2p)",
+   "criterio": "|dif| \u2264 2e-3",
+   "resultado": "1.018853 frente a 1.018596",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C10-2p-meseta",
+   "control": "y por encima del umbral (d = 0.02, R = 800) frente a (x_\u2113/\u03c0)\u00b2 (2p)",
+   "criterio": "|rel| \u2264 1 %",
+   "resultado": "2.04551 frente a 2.04575",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C10-2p-Ycruce",
+   "control": "Y en el cruce de y (par 800/1600) frente a 1 + (1 \u2212 q)/3 (2p)",
+   "criterio": "|rel| \u2264 2 %",
+   "resultado": "1.18720 frente a 1.16667",
+   "pasa": true,
+   "fijado": "despues"
+  },
+  {
+   "id": "C10-3d-Y",
+   "control": "Y(\u03b4_c, R = 800) frente a 1 + \u03bd_\u2113A\u00b2/R^(2\u2113\u22121) (3d)",
+   "criterio": "|dif| \u2264 1e-3",
+   "resultado": "1.000038 frente a 1.000039",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C10-3d-Pi",
+   "control": "\u03a0(\u03b4_c, R = 800)/(\u03ba_\u2113A\u00b2) frente a 1 + g_\u03a0/R^(2\u2113\u22121) (3d)",
+   "criterio": "|dif| \u2264 2e-3",
+   "resultado": "1.000053 frente a 1.000054",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C10-3d-meseta",
+   "control": "y por encima del umbral (d = 0.02, R = 800) frente a (x_\u2113/\u03c0)\u00b2 (3d)",
+   "criterio": "|rel| \u2264 1 %",
+   "resultado": "3.36562 frente a 3.36563",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C10-3d-Ycruce",
+   "control": "Y en el cruce de y (par 800/1600) frente a 1 + (1 \u2212 q)/3 (3d)",
+   "criterio": "|rel| \u2264 2 %",
+   "resultado": "1.29173 frente a 1.29167",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C11-2p",
+   "control": "borde del signo \u03b4\u2080(800) \u2212 \u03b4_c frente al t\u00e9rmino dominante (2p)",
+   "criterio": "|coc \u2212 1| \u2264 2 % (\u2113 \u2265 1), 5 % (\u2113 = 0)",
+   "resultado": "cociente 1.00000",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C11-3d",
+   "control": "borde del signo \u03b4\u2080(800) \u2212 \u03b4_c frente al t\u00e9rmino dominante (3d)",
+   "criterio": "|coc \u2212 1| \u2264 2 % (\u2113 \u2265 1), 5 % (\u2113 = 0)",
+   "resultado": "cociente 1.00000",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C11-2s",
+   "control": "borde del signo \u03b4\u2080(800) \u2212 \u03b4_c frente al t\u00e9rmino dominante (2s)",
+   "criterio": "|coc \u2212 1| \u2264 2 % (\u2113 \u2265 1), 5 % (\u2113 = 0)",
+   "resultado": "cociente 1.00741",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C12-1s-y-1",
+   "control": "\u03b4_c(1s) extrapolado de los cruces de y (Richardson de un paso, exponentes te\u00f3ricos) frente a la referencia de E4",
+   "criterio": "|dif| \u2264 barra propia",
+   "resultado": "1.1906124197693 \u00b1 9.1e-09 (dif -1.3e-09)",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C12-1s-y-2",
+   "control": "\u03b4_c(1s) extrapolado de los cruces de y (Richardson de dos pasos, exponentes te\u00f3ricos) frente a la referencia de E4",
+   "criterio": "|dif| \u2264 barra propia",
+   "resultado": "1.1906124210638 \u00b1 4.7e-11 (dif +3.2e-12)",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C13-1s",
+   "control": "intervalo sin extrapolar \u03b4\u2080(3200) < \u03b4_c < \u03b4*(1600/3200) de y (1s)",
+   "criterio": "contiene la referencia de E4",
+   "resultado": "[1.1901906989825, 1.1906130009007], ancho 4.2e-04",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C12-2s-y-1",
+   "control": "\u03b4_c(2s) extrapolado de los cruces de y (Richardson de un paso, exponentes te\u00f3ricos) frente a la referencia de E4",
+   "criterio": "|dif| \u2264 barra propia",
+   "resultado": "0.3102092442617 \u00b1 2.8e-07 (dif -3.8e-08)",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C12-2s-y-2",
+   "control": "\u03b4_c(2s) extrapolado de los cruces de y (Richardson de dos pasos, exponentes te\u00f3ricos) frente a la referencia de E4",
+   "criterio": "|dif| \u2264 barra propia",
+   "resultado": "0.3102092840865 \u00b1 2.2e-08 (dif +1.4e-09)",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C13-2s",
+   "control": "intervalo sin extrapolar \u03b4\u2080(3200) < \u03b4_c < \u03b4*(1600/3200) de y (2s)",
+   "criterio": "contiene la referencia de E4",
+   "resultado": "[0.3099715557488, 0.3102116477003], ancho 2.4e-04",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C12-2p-y-1",
+   "control": "\u03b4_c(2p) extrapolado de los cruces de y (Richardson de un paso, exponentes te\u00f3ricos) frente a la referencia de E4",
+   "criterio": "|dif| \u2264 barra propia",
+   "resultado": "0.2202168065742 \u00b1 5.0e-10 (dif -3.2e-11)",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C12-2p-y-2",
+   "control": "\u03b4_c(2p) extrapolado de los cruces de y (Richardson de dos pasos, exponentes te\u00f3ricos) frente a la referencia de E4",
+   "criterio": "|dif| \u2264 barra propia",
+   "resultado": "0.2202168066073 \u00b1 2.3e-11 (dif +7.0e-13)",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C12-2p-Y-1",
+   "control": "\u03b4_c(2p) extrapolado de los cruces de Y (Richardson de un paso, exponentes te\u00f3ricos) frente a la referencia de E4",
+   "criterio": "|dif| \u2264 barra propia",
+   "resultado": "0.2202168066065 \u00b1 2.0e-12 (dif -9.1e-14)",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C12-2p-Y-2",
+   "control": "\u03b4_c(2p) extrapolado de los cruces de Y (Richardson de dos pasos, exponentes te\u00f3ricos) frente a la referencia de E4",
+   "criterio": "|dif| \u2264 barra propia",
+   "resultado": "0.2202168066066 \u00b1 3.6e-15 (dif -2.7e-14)",
+   "pasa": false,
+   "fijado": "antes"
+  },
+  {
+   "id": "C13-2p",
+   "control": "intervalo sin extrapolar \u03b4\u2080(3200) < \u03b4_c < \u03b4*(1600/3200) de Y (2p)",
+   "criterio": "contiene la referencia de E4",
+   "resultado": "[0.2202168042054, 0.2202168066168], ancho 2.4e-09",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C12-3d-y-1",
+   "control": "\u03b4_c(3d) extrapolado de los cruces de y (Richardson de un paso, exponentes te\u00f3ricos) frente a la referencia de E4",
+   "criterio": "|dif| \u2264 barra propia",
+   "resultado": "0.0913451207717 \u00b1 5.8e-14 (dif +3.2e-14)",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C12-3d-y-2",
+   "control": "\u03b4_c(3d) extrapolado de los cruces de y (Richardson de dos pasos, exponentes te\u00f3ricos) frente a la referencia de E4",
+   "criterio": "|dif| \u2264 barra propia",
+   "resultado": "0.0913451207717 \u00b1 5.1e-15 (dif +3.2e-14)",
+   "pasa": false,
+   "fijado": "antes"
+  },
+  {
+   "id": "C12-3d-Y-1",
+   "control": "\u03b4_c(3d) extrapolado de los cruces de Y (Richardson de un paso, exponentes te\u00f3ricos) frente a la referencia de E4",
+   "criterio": "|dif| \u2264 barra propia",
+   "resultado": "0.0913451207717 \u00b1 1.5e-11 (dif +4.8e-14)",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C13-3d",
+   "control": "intervalo sin extrapolar \u03b4\u2080(3200) < \u03b4_c < \u03b4*(400/800) de Y (3d)",
+   "criterio": "contiene la referencia de E4",
+   "resultado": "[0.0913451207712, 0.0913451207719], ancho 7.1e-13",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C14-2p-y",
+   "control": "cruce de y (2p, par 1600/3200): rtol 1e-13 frente a 1e-12",
+   "criterio": "|dif| \u2264 1e-12",
+   "resultado": "7.5e-16 (cruce 3.230e-09)",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C14-3d-y",
+   "control": "cruce de y (3d, par 800/1600): rtol 1e-13 frente a 1e-12",
+   "criterio": "|dif| \u2264 1e-12",
+   "resultado": "3.8e-16 (cruce 1.664e-10)",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C14-2s-y",
+   "control": "cruce de y (2s, par 1600/3200): rtol 1e-13 frente a 1e-12",
+   "criterio": "|dif| \u2264 1e-11",
+   "resultado": "7.2e-15 (cruce 2.365e-06)",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C14-2p-Y",
+   "control": "cruce de Y (2p, par 800/1600): rtol 1e-13 frente a 1e-12",
+   "criterio": "|dif| \u2264 1e-12",
+   "resultado": "7.7e-16 (cruce 1.652e-10)",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C15-1s",
+   "control": "n\u00famero de nodos interiores del nivel en las 210 celdas de la rejilla (1s)",
+   "criterio": "= 0 en todas",
+   "resultado": "0 celdas distintas",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C15-2s",
+   "control": "n\u00famero de nodos interiores del nivel en las 210 celdas de la rejilla (2s)",
+   "criterio": "= 1 en todas",
+   "resultado": "0 celdas distintas",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C15-2p",
+   "control": "n\u00famero de nodos interiores del nivel en las 210 celdas de la rejilla (2p)",
+   "criterio": "= 0 en todas",
+   "resultado": "0 celdas distintas",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C15-3d",
+   "control": "n\u00famero de nodos interiores del nivel en las 210 celdas de la rejilla (3d)",
+   "criterio": "= 0 en todas",
+   "resultado": "3 celdas distintas",
+   "pasa": false,
+   "fijado": "antes"
+  },
+  {
+   "id": "C16",
+   "control": "niveles: disparo con exterior exacto frente a diferencias finitas con Richardson (12 casos: 2s, 2p, 3d; R = 50, 100; d = \u00b11e-3)",
+   "criterio": "m\u00e1x |dif| \u2264 1e-8",
+   "resultado": "m\u00e1x 4.3e-11",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C17-2s",
+   "control": "cruce de y del par 50/100 (2s): diferencias finitas frente a disparo",
+   "criterio": "|dif| \u2264 1e-6",
+   "resultado": "-3.8e-09 (cruce 3.7350e-03)",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C17-2p",
+   "control": "cruce de y del par 50/100 (2p): diferencias finitas frente a disparo",
+   "criterio": "|dif| \u2264 1e-6",
+   "resultado": "-7.5e-11 (cruce 1.4082e-04)",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C17-3d",
+   "control": "cruce de y del par 50/100 (3d): diferencias finitas frente a disparo",
+   "criterio": "|dif| \u2264 1e-6",
+   "resultado": "+5.4e-13 (cruce 1.7397e-04)",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C18-2p-ligado-Y",
+   "control": "2p, \u03b4 = \u03b4_c(1 \u2212 1e-4), cajas 50 y 100: veredicto del cruce de Y",
+   "criterio": "= ligado",
+   "resultado": "ligado",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C18-2p-signo",
+   "control": "2p, mismo \u03b4 ligado: el signo de E en R = 100 falla (predicho: ventana del signo > 1e-4 \u03b4_c)",
+   "criterio": "E(100) > 0 (veredicto de signo equivocado)",
+   "resultado": "E(100) = +8.08e-06",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C18-2p-no_ligado-Y",
+   "control": "2p, \u03b4 = \u03b4_c(1 + 1e-4), cajas 50 y 100: veredicto del cruce de Y",
+   "criterio": "= no_ligado",
+   "resultado": "no_ligado",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C18-2p-y",
+   "control": "2p, \u03b4 no ligado, cajas 50 y 100: el cruce de y lo clasifica mal (predicho para 2p: ventana de y > 1e-4 \u03b4_c; 3d: no predicho)",
+   "criterio": "informativo",
+   "resultado": "ligado",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C18-3d-ligado-Y",
+   "control": "3d, \u03b4 = \u03b4_c(1 \u2212 1e-4), cajas 50 y 100: veredicto del cruce de Y",
+   "criterio": "= ligado",
+   "resultado": "ligado",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C18-3d-signo",
+   "control": "3d, mismo \u03b4 ligado: el signo de E en R = 100 falla (predicho: ventana del signo > 1e-4 \u03b4_c)",
+   "criterio": "E(100) > 0 (veredicto de signo equivocado)",
+   "resultado": "E(100) = +2.13e-06",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C18-3d-no_ligado-Y",
+   "control": "3d, \u03b4 = \u03b4_c(1 + 1e-4), cajas 50 y 100: veredicto del cruce de Y",
+   "criterio": "= no_ligado",
+   "resultado": "no_ligado",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C18-3d-y",
+   "control": "3d, \u03b4 no ligado, cajas 50 y 100: el cruce de y lo clasifica mal (predicho para 2p: ventana de y > 1e-4 \u03b4_c; 3d: no predicho)",
+   "criterio": "informativo",
+   "resultado": "ligado",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C18-2s",
+   "control": "2s, \u03b4 = \u03b4_c(1 \u2212 1e-3), cajas 200 y 400: veredicto del cruce de y, y signo de E(400)",
+   "criterio": "y: ligado; E(400) > 0",
+   "resultado": "y: ligado; E(400) = +6.89e-06",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C19-repulsivo_l1",
+   "control": "control negativo repulsivo_l1: Y(2R) \u2212 Y(R) e y(2R) \u2212 y(R) sin cambio de signo en todo el barrido (\u2113 = 0: solo y)",
+   "criterio": "ning\u00fan cruce; E > 0 siempre",
+   "resultado": "signos dif Y {'50': [1], '100': [1], '200': [1]}; dif y {'50': [-1], '100': [-1], '200': [-1]}; y en [2.046, 5.557]",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C19-repulsivo_l2",
+   "control": "control negativo repulsivo_l2: Y(2R) \u2212 Y(R) e y(2R) \u2212 y(R) sin cambio de signo en todo el barrido (\u2113 = 0: solo y)",
+   "criterio": "ning\u00fan cruce; E > 0 siempre",
+   "resultado": "signos dif Y {'50': [1], '100': [1], '200': [1]}; dif y {'50': [-1], '100': [-1], '200': [-1]}; y en [3.366, 6.428]",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C19-repulsivo_l0",
+   "control": "control negativo repulsivo_l0: Y(2R) \u2212 Y(R) e y(2R) \u2212 y(R) sin cambio de signo en todo el barrido (\u2113 = 0: solo y)",
+   "criterio": "ning\u00fan cruce; E > 0 siempre",
+   "resultado": "signos dif Y {'50': [-1], '100': [-1], '200': [-1]}; dif y {'50': [-1], '100': [-1], '200': [-1]}; y en [1.002, 2.640]",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C19-atractivo_lejos_l1",
+   "control": "control negativo atractivo_lejos_l1: Y(2R) \u2212 Y(R) e y(2R) \u2212 y(R) sin cambio de signo en todo el barrido (\u2113 = 0: solo y)",
+   "criterio": "ning\u00fan cruce; E > 0 siempre",
+   "resultado": "signos dif Y {'50': [1], '100': [1], '200': [1]}; dif y {'50': [1], '100': [1], '200': [1]}; y en [2.017, 2.046]",
+   "pasa": true,
+   "fijado": "antes"
+  },
+  {
+   "id": "C19-atractivo_lejos_l2",
+   "control": "control negativo atractivo_lejos_l2: Y(2R) \u2212 Y(R) e y(2R) \u2212 y(R) sin cambio de signo en todo el barrido (\u2113 = 0: solo y)",
+   "criterio": "ning\u00fan cruce; E > 0 siempre",
+   "resultado": "signos dif Y {'50': [1], '100': [1], '200': [1]}; dif y {'50': [1], '100': [1], '200': [1]}; y en [3.169, 3.366]",
+   "pasa": true,
+   "fijado": "antes"
+  }
+ ]
+}

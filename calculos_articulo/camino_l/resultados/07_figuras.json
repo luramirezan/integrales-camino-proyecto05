@@ -1,0 +1,21 @@
+{
+ "script": "07_figuras.py",
+ "figuras": {
+  "fig1_cruces_2p_2s": {
+   "archivo": "/mnt/project-files/articulo_final_v2/calculos/camino_l/figuras/fig1_cruces_2p_2s.png",
+   "descripcion": "Curvas de escala de cada caja frente a delta: integral de camino (puntos con barra, receta F3) y disparo (lineas); las curvas de cajas distintas se cruzan junto al umbral, en Y=1 (2p) e y=1/4 (2s)."
+  },
+  "fig2_convergencia_R": {
+   "archivo": "/mnt/project-files/articulo_final_v2/calculos/camino_l/figuras/fig2_convergencia_R.png",
+   "descripcion": "Distancia del cruce delta*(R,2R) al umbral frente a R en escala log-log: integral de camino (marcadores) sobre las lineas del disparo; pendientes -2 (2s), -3 (2p con y) y -4 (2p con Y)."
+  },
+  "fig3_convergencia_eps": {
+   "archivo": "/mnt/project-files/articulo_final_v2/calculos/camino_l/figuras/fig3_convergencia_eps.png",
+   "descripcion": "Convergencia en el paso temporal (eps = 0.2 a 0.025, Richardson en h): la diferencia cruda con el disparo cae como eps^(1/2) (pared sin imagen); con la pared corrida a R_ef cae como eps^2."
+  },
+  "fig4_artefacto_2p": {
+   "archivo": "/mnt/project-files/articulo_final_v2/calculos/camino_l/figuras/fig4_artefacto_2p.png",
+   "descripcion": "Prueba de artefacto en la onda p con cajas R <= 100: (a) la energia es positiva en todas las cajas a ambos lados del umbral (el signo no distingue); (b) el signo de D = Y(R) - Y(2R) si."
+  }
+ }
+}
