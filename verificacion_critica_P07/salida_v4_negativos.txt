@@ -1,0 +1,1 @@
+T_A (imágenes), eta=1e-3, m=0..79: autovalor mínimo = -0.0118

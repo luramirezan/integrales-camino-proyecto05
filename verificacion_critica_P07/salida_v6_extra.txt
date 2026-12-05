@@ -1,0 +1,10 @@
+eta=0.01  S1: N-1 = +1.257e-03 (eta/8 = 1.250e-03); corrimiento E_n - n^2/2 = [-0.1256 -0.1231 -0.1156 -0.1032]
+          S3: N-1 = -3.762e-03 (-3eta/8 = -3.750e-03); corrimiento E_l - l(l+2)/2 = [0.3769 0.3844 0.3968 0.4137]
+eta=0.001  S1: N-1 = +1.251e-04 (eta/8 = 1.250e-04); corrimiento E_n - n^2/2 = [-0.1251 -0.1248 -0.1241 -0.1228]
+          S3: N-1 = -3.751e-04 (-3eta/8 = -3.750e-04); corrimiento E_l - l(l+2)/2 = [0.3752 0.3759 0.3772 0.3789]
+N_A(0), rama principal: eta=0.1 -> 0.6269 ; eta=0.01 -> 0.6379
+extrapolación lineal en [0.005,0.1] (imagenes): E(0) = 0.7110
+extrapolación lineal en [0.005,0.1] (principal): E(0) = 0.7120
+H_sim (m=0), N=4000: E0 = 0.50000 E1
+H_sim (m=0), N=16000: E0 = 0.50000 E1
+H_sim (m=0), N=64000: E0 = 0.50000 E1

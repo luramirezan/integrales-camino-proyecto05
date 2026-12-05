@@ -1,0 +1,16 @@
+capa polar: N_pri(0) = 0.63909  2/pi*arctan(pi/2) = 0.63909  N_img(0) = 1.0
+  imágenes: mínimo 0.8113 en t = 0.444; sup|N-1| = 0.189;  principal: sup|N-1| = 0.361
+geodésica eta=1e-3: corrimiento E0 = +0.33332 E1;  dE_l - dE_0 (l=1,2,3,8): -1.67e-04, -5.00e-04, -1.00e-03, -6.00e-03 | max l<=8: 6.0e-03
+DeWitt    eta=1e-3: corrimiento E0 = +0.16668 E1;  dE_l - dE_0 (l=1,2,3,8): -5.56e-09, -1.67e-08, -3.34e-08, -2.00e-07 | max l<=8: 2.0e-07
+B         eta=1e-3: corrimiento E0 = -0.00000 E1;  dE_l - dE_0 (l=1,2,3,8): +5.00e-04, +1.50e-03, +3.00e-03, +1.78e-02 | max l<=8: 1.8e-02
+  referencia -eta*E_l/6 (l=1,2,3,8): -1.67e-04, -5.00e-04, -1.00e-03, -6.00e-03
+  B: -ln(lam_l)/eta / [l(l+1)/2] - 1 para l=1,2 a eta=0.01: 5.034e-03, 4.999e-03 (eta/2 = 5.0e-03); N_B-1 = 1.55e-15
+  B: -ln(lam_l)/eta / [l(l+1)/2] - 1 para l=1,2 a eta=0.001: 5.003e-04, 5.000e-04 (eta/2 = 5.0e-04); N_B-1 = 5.33e-15
+  B: -ln(lam_l)/eta / [l(l+1)/2] - 1 para l=1,2 a eta=0.0001: 5.000e-05, 5.000e-05 (eta/2 = 5.0e-05); N_B-1 = 1.09e-14
+rotor exacto: C_max = 1.0976 k_B en kT/B = 0.807
+rotor con A (espectro de Pöschl-Teller): C_max = 1.0246 k_B en kT/B = 3.96
+  CO, B = 1.92 cm^-1: Z(5,10,25 K) = 2.1847, 3.9728, 9.3908
+  CO, B = 1.92253 cm^-1: Z(5,10,25 K) = 2.1824, 3.9680, 9.3789
+M7: (H_sim - H_LB) f / f : [1.55632 0.36791 0.25963 0.2568  0.34979 1.23891]
+    1/8 + 1/(8 sin^2)    : [1.55632 0.36791 0.25963 0.2568  0.34979 1.23891]
+M3: Friedrichs 0.72855; mixta 0.12500; (-,-) 0.02145
