@@ -1,0 +1,9 @@
+Friedrichs (Pöschl-Teller): 0.7285534
+principal exponente local: [0.6762 0.6878 0.6945 0.6986 0.7013 0.7031 0.7045 0.712 ]
+   a (con exponente 1/sqrt2, eta<=1e-4) = 0.659
+   ajuste eta*ln(eta)        en [1e-4,1e-2]: E_inf = 0.728094, rms = 8.8e-05
+   ajuste eta^(1/sqrt2)+eta  en [1e-4,1e-2]: E_inf = 0.728565, rms = 2.9e-06
+imagenes exponente local: [0.6773 0.6886 0.6951 0.699  0.7016 0.7033 0.7046 0.7108]
+   a (con exponente 1/sqrt2, eta<=1e-4) = 0.696
+   ajuste eta*ln(eta)        en [1e-4,1e-2]: E_inf = 0.728068, rms = 9.3e-05
+   ajuste eta^(1/sqrt2)+eta  en [1e-4,1e-2]: E_inf = 0.728566, rms = 3.1e-06
