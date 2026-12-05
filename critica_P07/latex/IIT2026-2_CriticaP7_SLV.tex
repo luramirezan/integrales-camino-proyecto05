@@ -1,0 +1,347 @@
+\documentclass[10pt, letterpaper]{article}
+
+% --- PAQUETES DE IDIOMA Y CODIFICACIÓN ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish, es-tabla]{babel}
+\spanishdecimal{.}
+
+% --- FUENTES ---
+\usepackage{mathpazo}             % Palatino para cuerpo de texto y fórmulas matemáticas
+\usepackage[scaled=0.92]{helvet}  % Helvetica/Sans-Serif para títulos y secciones
+
+% --- GEOMETRÍA Y MÁRGENES ---
+\usepackage[left=1.7cm, right=1.5cm, top=1.6cm, bottom=1.9cm, letterpaper]{geometry}
+\setlength{\columnsep}{24pt}      % Distancia entre columnas
+\setlength{\parindent}{10pt}      % Sangría de párrafos
+
+% --- PAQUETES MATEMÁTICOS, GRÁFICOS Y TABLAS ---
+\usepackage{amsmath, amsfonts, amssymb}
+\usepackage{graphicx, xcolor}
+\usepackage{booktabs, array, tabularx}
+\usepackage{caption}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{float}
+
+\renewcommand{\thetable}{R\arabic{table}}
+\renewcommand{\thefigure}{R\arabic{figure}}
+\renewcommand{\theequation}{R\arabic{equation}}
+\DeclareCaptionFormat{ruledline}{%
+  \parbox{\linewidth}{%
+    \hrule height 0.4pt
+    \vspace{2pt}%
+    #1#2#3\par
+    \vspace{2pt}%
+    \hrule height 0.4pt}}
+\captionsetup[figure]{format=ruledline, position=bottom}
+
+% --- CITACIONES ---
+\usepackage[super, sort&compress]{natbib}
+\usepackage{doi}
+
+% --- FORMATO DE PIE DE FIGURA ---
+\captionsetup{labelfont={bf,sf}, labelsep=period, figurename=Fig., justification=raggedright, singlelinecheck=false, font=small, skip=4pt}
+
+% --- FORMATO DE SECCIONES (Sans-Serif Bold Uppercase) ---
+\titleformat{\section}{\large\sffamily\bfseries}{\thesection.}{0.5em}{\MakeUppercase}
+\titlespacing*{\section}{0pt}{9pt plus 2pt}{4pt}
+\titlespacing*{\subsection}{0pt}{6pt plus 2pt}{3pt}
+\titleformat{\subsection}{\sffamily\bfseries}{\thesubsection.}{0.5em}{}
+
+\setlength{\parskip}{0pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+\setlength{\abovedisplayskip}{5pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{5pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{0.9}\renewcommand{\textfraction}{0.08}\renewcommand{\floatpagefraction}{0.8}
+\renewcommand{\labelitemi}{$\blacksquare$} % Viñeta cuadrada sólida
+\setlist[itemize]{leftmargin=*,itemsep=1pt,topsep=2pt}
+\setlist[enumerate]{leftmargin=*,itemsep=1pt,topsep=2pt}
+
+% --- MACROS DE LA REVISIÓN ---
+\newcommand{\ee}[2]{#1\times10^{#2}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\hb}{\hbar}
+\newcommand{\sev}[1]{\textsf{\textbf{[#1]}}}
+\newcommand{\que}[1]{\textit{#1}\ }
+
+\begin{document}
+
+% ==============================================================================
+% ENCABEZADO
+% ==============================================================================
+\begin{center}
+    {\raggedright\sffamily\bfseries \fontsize{18}{20}\selectfont Revisión crítica del Proyecto 07: partícula cuántica libre sobre la esfera\par}
+    \vspace{0.4em}
+    {\raggedright\sffamily \fontsize{11}{13}\selectfont Artículo evaluado: «Partícula cuántica libre sobre la esfera: núcleos de tiempo corto, medida geométrica y auditoría de la energía absoluta en el rotor rígido», D.~Bahamon, L.~M.~Barbosa y W.~Rincón\par}
+    \vspace{0.6em}
+    {\raggedright\sffamily\bfseries \fontsize{11}{13}\selectfont Juan Sebastian Calixto Pernett$^1$, Luis Felipe Ramirez Andrade$^2$ (equipo del Proyecto 05)\par}
+    \vspace{0.5em}
+    {\raggedright\sffamily\itshape \fontsize{8}{10}\selectfont $^{1,2}$Departamento de Física, Facultad de Ciencias, Universidad Nacional de Colombia, Sede Bogotá\/\par}
+    {\raggedright\sffamily \fontsize{8}{10}\selectfont {$^{1}$jcalixtop@unal.edu.co, $^2$luramirezan@unal.edu.co}\par}
+    \vspace{0.5em}
+    {\raggedright\sffamily\itshape \fontsize{8}{10}\selectfont Informe de revisión cruzada, versión abreviada. Compilado el 4 de diciembre de 2026\par}
+    \vspace{0.6em}
+
+    \hrule
+    \vspace{0.3em}
+\end{center}
+
+% ==============================================================================
+% VEREDICTO (en el lugar del resumen)
+% ==============================================================================
+\noindent
+{\small\bfseries \textbf{Veredicto}:
+
+Revisión mayor. El núcleo numérico es correcto: reimplementamos desde cero los núcleos A y B, las prescripciones isótropas, $S^1$, $S^3$ y el rotor, y en el informe completo, de 27 comprobaciones, 18 se reproducen, 4 de forma aproximada y 5 no se sostienen, sin ningún error grueso de aritmética. Los problemas son de interpretación y de alcance: el núcleo A no está definido de forma única y las tablas mezclan dos definiciones; la «prueba decisiva» de normalización no prueba la simetría que se le atribuye; el espectro de A en $m=0$ depende de una extensión autoadjunta que no se declara, y la ley de convergencia invocada ($\eta\ln\eta$) es la equivocada; los resultados centrales sobre el núcleo cuerda y la familia de prescripciones ya están publicados y no se citan. Faltan, además, barras de error, tabla de controles, bitácora de IA, repositorio accesible y contribuciones individuales. Ninguno de estos defectos es irreparable.
+
+\par}
+\vspace{0.3em}
+\noindent\rule{\linewidth}{0.4pt}
+\vspace{0.6em}
+
+\section{Resumen de la evaluación}
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{Valoración por criterio.}\label{tab:valoracion}
+\begin{tabularx}{\textwidth}{@{}l l X@{}}
+\toprule
+Criterio & Valoración & Motivo principal\\
+\midrule
+Calidad numérica & Alta & 18 de 27 cifras reproducidas tal cual, varias a 5--6 cifras (§\ref{sec:verif}).\\
+Rigor de lo que se afirma & Media-baja & Criterio presentado como suficiente sin serlo, operador sin dominio declarado, ley de convergencia errónea (M2, M3, M7).\\
+Cumplimiento del enunciado & Parcial & De 37 requisitos (enunciado y guía del curso): 25 cumplidos, 9 parciales, 3 no cumplidos (§\ref{sec:enunciado}).\\
+Novedad y bibliografía & Baja & Las 14 referencias son correctas, pero B, la ley en $S^d$ y la tabla de prescripciones son conocidas y no se atribuyen (M4).\\
+Claridad y presentación & Media & Buena estructura, pero colisiones de notación y contradicciones entre resumen y texto (§\ref{sec:menores}).\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent Los ocho problemas que más pesan, desarrollados en la §\ref{sec:mayores}:
+\begin{enumerate}[leftmargin=*]
+\item \sev{CRÍTICO} El núcleo A no está definido: la ec.~(6) no dice cómo se toma $\Delta\phi$; las columnas espectrales salen de la suma de imágenes y las de normalización de la rama principal (M1).
+\item \sev{CRÍTICO} $N(x;\varepsilon)$ no es una «prueba conjunta de energía absoluta y simetría»: hay núcleos con la misma $N$ que B que rompen los multipletes (M2).
+\item \sev{CRÍTICO} En $m=0$ el operador efectivo de A está en el caso límite-círculo; $0.7286E_1$ es la extensión de Friedrichs y la corrección dominante es $\eta^{1/\sqrt2}$, no $\eta\ln\eta$ (M3).
+\item \sev{CRÍTICO} Novedad no declarada: núcleo cuerda, ley $d(2-d)\eta/8$ y corrimientos $\mathcal R/6$, $\mathcal R/12$, $0$ están en Kleinert, en Parker (R7 de la guía) y en Ferraro y Leston, que no se citan (M4).
+\item \sev{MAYOR} Dos de los tres argumentos para $V_0=0$ no prueban nada; la energía libre absoluta no es medible y el CO a 5--25\,K no es un gas (M5).
+\item \sev{MAYOR} Ninguna cifra tiene incertidumbre; no hay tabla de controles ni convergencia mostrada; una afirmación cuantitativa no se sostiene (M6).
+\item \sev{MAYOR} Rigor de operadores: Chernoff sin hipótesis, $T_A$ con autovalores negativos, el «$-\hb^2\mathcal R/16m$» no se reproduce y todo es euclídeo sin decirlo (M7).
+\item \sev{MAYOR} Faltan la bitácora de IA (el «Anexo~A» no existe), la URL del repositorio y las contribuciones individuales (M8).
+\end{enumerate}
+
+\section{Qué verificamos}\label{sec:verif}
+
+Este informe se preparó con asistencia de IA (Claude, de Anthropic), con una regla: ninguna cifra propia se reporta sin haber salido de código que ejecutamos. Sin usar su código implementamos: (i)~el núcleo A por sectores $m$, con la integral en $\Delta\phi$ en forma cerrada en las dos lecturas posibles (rama principal $\Delta\phi\in(-\pi,\pi]$ y suma de imágenes periódicas), Nyström con Gauss--Legendre compuesto y paneles de ancho $\sqrt\eta$ refinados cerca de los polos, hasta $\eta=10^{-6}$; (ii)~el núcleo B con Funk--Hecke exacto; (iii)~las gaussianas geodésica y de DeWitt; (iv)~el núcleo cuerda en $S^1$ y $S^3$; (v)~la termodinámica del rotor. Las fórmulas cerradas se contrastaron con cuadratura numérica o diferencias finitas. El código y sus salidas están en el repositorio del equipo\footnote{\url{https://github.com/luramirezan/integrales-camino-proyecto05}, carpeta \texttt{critica\_P07/verificacion}.}; el código del P07 solo se consultó para identificar qué rama usa cada tabla (M1). No verificamos el núcleo «calor truncado» (no está definido), las 43 pruebas del repositorio ni las figuras como tales. La Tabla~\ref{tab:verif} resume; los 18 valores reproducidos sin matices (NA a mano, Pöschl--Teller, $N_B$, $\lambda_\ell$, $S^1$, $S^3$, Tabla~4, capa polar, entre otros) se agrupan en la primera fila.
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{Comprobación de cifras del artículo (detalle completo en el informe extenso).}\label{tab:verif}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{4.6cm} >{\raggedright\arraybackslash}p{2.7cm} X >{\raggedright\arraybackslash}p{2.4cm}@{}}
+\toprule
+Magnitud & Artículo & Nuestro cálculo & Estado\\
+\midrule
+18 cifras (ecs.~(7)--(13), Tablas~2--4, capa polar) & varias & coinciden, varias a 5--6 cifras & Reproducido\\
+Tabla~1, A ($\eta=10^{-4}$) & 0.7275; 2.4312; 5.1317 & imágenes: 0.72753; 2.43117; 5.13171. Principal: 0.72758; 2.43142; 5.13232 & Solo con imágenes\\
+Tabla~2, $E_0^A$ y $\Delta^A_{\ell=1}$ & «rama principal» & coinciden con imágenes, no con rama principal & Rótulo no se sostiene\\
+$N_A(0)=0.639$ «para cualquier $\eta$» & 0.639 & 0.6269 ($\eta=0.1$), 0.6379 ($10^{-2}$) & Aprox.\\
+Sesgo de $E_0^A$ «tipo $\eta\ln\eta$» & afirmado & $\approx-0.67\,\eta^{1/\sqrt2}$ (principal), $\approx-0.71\,\eta^{1/\sqrt2}$ (imágenes) & No se sostiene\\
+Extrapolación lineal en $[0.005,0.1]$ & 0.712 & 0.711 (imágenes), 0.712 (principal) & Reproducido, inválido\\
+Desplazamiento igual en todo $\ell$ «a $10^{-4}$» ($\eta=10^{-3}$) & afirmado & geodésica: $-\ee{1.7}{-4}$, $-\ee{5}{-4}$, $-10^{-3}$ en $\Delta E_\ell-\Delta E_0$ ($\ell=1,2,3$) & No se sostiene\\
+Máximo de $C$ del rotor exacto & $1.097k_B$ en 0.82 & $1.0976k_B$ en $k_BT/B=0.807$ & Aprox.\\
+$B_0$ del CO & $\simeq1.92$\,cm$^{-1}$ & 1.92253\,cm$^{-1}$ (NIST\cite{NIST}); $Z$ cambia 0.1\,\% & Aprox.\\
+«$-\hb^2\mathcal R/16m$» (orden simétrico) & sin derivación & $+E_1[\frac18+\frac1{8\sin^2\theta}]$: no constante y de signo opuesto & No se sostiene\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Cumplimiento del enunciado}\label{sec:enunciado}
+
+Se cumplen 25 requisitos, entre ellos: la pregunta y la medida geométrica; la prueba de normalización sobre la esfera completa, polos incluidos (supera lo pedido); declarar el hamiltoniano; métrica y Laplace--Beltrami; dos discretizaciones con normalización a mano; las dos opciones de la fase~4 y la extensión al círculo. La Tabla~\ref{tab:enunciado} recoge los que no se cumplen del todo.
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{Requisitos del enunciado del P07 y de la guía del curso no cumplidos del todo.}\label{tab:enunciado}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{4.9cm} l X@{}}
+\toprule
+Requisito & Estado & Comentario\\
+\midrule
+Contrastar con el núcleo espectral exacto & Parcial & Solo autovalores; falta $G_N(\gamma)$ frente a $K^{\rm ex}_t(\gamma)=\sum_\ell\frac{2\ell+1}{4\pi R^2}P_\ell(\cos\gamma)e^{-tE_\ell/\hb}$.\\
+F3: núcleo y brechas para varios cortes & Parcial & Tabla~2 solo para A; faltan las brechas de B frente a $\eta$ y la extrapolación anunciada.\\
+F3: auditoría de curvatura con IA & Parcial & Buena auditoría propia, sin registro de qué se preguntó ni qué se corrigió.\\
+Tabla de energías y degeneraciones & Parcial & Un solo $\eta$, sin incertidumbre ni núcleo A declarado (M1).\\
+Condiciones de frontera & Parcial & Periodicidad en $\phi$ de A y condición polar en $m=0$ sin definir (M1, M3).\\
+Dos fuentes de error / convergencia & Parcial & Tres cotas de cuadratura distintas sin explicar; A a un solo $\eta$ (M6).\\
+Tabla de controles & Parcial & Tablas~2 y~3 hacen de controles, sin tolerancias (M6).\\
+Bibliografía recomendada (R7) & Parcial & Falta Parker\cite{Parker1979}, la lectura indicada para este tema (M4).\\
+Repositorio reproducible & Parcial & El código existe (\texttt{s2-path-integral}, con dependencias y pruebas), pero el artículo no da URL ni commit.\\
+Figuras con barras de error (fase~3) & No cumple & Ninguna figura ni tabla trae incertidumbres.\\
+Bitácora de IA reconstruible & No cumple & Remite a un «Anexo~A» inexistente; ninguna entrada fechada.\\
+Contribuciones individuales & No cumple & Solo un reparto «en mitades» entre trabajo propio y trabajo con IA.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Críticas mayores}\label{sec:mayores}
+
+Las ecuaciones, tablas y figuras sin prefijo siguen la numeración del artículo evaluado; las de esta revisión llevan el prefijo R (Tabla~R1, Fig.~R1, ec.~(R1)).
+
+\subsection{M1 \sev{CRÍTICO}. El núcleo A no está definido de forma única}
+
+\que{Qué dice el artículo.} La ec.~(6) da $K_A\propto\exp\{-[(\Delta\theta)^2+\sin^2\bar\theta\,(\Delta\phi)^2]/2\eta\}$ sin decir qué es $\Delta\phi$. La «rama principal» aparece por primera vez en un pie de figura; la Tabla~2 la declara para todas sus columnas y las Limitaciones dicen que «se informan ambas».
+
+\que{Qué encontramos.} Las dos lecturas naturales dan núcleos distintos: rama principal y suma de imágenes $\sum_n(\Delta\phi+2\pi n)$, que es la coherente con la derivación a mano («la gaussiana en $\phi'$ da $\sqrt{2\pi\eta}/\sin\bar\theta$»). Las columnas de normalización de la Tabla~2 y la Fig.~2 son de rama principal; con imágenes, $N_A(0)\approx1$ y el mínimo es 0.811 (Fig.~\ref{fig:R2}). En cambio, las columnas espectrales de las Tablas~1 y~2, la Tabla~4 y las líneas espurias del CO coinciden con imágenes: por ejemplo, $E_0^A=0.622$, $0.704$ en $\eta=0.1$, $0.01$ (imágenes: 0.6218, 0.7040; principal: 0.6284, 0.7054), y $\Delta^A_{\ell=1}=0.599$ (0.5986 frente a 0.6325). La diferencia en la Tabla~1 es cuatro a cinco órdenes mayor que la «precisión espectral $10^{-9}$» declarada, que además solo es espectral en rama principal: con imágenes y $m=0$ el núcleo $\propto1/\sin\bar\theta$ tiene una singularidad de esquina y la convergencia en nodos deja de ser espectral. En el propio código del P07 se ve la mezcla: el espectro de A por sectores usa la suma de imágenes y la columna de normalización de la tabla de paso temporal, la rama principal.
+
+\que{Por qué importa.} La conclusión «A falla» no depende de la rama, pero las cifras sí ($\sup|N_A-1|=0.361$ frente a 0.189). Un núcleo no definido es una familia de prescripciones. \que{Cómo corregirlo.} Definir $\Delta\phi$ en la ec.~(6), usar una sola lectura en todo el artículo (la de imágenes) y dar la otra rotulada como comparación; corregir el pie de la Tabla~2.
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=0.62\textwidth]{figR1_capa_polar.png}
+\caption{Capa límite polar del núcleo A según la definición de $\Delta\phi$ (nuestro cálculo). Rama principal: $N_A(0)\to\frac2\pi\arctan\frac\pi2=0.639$. Imágenes periódicas: $N_A(0)\to1$ y mínimo 0.811 en $t=0.44$. Las cifras de normalización del artículo son de la primera curva y las espectrales de la segunda.}\label{fig:R2}
+\end{figure}
+
+\subsection{M2 \sev{CRÍTICO}. La normalización no es una prueba de simetría}
+
+\que{Qué dice el artículo.} Resumen y Conclusión~3: $N=1+O(\varepsilon^2)$ en toda la esfera «audita energía absoluta y simetría». Es la afirmación más fuerte del trabajo.
+
+\que{Qué encontramos.} $N=T_\varepsilon1$ solo mide la acción del núcleo sobre la constante, es decir, el término de orden cero del generador; no ve el arrastre ni el tensor cinético. Contraejemplo exacto: $T_\delta=e^{-\eta\delta\hat L_z^2/\hb^2}T_B$, un paso de B seguido de un giro gaussiano aleatorio alrededor de $z$. Es positivo, simétrico y regular en los polos, con
+\begin{equation}
+N_\delta(x)=1-e^{-2/\eta}\ \ \text{para todo }x,\qquad \frac{E_{\ell m}}{E_1}=\frac{\ell(\ell+1)}2\Big(1+\frac\eta2\Big)+\delta\,m^2 :
+\end{equation}
+pasa la «prueba decisiva» y rompe todos los multipletes con una apertura que no decae con $\eta$. Lo mismo vale para cualquier difusión anisótropa normalizada; el propio $K_A/N_A$ tiene $N\equiv1$ por construcción. La implicación va en un solo sentido: $N$ no constante $\Rightarrow$ no hay invariancia SO(3) (lo que el texto llama «recíproco de la Prop.~1» es su contrarrecíproco). Además, para un núcleo isótropo en un espacio homogéneo $N(\varepsilon)$ no depende de $x$ a ningún orden: dividir por $N$ da $E_0=0$ exacto para geodésica, DeWitt o el círculo. Los corrimientos $E_1/3$, $E_1/6$ y $-E_1/8$ miden la diferencia entre el prefactor plano $(2\pi\eta)^{-d/2}$ y el normalizador verdadero, no un término de curvatura inevitable; la exactitud de B en $S^2$ es la coincidencia de que su prefactor plano ya es el normalizador. El artículo no distingue normalización de prefactor fijado por composición, que es lo que da contenido a la discusión de DeWitt.
+
+\que{Cómo corregirlo.} Rebajar la afirmación a «$N$ audita la energía absoluta y es condición necesaria de simetría». Completar la prueba con $\ell=1$: $T_\varepsilon x_i=(1-\eta+O(\eta^2))x_i$ punto a punto, y, para el tensor cinético, $T_\varepsilon(x_ix_j-\delta_{ij}/3)=(1-3\eta+\dots)(\cdot)$. Añadir a la Tabla~3 la fila «núcleo isótropo dividido por $N(\varepsilon)$: $V_0=0$».
+
+\subsection{M3 \sev{CRÍTICO}. Espectro de A en \texorpdfstring{$m=0$}{m=0}: extensión autoadjunta y ley de convergencia}
+
+\que{Qué dice el artículo.} Ec.~(8): $E^A_{n,m}=\frac12(n+\frac12+\sqrt{m^2+\frac12})^2E_1$ y $E_0^A=0.72855E_1$; la extrapolación lineal da 0.712, «cota inferior sesgada \dots\ con términos del tipo $\eta\ln\eta$»; según las Limitaciones, «el espectro de A es el del operador efectivo».
+
+\que{Qué encontramos.} Cerca de un polo el operador es $-\partial^2+(\nu^2-\frac14)/\theta^2$ con $\nu=\sqrt{m^2+\frac12}$, y por el criterio de Weyl es esencialmente autoadjunto si y solo si $\nu\ge1$. Para $m\ne0$, $\nu\ge1.22$ y la ec.~(8) es rigurosa. Para $m=0$, $\nu=1/\sqrt2<1$: ambos polos están en el caso límite-círculo, $\psi\sim\theta^{\pm0.707}$ son de cuadrado integrable y hay una familia de extensiones. Con $(\theta^{+\nu},\theta^{+\nu})$ (Friedrichs) sale $0.72855E_1$; con $(\theta^{+\nu},\theta^{-\nu})$, $0.125E_1$; con $(\theta^{-\nu},\theta^{-\nu})$, $0.0214E_1$; con condiciones mixtas, cualquier valor $\le0.72855$. La frase de las Limitaciones es, pues, al revés: lo que fija el espectro es el operador de transferencia. Numéricamente, hasta $\eta=10^{-6}$ ($E_0^A=0.728361$ y $0.728516$ en $10^{-5}$ y $10^{-6}$, rama principal) el límite sí es Friedrichs, pero
+\begin{equation}
+E_0^A(\eta)=0.728553-a\,\eta^{1/\sqrt2}+O(\eta),\qquad a\approx0.67\ \text{(principal)},\ 0.71\ \text{(imágenes)},
+\end{equation}
+con exponente local que tiende a 0.7071 (Fig.~\ref{fig:R1}) y $a$ estimado en $\eta=10^{-6}$. Un ajuste con $\eta\ln\eta$ en $[10^{-4},10^{-2}]$ da $E_\infty=0.72809$ (rms $\ee{9}{-5}$); con $\eta^{1/\sqrt2}+\eta$, 0.728565 (rms $\ee{3}{-6}$). Por eso la extrapolación lineal falla en $0.016E_1$. Sobre la perturbación: la divergencia de $\langle Y_{\ell0}|1/\sin^2\theta|Y_{\ell0}\rangle$ es la huella del cambio de dominio, y para $m\ne0$ «consistente con la tabla» es generoso (1.500, 3.750, 3.4375 frente a 1.4872, 3.7113, 3.4355).
+
+\que{Cómo corregirlo.} Añadir tras la ec.~(8) que en $m=0$ ambos polos están en el caso límite-círculo y que (8) corresponde a la extensión de Friedrichs, seleccionada por el operador de transferencia; sustituir $\eta\ln\eta$ por $\eta^{1/\sqrt2}$, rehacer la extrapolación y corregir las Limitaciones.
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=0.92\textwidth]{figR2_convergencia.png}
+\caption{Izquierda: $0.728553-E_0^A$ frente a $\eta$ (nuestro cálculo, dos ramas). Recta negra: $0.67\,\eta^{1/\sqrt2}$; gris discontinua: una corrección $\propto\eta$; banda gris: $\eta\ge10^{-4}$, el rango de la Tabla~2. Derecha: exponente local de la corrección; $\eta$ o $\eta\ln\eta$ darían~1.}\label{fig:R1}
+\end{figure}
+
+\subsection{M4 \sev{CRÍTICO}. Novedad no declarada}
+
+\que{Qué dice el artículo.} La introducción enumera cuatro contribuciones y el resumen presenta como resultados la normalización y la degeneración exacta de B, el lema de momentos para geodésica y DeWitt y el corrimiento $-E_1/8$ en $S^1$, sin ningún párrafo sobre lo ya conocido.
+
+\que{Qué encontramos.} Tres trabajos, uno de ellos recomendado por la guía del curso, contienen lo que el artículo presenta como contribuciones:
+\begin{itemize}[leftmargin=*]
+\item \textbf{Kleinert\cite{Kleinert1990,Kleinert1995}: núcleo B y ley $d(2-d)\eta/8$ (§§2.3 y 3.6 del artículo).} En el trabajo de 1995, Kleinert resuelve de forma exacta un problema auxiliar «cerca» de la esfera de $D$ dimensiones, cuya acción discreta usa la distancia del espacio de inmersión, $(\mathbf u_n-\mathbf u_{n-1})^2$ (sus ecs.~(17)--(18)): es la cuerda del núcleo B. Desarrolla el núcleo en funciones $\tilde I_{l+D/2-1}$ (ec.~(19)) y obtiene el espectro $E_l^{\rm near}=\hb^2L_2/2Mr^2$, con $L_2=(l+D/2-1)^2-\frac14$ (ecs.~(22)--(23)). La diferencia con el espectro correcto es $\Delta L_2=\hat L^2-L_2=\frac14-(D/2-1)^2$ (ec.~(31)), así que el núcleo cuerda corre la energía en $-\frac12\Delta L_2\,E_1$, con $E_1=\hb^2/Mr^2$. Con $d=D-1$ eso es $-d(2-d)E_1/8$: $-E_1/8$ en $S^1$, 0 en $S^2$ y $+3E_1/8$ en $S^3$, los corrimientos que el artículo deduce de su ec.~(13) en la §3.6 (la conversión de $D$ a $d$ es nuestra). Kleinert separa además $\Delta L_2$ en un término cuártico, $(D^2-1)/12$ (ec.~(34)), y uno de medida, $-(D-1)(D-2)/3$ (ec.~(35)). En $D=3$ valen $+\frac23$ y $-\frac23$, es decir $\pm E_1/3$, y se cancelan: el cero en $S^2$ es una compensación, no la ausencia de correcciones, y corresponde a la compensación de $\pm\eta/3$ entre la cuerda y el volumen curvo que el artículo explica con su Lema~1. El libro de Kleinert, que el artículo ya cita como ref.~[3] sin indicar capítulo, trata el problema en las §§1.14, 8.9 y 10.4.
+\item \textbf{Parker\cite{Parker1979} y Ferraro y Leston\cite{Ferraro2001}: Tabla~3 y Lema~1 (§3.4 del artículo).} Parker, la R7 de la guía del curso y la lectura recomendada para este proyecto, muestra que la integral de camino en un espacio curvo admite una familia de un parámetro de representaciones covariantes que difieren en el acoplamiento a la curvatura $\mathcal R$. Ferraro y Leston escriben esa familia de forma explícita, con un término $\frac16(1-p)\hb^2\mathcal R$: $p=0$ (geodésica) da $\mathcal R/6$, $p=\frac12$ (DeWitt) da $\mathcal R/12$ y $p=1$ da 0, que son los tres corrimientos de la Tabla~3. El Lema~1 los rederiva de forma didáctica, pero no son un resultado nuevo.
+\end{itemize}
+Lo que no encontramos publicado y puede presentarse como propio: los coeficientes $\frac18+\frac1{4\sin^2\theta}$ de A, su reducción a Pöschl--Teller, la capa límite polar con $N_A(0)\to\frac2\pi\arctan\frac\pi2$ y la auditoría termodinámica de A. Es la parte más original, y el artículo la reparte en igualdad con resultados conocidos. \que{Cómo corregirlo.} Añadir un párrafo «Qué ya se sabía» que cite a Kleinert para el núcleo cuerda y la ley en $S^d$ y a Parker y a Ferraro y Leston para la familia de prescripciones; reescribir las contribuciones alrededor de lo no publicado, y precisar capítulos al citar los libros de Kleinert y de Grosche--Steiner.
+
+\subsection{M5 \sev{MAYOR}. La «energía absoluta»: argumentos, observable y sistema}
+
+\que{Argumentos para $V_0=0$.} (a)~«La constante es estado base con $E_0=0$» es circular: la constante es autofunción de $\hat H+V_0$ para todo $c$, y decir que su energía es 0 es decir $c=0$. (c)~«El espectro rotacional tiene energía nula en $\ell=0$» contradice la tesis del artículo: la espectroscopía mide diferencias $2B(\ell+1)$, y el propio artículo muestra que un corrimiento constante es invisible en las líneas. (b)~da Costa es el único argumento físico, pero su energía «absoluta» ya es relativa: se obtiene tras restar la energía transversal de confinamiento. Falta el argumento más limpio: al separar $-\frac{\hb^2}{2\mu}\nabla^2$ en $\mathbb R^3$ sale $-\frac{\hb^2}{2\mu}u''+\frac{\hat L^2}{2\mu r^2}u$, sin constante; para la diatómica, $V_0=0$ es consecuencia de la cinemática tridimensional.
+
+\que{El observable adicional.} La energía libre absoluta de un sistema aislado no es observable: el cero de energía es convencional. $V_0$ solo tiene consecuencias si $R$ (o $I$) es dinámico, porque $c\hb^2/\mu r^2$ es entonces un potencial radial que cambia $r_e$ y $\omega_e$, o si se comparan especies con distinto $I$ (intercambio isotópico, factor $e^{-\beta\Delta V_0}$). Los valores $\Delta F=1.28$ y $0.64$\,cm$^{-1}$ son correctos, pero no corresponden a ningún experimento descrito. \que{El CO a 5--25\,K.} El CO hierve a 81.6\,K y su punto triple es 68.1\,K\cite{NIST}: la Tabla~4 describe un gas que no existe en el laboratorio (quizá sí en el medio interestelar). Además debe usarse $B_0=1.92253$\,cm$^{-1}$; con él $Z$ baja un 0.1\,\% (2.182, 3.968, 9.379).
+
+\que{Cómo corregirlo.} Sustituir (a) por la separación 3D; reformular (c) como «la convención espectroscópica es compatible con $c=0$, pero no lo determina»; decir cuándo $V_0$ es observable; matizar «energía libre absoluta» y justificar o cambiar el CO.
+
+\subsection{M6 \sev{MAYOR}. Cifras sin incertidumbre y una afirmación que no se sostiene}
+
+Ninguna cifra lleva incertidumbre, y que el cálculo sea determinista no exime de dar el error de discretización ($\eta$, nodos) y de cuadratura. Hay tres cotas de cuadratura distintas sin explicar ($10^{-9}$, $\lesssim10^{-11}$, $\lesssim10^{-12}$); la convergencia en nodos se afirma y no se muestra (es espectral en rama principal y algebraica con imágenes, M1). $E_0^A$ aparece como «$\approx0.73$», 0.7275, 0.728, 0.72855 y 0.712 sin decir cuál es el resultado ni con qué precisión. \que{No se sostiene:} «los niveles se desplazan igual en todo $\ell$ (a $10^{-4}$ para $\eta=10^{-3}$)». Para DeWitt sí ($<\ee{2}{-6}$ hasta $\ell=8$); para la geodésica, $\Delta E_\ell-\Delta E_0=-\ee{1.7}{-4}$, $-\ee{5}{-4}$, $-10^{-3}$ y $-\ee{6}{-3}$ para $\ell=1,2,3,8$, es decir $\approx-\eta E_\ell/6$, deriva visible en su propia Tabla~4 ($\Delta F_{\rm geo}=1.280\to1.277$). De hecho, a paso fijo DeWitt da las brechas más exactas de los tres núcleos isótropos (B: $+\eta E_\ell/2$; geodésica: $-\eta E_\ell/6$), resultado útil que no se menciona. \que{Cómo corregirlo.} Error de $\eta$ y de cuadratura en cada cifra, tabla de convergencia en nodos, tabla de controles (control, esperado, obtenido, tolerancia) que resuma las 43 pruebas, y la frase de la geodésica corregida.
+
+\subsection{M7 \sev{MAYOR}. Rigor de los operadores}
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Chernoff.} Se invoca sin hipótesis y se dice que se verifican «de forma heurística». Para B se cumplen exactamente en dos líneas ($T_B$ autoadjunto, diagonal en $Y_{\ell m}$, $0<\lambda_\ell<1$): llamarlo heurístico subvende el resultado. $T_A$ es autoadjunto y contracción, pero no positivo (autovalores negativos con $|\lambda|\le0.012$ a $\eta=10^{-3}$, para los que $-\ln\lambda/\eta$ no existe), y $(T_A\psi-\psi)/\varepsilon$ contiene $-\psi/4\sin^2\theta$, que no está en $L^2$ si $\psi$ no se anula en los polos: Chernoff se aplica en $m\ne0$, no en $m=0$.
+\item \textbf{Termodinámica con A.} $Z_N=\mathrm{Tr}\,T_\varepsilon^N$ con $N=b/\eta$ no entero (1104.98 y 552.49 a 5 y 10\,K) y autovalores negativos no está definida literalmente; lo calculado es $\sum g\,e^{-be_k}$ con $\lambda_k>0$. Es inocuo, pero hay que decirlo.
+\item \textbf{«$-\hb^2\mathcal R/16m$».} Sin derivación ni cita, y no se reproduce: con $p_\theta=-i\hb(\partial_\theta+\frac12\cot\theta)$ y $\hat H_{\rm sim}=\frac1{2m}(p_\theta^2+p_\phi^2/\sin^2\theta)$ (que coincide con Weyl en la esfera), $\hat H_{\rm sim}-\hat H_{\rm LB}=E_1[\frac18+\frac1{8\sin^2\theta}]$: no constante y de signo opuesto. Ponerlo junto a $\mathcal R/6$ y $\mathcal R/12$ es engañoso.
+\item \textbf{A no es el punto medio canónico.} El de Weyl lleva el prefactor $\sqrt{g(\bar q)}$; A usa la medida $\sqrt{g(q')}$ con prefactor constante, lo que añade $\eta/(8\sin^2\theta)$. Con el prefactor canónico el estado base de Friedrichs valdría $0.5E_1$, no $0.7286E_1$.
+\item \textbf{Proposición~1.} Correcta añadiendo coeficientes suaves y dominio $C^\infty(S^2)$. «Real» es redundante en $S^2$ pero esencial en $S^1$, donde $\hat H+\alpha\hat p_\phi$ conmuta con las rotaciones: ese es el contenido topológico que pedía la comparación con el círculo. Por Schur, a $\eta$ finito un núcleo isótropo da $f_\eta(\ell(\ell+1))$, no $\hat H+V_0$: «la simetría solo deja libre una constante» vale solo en el límite.
+\item \textbf{Tiempo imaginario no declarado.} Todo es euclídeo, pero título y resumen hablan de «integral de camino» sin calificativo. Con $\eta\to i\eta$, $N_B^{\rm real}=1-e^{2i/\eta}$, de módulo $2|\sin(1/\eta)|$, que oscila entre 0 y 2: la prueba de normalización es exclusiva del caso euclídeo.
+\end{itemize}
+\que{Cómo corregirlo.} Enunciar y verificar Chernoff para B; separar $m\ne0$ de $m=0$ en A; declarar los autovalores negativos; retirar o corregir el «$\mathcal R/16$»; declarar el prefactor de A; añadir «euclídea» al título o al resumen.
+
+\subsection{M8 \sev{MAYOR}. Bitácora de IA, repositorio y contribuciones}
+
+La guía pide poder «reconstruir una decisión asistida por IA a partir del registro» (fecha, consulta, respuesta, decisión, comprobación, corrección). La declaración remite a un «Anexo~A» inexistente y no muestra ningún caso en que la IA se equivocara y el equipo lo detectara; candidatos naturales son la propuesta de los núcleos A y B o la auditoría de curvatura, de donde parece venir el «$\mathcal R/16$» (M7). No se dice qué fuentes se cargaron en NotebookLM ni por qué no se reconocieron los antecedentes (M4). La verificación de referencias cubre su existencia, no su contenido: el máximo de $C$ no está localizado en McQuarrie y el $B$ del CO no está en Herzberg. El artículo no da la URL ni el commit de su repositorio, aunque el código existe, y no hay sección de contribuciones individuales; el reparto «en mitades» no es verificable.
+
+\section{Observaciones menores y de presentación}\label{sec:menores}
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{Observaciones C1--C13 (C1 y C2 de severidad mayor; el resto, menores).}\label{tab:menores}
+\begin{tabularx}{\textwidth}{@{}l X@{}}
+\toprule
+N.º & Observación\\
+\midrule
+C1 & El resumen dice que A «elimina el máximo del calor específico»; la §3.5 dice que se rebaja a $1.025k_B$ y se desplaza a $k_BT/B\approx3.9$ (confirmado: 1.0246 en $k_BT/B\approx3.9$).\\
+C2 & Comparación «topológica»: a orden $\eta$ el Lema~1 es local (las vueltas en $S^1$ entran como $e^{-2\pi^2/\eta}$). El $-\frac18$ de $S^1$ es extrínseco: en $d(2-d)\eta/8=d(d+2)\eta/24-d(d-1)\eta/6$ el primer término es extrínseco y el segundo intrínseco. Lo genuinamente topológico de $S^1$ (el núcleo periódico exacto, con su suma sobre vueltas, o un ángulo $\theta$ con $E_n=(n-\theta/2\pi)^2/2$) no aparece.\\
+C3 & «$\mathcal RM_2/12=d(d-1)\eta/6$» solo es consistente en $d=2$; en dimensión $d$ el término es $\mathcal RM_2/(6d)$ y el cinético $(M_2/2d)\Delta$. El resultado final es correcto.\\
+C4 & Colisiones de notación: $m$ (masa y número cuántico), $B$ (núcleo, constante rotacional, coeficiente de ajuste), $L$, $T$, $N$, $c$; $\eta$ se define cuatro veces; (C1)/(C2) del lema chocan con el calor específico.\\
+C5 & «Exactly normalized» junto a $N_B=1-e^{-2/\eta}\ne1$. La independencia del punto es homogeneidad, no Arquímedes; lo propio de $S^2$ es que la medida en $u=\cos\gamma$ es plana.\\
+C6 & El núcleo de calor truncado en $a_0+a_1t$ da $N=1+O(\eta^2)$, no 0, y no está definido. $a_1$ de DeWitt es $a_2$ en Vassilevich.\\
+C7 & Rango de validez: $E_n=n^2/2-\frac18$ y $E_\ell(1+\eta/2)$ valen para $\eta n^2\ll1$; la «temperatura efectiva» solo a orden $1/N$.\\
+C8 & Dígitos de más y sin incertidumbre (0.12507, 1.87594, 4.37719; $(a,b,p)$ sin error de ajuste).\\
+C9 & $N_A(0)=0.639$ «para cualquier $\eta$» frente a 0.627 y 0.635 en la Tabla~2; tolerancias de $\Delta C$ distintas ($\ee{2}{-4}$, $\ee{3}{-4}$, $\ee{7}{-4}$); el máximo exacto está en 0.81, no 0.82.\\
+C10 & Errata «particiń» en el pie de la Tabla~4; jerga interna («Fase~4», nombres de scripts); remisión a un anexo inexistente.\\
+C11 & Título de 22 palabras centrado en el rotor; \texttt{pdftitle} distinto del impreso; resumen de $\sim$230 palabras con $\sim$30 cifras, que omite el sesgo $O(\eta)$ de B.\\
+C12 & «Efecto Stark geométrico» es inapropiado (no hay campo): mejor «desdoblamiento espurio de multipletes». Falta decir que A conserva $\pm m$ por su simetría $O(2)\times\mathbb Z_2$.\\
+C13 & Figuras no evaluadas (no recibimos los PDF); sus pies usan términos definidos después y ninguna tiene barras de error.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Plan de mejora priorizado}
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{Plan de mejora priorizado.}
+\begin{tabularx}{\textwidth}{@{}c X l@{}}
+\toprule
+Prioridad & Acción & Resuelve\\
+\midrule
+1 & Definir $\Delta\phi$ en la ec.~(6), una sola lectura en tablas y figuras, rótulos corregidos. & M1, C9\\
+2 & «Prueba decisiva» como condición necesaria; prueba con $\ell=1$; fila «isótropo dividido por $N$». & M2\\
+3 & Caso límite-círculo y extensión de Friedrichs en $m=0$; ley $\eta^{1/\sqrt2}$ y nueva extrapolación. & M3\\
+4 & Párrafo «qué ya se sabía» y contribuciones centradas en lo original (capa polar, coeficientes y termodinámica de A). & M4\\
+5 & Separación del laplaciano 3D para $V_0=0$; cuándo $V_0$ es observable; justificar o cambiar el CO. & M5\\
+6 & Incertidumbres, convergencia en nodos, tabla de controles; frase de la geodésica; DeWitt y las brechas. & M6\\
+7 & Hipótesis de Chernoff, autovalores negativos, «$\mathcal R/16$», prefactor de A, «euclídea». & M7\\
+8 & Extracto real de bitácora, URL y commit del repositorio, sección de contribuciones. & M8\\
+9 & Resumen coherente, notación, fórmula en $d$ general, errata, jerga y título. & C1--C13\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Lo que sí está bien}
+
+\begin{itemize}[leftmargin=*]
+\item \textbf{Núcleo numérico correcto}: 18 de 27 cifras se reproducen tal cual, varias a 5--6 cifras; la termodinámica del rotor (Tabla~4, $C_A$, $\Delta F_A$) coincide con nuestra implementación.
+\item \textbf{La prueba en los polos, hecha en serio}: tres rutas de cuadratura, el valor $\frac2\pi\arctan\frac\pi2$ y la demostración de que $\sup|N_A-1|$ no tiende a cero; supera lo pedido.
+\item \textbf{Hamiltoniano declarado y justificado}, con el argumento de Killing para la hermiticidad de $\hat L_k$, limpio y correcto. El Lema~1 unifica geodésica, DeWitt y cuerda a orden $\varepsilon$, y $d(2-d)\eta/8$ es correcta.
+\item \textbf{Cálculos a mano visibles} ($N_A$, $N_B$, Pöschl--Teller), rigurosos para $m\ne0$; y $0.7286E_1$ resulta ser el límite verdadero.
+\item Las dos opciones de la fase~4 más el círculo, limitaciones honestas en lo que mencionan, bibliografía sin errores y una escritura clara con conclusiones que responden la pregunta.
+\end{itemize}
+
+\section{Conclusión}
+
+El artículo demuestra dominio técnico: sus cálculos son correctos y su análisis de los polos es lo mejor del trabajo. Pero afirma más de lo que prueba: su «prueba decisiva» es solo necesaria; su núcleo A no está definido y sus tablas mezclan dos definiciones; el valor límite de A es correcto por una razón que no da y con una ley de convergencia equivocada; sus resultados sobre el núcleo cuerda y las prescripciones son conocidos y no se atribuyen, empezando por la referencia que la guía recomendaba. Le faltan además las evidencias de proceso: incertidumbres, controles, bitácora, URL del repositorio y contribuciones. Las acciones 1--4 del plan resuelven lo esencial con poco cálculo nuevo. Recomendamos \textbf{revisión mayor} antes de darlo por definitivo.
+
+\medskip
+\noindent\textsf{\textbf{Uso de inteligencia artificial.}} La revisión se preparó con Claude (Anthropic), bajo la dirección del equipo. Toda cifra propia salió de código que escribimos y ejecutamos sin usar el del artículo; está en \url{https://github.com/luramirezan/integrales-camino-proyecto05} (carpeta \texttt{critica\_P07/verificacion}). La bibliografía se limita a lo indispensable para sostener las críticas: las fuentes de la novedad no declarada (M4) y los datos del CO (M5); los demás trabajos mencionados por nombre (DeWitt, da Costa, Chernoff, Vassilevich, Grosche--Steiner, Herzberg, McQuarrie) son referencias del propio artículo evaluado. Esta versión es un resumen del informe completo de 11 páginas, que contiene la tabla de verificación con las 27 comprobaciones y la de cumplimiento con los 37 requisitos.
+
+\begin{thebibliography}{99}
+\bibitem{Parker1979} Parker, L. (1979). \textit{Path integrals for a particle in curved spaces}. \textit{Phys. Rev. D} 19, 438. Referencia R7 de la guía del curso. \doi{10.1103/PhysRevD.19.438}
+\bibitem{Kleinert1990} Kleinert, H. (1990). \textit{Path integral on spherical surfaces in D dimensions and on group spaces}. \textit{Phys. Lett. B} 236, 315. \doi{10.1016/0370-2693(90)90989-J}
+\bibitem{Kleinert1995} Kleinert, H. (1995). \textit{Quantum Equivalence Principle for Path Integrals in Spaces with Curvature and Torsion}. \url{https://arxiv.org/abs/quant-ph/9511020}
+\bibitem{NIST} NIST Chemistry WebBook (CO) y NIST Diatomic Spectral Database ($^{12}$C$^{16}$O): datos del CO (ebullición, punto triple, $B_0$).
+\bibitem{Ferraro2001} Ferraro, R. \& Leston, M. (2001). \textit{Phase space path integral in curved space}. \textit{Int. J. Mod. Phys. A} 16, 5033. \url{https://arxiv.org/abs/gr-qc/0009015}
+\end{thebibliography}
+\end{document}
