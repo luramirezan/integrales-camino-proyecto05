@@ -22,6 +22,7 @@ Todo depende de un solo número sin unidades, $\delta = \mu\hbar^2/(mg)$. En uni
 | Ver los resultados de la Fase 3 (barridos, cajas, umbral) | [`fase3/LEEME.md`](fase3/LEEME.md) y el [borrador del artículo](fase3/articulo/borrador_articulo.pdf) |
 | Ver la tabla de controles de la Fase 3 | [`fase3/secciones/24_tabla_controles.md`](fase3/secciones/24_tabla_controles.md) |
 | Ver las extensiones de la Fase 4 y el artículo final | [`fase4/extensiones/DECISIONES.md`](fase4/extensiones/DECISIONES.md) y el [borrador del artículo final](fase4/articulo_final/articulo_final.pdf) |
+| Leer el artículo final (6 páginas) | [`articulo_6p/IIT2026-2_ArticuloProyecto_SLV.pdf`](articulo_6p/IIT2026-2_ArticuloProyecto_SLV.pdf) (el `.tex`, las figuras y el anexo de metodología con IA, `IIT2026-2_AnexoProyecto_SLV`, están en la misma carpeta) |
 | Leer el artículo revisado tras la crítica de pares y la respuesta punto por punto | [`revision_critica_pares/`](revision_critica_pares) (`articulo_6p_v2/articulo_6p_v2.pdf`, `respuesta_revisores.pdf`, scripts de verificación en `verificacion/`) |
 | Leer nuestra crítica al artículo del Proyecto 07 (partícula en la esfera) y reproducir sus cifras | [`critica_P07/`](critica_P07) (`latex/` con el `.tex` y el PDF; `verificacion/` con los scripts) |
 | Reproducir los cálculos del artículo final (cruce generalizado, onda p) | [`calculos_articulo/`](calculos_articulo) |
